@@ -81,13 +81,14 @@
 ### 판단
 - 검색 알고리즘 교체보다 데이터 준비(문서 구조 단위 청킹, 상품·청구 메타데이터)를 먼저 개선
 - 품질 기준 미달 데이터는 적재 후 거르지 않고 적재 전에 분리
+- LLM 답변 품질은 정답 근거가 검색되어야 성립하므로, 데이터 파이프라인이 책임지는 검색 단계(근거 문서 정확도·타 상품 혼입·개인정보 노출)를 먼저 측정
 
 ### 실행 (`src/pipeline.py`, `src/rag.py`)
 - **Medallion**: Bronze(원천 보존, sha256 매니페스트로 중복 수신 격리) → Silver(파싱·정제·개인정보 처리) → Gold(Vector DB·마트·카탈로그)
 - **구조 기반 청킹**: 약관 조항, 청구서류 1건, 상담 질문–응답 3턴 단위
 - **임베딩**: 문자 n-gram TF-IDF + TruncatedSVD(LSA) 256차원. 외부 모델·API 없이 누구나 같은 결과를 재현하도록 선택했고, `encode()` 인터페이스를 유지한 채 BGE-M3·Amazon Titan 등 딥러닝 임베딩으로 교체 가능
 - **메타데이터 필터**: 상품 코드·청구번호를 payload로 Qdrant(Vector DB)에 적재, 질문의 청구번호·상품으로 검색 범위 제한
-- **검수 큐**: OCR 신뢰도 80 미만 30건, 청구번호 없는 서류 1건을 임베딩 전 분리
+- **검수 큐**: OCR 평균 신뢰도 80 미만 30건(정상 스캔 90 이상과 저화질 스캔 80 미만이 갈리는 경계값), 청구번호 없는 서류 1건을 임베딩 전 분리. 신뢰도 80 미만 KEY_VALUE 필드는 값으로 쓰지 않음
 - **개인정보 마스킹**: 주민·운전면허·여권·카드·연락처·계좌·이메일·이름을 임베딩 전 마스킹
 - **평가**: 청킹(2) × 검색(Dense(LSA 벡터)·BM25·Hybrid RRF)(3) × 메타데이터 필터(2) = 12개 구성 비교
 
@@ -134,7 +135,7 @@
 
 | 업무 | 질의 |
 |---|---|
-| 심사 | 계좌·연락처 공유 네트워크, 공유 네트워크의 의료기관 집중 |
+| 심사 | 계좌·연락처 공유 네트워크, 공유 네트워크의 의료기관 집중(계좌를 공유하는 두 고객이 모두 같은 의료기관에서 청구한 경우) |
 | 보상 | 청구 단위 통합 조회(계약·담보·약관·서류·상담), 담보 미가입·실효 중 사고, 서류 미비 청구 |
 | 영업 | 추가가입 의도 고객 중 장기 상품 미보유 고객, 이탈 위험 고객 |
 
@@ -176,10 +177,10 @@
 | 기간계 적재 | CDC 증분 적재(AWS DMS, Debezium), Databricks Lakeflow Declarative Pipelines AUTO CDC(SCD Type 2), Delta Lake·Apache Iceberg time travel |
 | 동일인 식별 | 확률적 레코드 연결 Fellegi–Sunter 모델, Splink, AWS Entity Resolution |
 | 데이터 품질 | 선언형 품질 규칙 Deequ(VLDB 2018), AWS Glue Data Quality, Databricks expectations |
-| 문서·음성 처리 | Amazon Textract Layout, LayoutLMv3, Whisper + pyannote.audio 화자 분리 |
+| 문서·음성 처리 | 필드별 OCR 신뢰도 임계값(지급 금액·질병분류코드 우선 검수), Amazon Textract Layout, LayoutLMv3, Whisper + pyannote.audio 화자 분리 |
 | 임베딩·검색 | 다국어 임베딩 BGE-M3, ColBERT·cross-encoder 재순위, 보험 용어 동의어 사전, Amazon Bedrock Knowledge Bases·Databricks Mosaic AI Vector Search |
-| RAG 평가 | RAGAS 근거 충실도·답변 관련성 평가, 실제 상담 질문 평가셋 |
-| 그래프 분석 | Louvain 커뮤니티 탐지, GNN 기반 사기 탐지(PC-GNN), GraphRAG, Amazon Neptune Analytics |
+| RAG 평가 | RAGAS 근거 충실도·답변 관련성 평가, 면책 조항(보상하지 않는 손해) 검색 포함률, 계약일 기준 약관 버전 필터, 실제 상담 질문 평가셋 |
+| 그래프 분석 | 계약자–피보험자–수익자·주소 관계 추가로 정상 가족 계약 구분, Louvain 커뮤니티 탐지, GNN 기반 사기 탐지(PC-GNN), GraphRAG, Amazon Neptune Analytics |
 | 카탈로그·리니지 | OpenLineage, Databricks Unity Catalog, AWS Glue Data Catalog·Amazon DataZone |
 
 ---
@@ -189,8 +190,8 @@
 | 처리 | 구현 | 근거 |
 |---|---|---|
 | 최소 처리 | 이름·주민등록번호는 Silver에서 삭제(주민등록번호는 동일인 통합 키 생성에만 사용) | 개인정보 보호법 제3조, 제24조의2 |
-| 가명처리 | 연락처·계좌를 HMAC-SHA256(키 기반 해시)으로 대체. 키 없는 해시는 전수 대입으로 복원될 수 있어 쓰지 않음 | 개인정보 보호법 제28조의2, 금융분야 가명·익명처리 안내서 |
-| 추가정보 분리 보관 | 가명 키는 데이터·리포트와 분리(`secrets/`, git 제외) 또는 환경변수 `PSEUDONYM_KEY` | 개인정보 보호법 제28조의4, 신용정보법 제40조의2 |
+| 가명처리 | 연락처·계좌를 HMAC-SHA256(키 기반 해시)으로 대체. 키는 256비트 무작위 값이라 키 없이는 전수 대입으로 복원할 수 없음. 키 없는 해시는 경우의 수가 적은 값이 대입으로 복원될 수 있어 쓰지 않음 | 개인정보 보호법 제28조의2, 금융분야 가명·익명처리 안내서 |
+| 추가정보 분리 보관 | 가명 키는 데이터·리포트와 분리(`secrets/`, 파일 권한 600, git 제외) 또는 환경변수 `PSEUDONYM_KEY`. 운영에서는 AWS KMS·Secrets Manager로 보관·교체하고 접근 권한을 가명처리 작업으로 제한 | 개인정보 보호법 제28조의4, 신용정보법 제40조의2 |
 | 가명처리 기록 | 처리 시각·목적·방법·대상·건수를 `reports/pseudonymization_log.json`에 기록 | 신용정보법 제40조의2제8항 |
 | 텍스트 마스킹 | 주민·외국인등록·여권·운전면허번호, 연락처·계좌·카드·이메일·이름을 임베딩 전에 마스킹 | 개인정보 보호법 제24조 |
 
@@ -209,7 +210,7 @@ pip install -r requirements.txt
 |---|---|
 | `src/gen_data.py` | 합성 데이터 생성, 기간계 정합성 이슈·정답셋 구성 |
 | `src/pipeline.py` | Bronze → Silver → Gold, 기간계 문제 처리, 개인정보 처리, 품질 검사·리니지 |
-| `src/embed.py`, `src/rag.py` | 임베딩, Dense·BM25·Hybrid 검색, 평가 |
+| `src/embed.py`, `src/rag.py` | 임베딩, Dense(LSA)·BM25·Hybrid 검색, 평가 |
 | `src/graph.py` | 그래프 데이터 사전, Kùzu 적재·검증, 업무 질의 |
 | `src/kpi.py` | 프로젝트 목표 지표 측정(기준선 vs 개선) → `reports/kpi.json` |
 | `reports/` | 실행 결과 리포트와 대시보드 |

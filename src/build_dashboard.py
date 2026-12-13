@@ -42,10 +42,10 @@ data = {
         {"p": "기간계 적재", "next": "CDC 증분 적재(AWS DMS, Debezium), Databricks Lakeflow Declarative Pipelines AUTO CDC(SCD Type 2), Delta Lake·Apache Iceberg time travel"},
         {"p": "동일인 식별", "next": "확률적 레코드 연결 Fellegi–Sunter 모델, Splink, AWS Entity Resolution"},
         {"p": "데이터 품질", "next": "선언형 품질 규칙 Deequ(VLDB 2018), AWS Glue Data Quality, Databricks expectations"},
-        {"p": "문서·음성 처리", "next": "Amazon Textract Layout, LayoutLMv3, Whisper + pyannote.audio 화자 분리"},
+        {"p": "문서·음성 처리", "next": "필드별 OCR 신뢰도 임계값(지급 금액·질병분류코드 우선 검수), Amazon Textract Layout, LayoutLMv3, Whisper + pyannote.audio 화자 분리"},
         {"p": "임베딩·검색", "next": "다국어 임베딩 BGE-M3, ColBERT·cross-encoder 재순위, 보험 용어 동의어 사전, Amazon Bedrock Knowledge Bases·Databricks Mosaic AI Vector Search"},
-        {"p": "RAG 평가", "next": "RAGAS 근거 충실도·답변 관련성 평가, 실제 상담 질문 평가셋"},
-        {"p": "그래프 분석", "next": "Louvain 커뮤니티 탐지, GNN 기반 사기 탐지(PC-GNN), GraphRAG, Amazon Neptune Analytics"},
+        {"p": "RAG 평가", "next": "RAGAS 근거 충실도·답변 관련성 평가, 면책 조항(보상하지 않는 손해) 검색 포함률, 계약일 기준 약관 버전 필터, 실제 상담 질문 평가셋"},
+        {"p": "그래프 분석", "next": "계약자–피보험자–수익자·주소 관계 추가로 정상 가족 계약 구분, Louvain 커뮤니티 탐지, GNN 기반 사기 탐지(PC-GNN), GraphRAG, Amazon Neptune Analytics"},
         {"p": "카탈로그·리니지", "next": "OpenLineage, Databricks Unity Catalog, AWS Glue Data Catalog·Amazon DataZone"},
     ],
     "career": [
