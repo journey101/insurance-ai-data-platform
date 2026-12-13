@@ -6,6 +6,7 @@ python src/gen_data.py data/raw
 python src/pipeline.py .
 python src/rag.py .
 python src/graph.py .
+python src/kpi.py .
 python src/build_dashboard.py .
 python src/build_search.py .
 echo "완료: reports/dashboard.html, reports/search.html"

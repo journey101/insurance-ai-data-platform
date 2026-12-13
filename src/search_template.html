@@ -44,6 +44,11 @@ dt{color:var(--mute)}dd{margin:0}
 ul{margin:4px 0;padding-left:18px;font-size:14px}
 .doc{background:var(--zone);padding:8px 10px;border-radius:4px;font-size:13px;margin-top:6px;white-space:pre-wrap}
 [hidden]{display:none!important}
+.kpis{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.kpi{border:1px solid var(--line);border-radius:4px;padding:6px 10px;font-size:13px;background:var(--zone)}
+.kpi b{font-size:15px;color:var(--co2)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px;margin-bottom:12px}
+.cmp div{border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:14px}
 </style>
 </head>
 <body>
@@ -62,6 +67,7 @@ ul{margin:4px 0;padding-left:18px;font-size:14px}
 <section id="p-doc" role="tabpanel" aria-labelledby="t-doc">
 <h2>약관·청구서류·상담 녹취 검색</h2>
 <p class="note">구조 기반 청크(약관 조항, 서류 1건, 상담 3턴) 1,623개를 BM25(문자 bigram)로 검색합니다. 질문에 청구번호(CL00000)가 있으면 그 청구의 청크로 범위를 좁히는 메타데이터 필터가 자동으로 걸립니다. 브라우저에서 돌리기 위해 임베딩 검색은 빼고 키워드 검색만 씁니다.</p>
+<p class="kpis" id="kpi-doc"></p>
 <form id="f-doc">
 <input type="search" id="q" placeholder="예: 음주운전 사고도 자차 보상이 되나요?" aria-label="질문">
 <select id="src" aria-label="출처"><option value="">전체 출처</option><option value="terms">약관</option><option value="ocr">청구서류(OCR)</option><option value="stt">상담 녹취(STT)</option></select>
@@ -76,6 +82,7 @@ ul{margin:4px 0;padding-left:18px;font-size:14px}
 <section id="p-claim" role="tabpanel" aria-labelledby="t-claim" hidden>
 <h2>청구 사례 조회</h2>
 <p class="note">청구 1건을 판단하는 데 필요한 계약·담보·약관·서류·상담을 모으고, 사고일 기준 계약 상태와 자동 심사 제외 사유를 보여 줍니다. 아래 사례는 기간계 데이터에서 실제로 자주 나오는 문제 유형입니다.</p>
+<p class="kpis" id="kpi-claim"></p>
 <form id="f-claim">
 <input type="text" id="cid" placeholder="청구번호 예: CL00004" aria-label="청구번호" autocomplete="off">
 <button class="btn">조회</button>
@@ -159,7 +166,10 @@ function showClaim() {
   if (!k) { $('claim').innerHTML = `<p class="note">${esc(id)} 청구가 없습니다. CL00001~CL${String(Object.keys(D.claims).length).padStart(5, '0')} 범위로 입력하세요.</p>`; return; }
   const changed = k.status_now !== k.status_at_accident;
   $('claim').innerHTML = `<div class="card">
-  <div class="verdict ${k.excluded ? 'no' : 'ok'}">${k.excluded ? '자동 심사 제외 → 사람 검토: ' + k.reasons.map(esc).join(', ') : '자동 심사 대상: 데이터 검증 통과' + (k.shared ? ' · 단, 지급계좌 공유 고객이라 관계도 확인 권장' : '')}</div>
+  <div class="verdict ${k.excluded ? 'no' : 'ok'}">${k.excluded ? '자동 심사 제외 → 사람 검토: ' + k.reasons.map(esc).join(', ') : '자동 심사 대상: 데이터 검증 통과' + (k.docs.some(d => d.review) ? ' · 단, OCR 검수 큐 서류가 있어 판독 확인 후 진행' : '') + (k.shared ? ' · 단, 지급계좌 공유 고객이라 관계도 확인 권장' : '')}</div>
+  <div class="cmp"><div><span class="note">원천 그대로(현재 계약 상태 스냅샷) 판정</span><br><b>${k.baseline_excluded ? '사람 검토' : '자동 지급'}</b></div>
+  <div><span class="note">이 파이프라인(사고일 기준 상태·동일인 통합) 판정</span><br><b>${k.excluded ? '사람 검토' : '자동 지급'}</b>
+  ${k.baseline_excluded === k.excluded ? '' : `<br><span class="diff">${k.excluded ? '기준선이었다면 잘못 자동 지급될 청구' : '기준선이었다면 불필요하게 사람 검토로 갈 청구'}</span>`}</div></div>
   <div class="grid">
    <div><h3>청구 ${esc(id)}</h3><dl>
     <dt>담보</dt><dd>${esc(k.coverage)} (가입금액 ${won(k.sum_insured)})</dd>
@@ -182,6 +192,20 @@ function showClaim() {
   </div>`;
 }
 $('f-claim').onsubmit = e => { e.preventDefault(); showClaim(); };
+
+// 목표 지표 요약 (reports/kpi.json)
+const K = D.kpi, pc = x => (x * 100).toFixed(1) + '%';
+const chip = (label, before, after) => `<span class="kpi">${label} ${before} → <b>${after}</b></span>`;
+$('kpi-doc').innerHTML = chip('Hit@1', pc(K.project2.baseline['hit@1']), pc(K.project2.pipeline['hit@1']))
+  + chip('Hit@3', pc(K.project2.baseline['hit@3']), pc(K.project2.pipeline['hit@3']))
+  + chip('다른 상품 약관 혼입', pc(K.project2.baseline.wrong_product_top3), pc(K.project2.pipeline.wrong_product_top3))
+  + `<span class="kpi">개인정보 노출 <b>${K.project2.pipeline.pii_in_context}건</b></span>`
+  + '<span class="note" style="align-self:center">평가 기준: 파이프라인의 Hybrid 검색 (이 페이지는 BM25만 사용)</span>';
+const r0 = K.project1.review_baseline, r1 = K.project1.review_pipeline;
+$('kpi-claim').innerHTML = chip('사람 검토 대상 재현율', pc(r0.recall), pc(r1.recall))
+  + chip('선별 정밀도', pc(r0.precision), pc(r1.precision))
+  + chip('자동 처리 가능 비율', pc(K.project1.straight_through_baseline), pc(K.project1.straight_through_pipeline))
+  + chip('사기 의심 탐지 정밀도', pc(K.project3.ring_baseline.precision), pc(K.project3.ring_pipeline.precision));
 
 // 첫 화면 예시
 $('q').value = D.examples.questions[0]; runDoc();

@@ -50,6 +50,9 @@ for k in S["claims"].itertuples():
         "coverage": cov.loc[k.coverage_id]["name"], "sum_insured": si.get((k.policy_id, k.coverage_id)),
         "accident": k.accident_date, "report": k.report_date, "hospital": k.hospital, "amount": int(k.claim_amount),
         "claim_status": k.status, "excluded": bool(k.review_excluded),
+        # 기준선: 같은 검증 규칙을 기간계 현재 스냅샷(현재 계약 상태·보장 시작일)으로 판정 (src/kpi.py와 동일)
+        "baseline_excluded": bool(p.status != "유지" or k.accident_date < p.start_date or k.flag_report_before_accident
+                                  or k.flag_coverage_missing or k.flag_duplicate),
         "reasons": [v for f, v in FLAG.items() if getattr(k, f)] + ([f"원 청구 {dup_of[k.claim_id]}"] if k.claim_id in dup_of else []),
         "article": article(k.coverage_id),
         "docs": [{"type": d.doc_type, "conf": round(float(d.ocr_mean_conf), 1), "review": bool(d.needs_human_review), "text": d.text}
@@ -57,6 +60,7 @@ for k in S["claims"].itertuples():
         "calls": [{"date": str(x.call_date), "intent": x.intent} for x in calls.itertuples()],
     }
 
+base_fp = next(i for i, v in claims.items() if v["baseline_excluded"] and not v["excluded"])
 ring_claim = next(i for i, v in claims.items() if v["customer"] in cases["rings"][0])
 examples = {
     "questions": ["음주운전 사고도 자차 보상이 되나요?", "실손 청구할 때 진단서가 꼭 필요한가요?",
@@ -68,10 +72,12 @@ examples = {
         {"id": cases["duplicate_claim"][0][1], "label": "중복 청구"},
         {"id": cases["accident_before_start"][0], "label": "보장개시 전 사고"},
         {"id": cases["report_before_accident"][0], "label": "접수일 < 사고일"},
+        {"id": base_fp, "label": "사고 후 만기·해지 (현재 상태로는 오탐)"},
         {"id": ring_claim, "label": "계좌 공유 네트워크 고객"},
     ],
 }
-data = {"chunks": chunks, "claims": claims, "examples": examples,
+kpi = json.load(open(os.path.join(ROOT, "reports", "kpi.json"), encoding="utf-8"))
+data = {"chunks": chunks, "claims": claims, "examples": examples, "kpi": kpi,
         "products": {k: v for k, v in prod.items()}}
 tpl = open(os.path.join(os.path.dirname(__file__), "search_template.html"), encoding="utf-8").read()
 out = tpl.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))

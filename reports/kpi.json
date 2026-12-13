@@ -1,0 +1,94 @@
+{
+ "project1": {
+  "target": "사람 검토가 필요한 청구 재현율 100%(잘못 자동 지급 0건)를 지키면서 불필요한 사람 검토(오탐) 0건",
+  "review_baseline": {
+   "flagged": 47,
+   "true_positive": 13,
+   "false_positive": 34,
+   "missed": 6,
+   "precision": 0.277,
+   "recall": 0.684
+  },
+  "review_pipeline": {
+   "flagged": 19,
+   "true_positive": 19,
+   "false_positive": 0,
+   "missed": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "straight_through_baseline": 0.826,
+  "straight_through_pipeline": 0.93,
+  "claims": 270,
+  "gold_review": 19,
+  "duplicate_customer_rate_before": 0.0164,
+  "duplicate_customer_rate_after": 0.0,
+  "customers": 305,
+  "persons": 300,
+  "legacy_code_unmapped_after": 0,
+  "legacy_code_converted": 47
+ },
+ "project2": {
+  "target": "약관·서류 질문 Hit@1 80% 이상, 다른 상품 약관 혼입 0%, 검색 결과 개인정보 노출 0건, 저신뢰 OCR 임베딩 혼입 0건",
+  "baseline": {
+   "hit@1": 0.302,
+   "hit@3": 0.317,
+   "mrr@5": 0.307,
+   "pii_in_context": 0,
+   "wrong_product_top3": 0.273
+  },
+  "pipeline": {
+   "hit@1": 0.825,
+   "hit@3": 0.952,
+   "mrr@5": 0.893,
+   "pii_in_context": 0,
+   "wrong_product_top3": 0.0
+  },
+  "n_questions": 63,
+  "n_terms_questions": 42,
+  "ocr_docs": 372,
+  "ocr_review_queue": 30,
+  "ocr_low_conf_embedded": 0,
+  "pii_masked_docs": 743,
+  "pii_masked_calls": 1260
+ },
+ "project3": {
+  "target": "공유 네트워크 고객 재현율 100%, 동일인 중복을 사기로 오탐 0명, 심사·보상·영업 질의 p95 100ms 이내",
+  "ring_baseline": {
+   "flagged": 15,
+   "true_positive": 11,
+   "false_positive": 4,
+   "missed": 0,
+   "precision": 0.733,
+   "recall": 1.0
+  },
+  "ring_pipeline": {
+   "flagged": 11,
+   "true_positive": 11,
+   "false_positive": 0,
+   "missed": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "query_p95_ms": {
+   "심사_계좌연락처공유_네트워크": 8.7,
+   "심사_공유네트워크_의료기관집중": 7.7,
+   "보상_청구단위_통합조회": 18.6,
+   "보상_담보미가입_청구": 4.4,
+   "보상_서류미비_청구": 5.5,
+   "영업_추가가입의도_미보유상품": 8.4,
+   "영업_이탈위험_고객": 6.5
+  },
+  "query_p95_max_ms": 18.6,
+  "mart_rows": 305,
+  "mart_cols": 21
+ },
+ "dataops": {
+  "target": "품질 검사 100% 자동 실행·통과, Silver·Gold 테이블 카탈로그·리니지 100% 등록",
+  "checks": 53,
+  "checks_passed": 53,
+  "catalog_tables": 15,
+  "catalog_columns": 109,
+  "lineage_steps": 11
+ }
+}
