@@ -206,6 +206,33 @@ pip install -r requirements.txt
 
 약관 PDF 생성에 한글 TTF 폰트가 필요합니다(`src/gen_data.py`의 `font_path`).
 
+### 대시보드·사례 검색 화면 로컬 실행
+
+페이지는 데이터가 내장된 단일 HTML 파일이라 외부 호출 없이 동작합니다. 저장소 루트의 `index.html`(대시보드)과 `search.html`(사례 검색)을 로컬 웹 서버로 띄웁니다.
+
+**1) 저장소에 생성된 페이지 바로 보기** (패키지 설치 불필요)
+
+```bash
+git clone https://github.com/journey101/insurance-ai-data-platform.git
+cd insurance-ai-data-platform
+python -m http.server 8000
+```
+
+- 사례 검색: http://localhost:8000/search.html
+- 대시보드: http://localhost:8000/
+- 종료: 터미널에서 `Ctrl + C`
+
+**2) 파이프라인을 다시 실행해 새로 생성한 페이지 보기**
+
+```bash
+./run_all.sh                                   # reports/dashboard.html, reports/search.html 생성
+cp reports/dashboard.html index.html
+cp reports/search.html search.html
+python -m http.server 8000                     # http://localhost:8000/search.html
+```
+
+웹 서버 없이 `search.html` 파일을 브라우저로 직접 열어도 동작합니다.
+
 | 파일 | 역할 |
 |---|---|
 | `src/gen_data.py` | 합성 데이터 생성, 기간계 정합성 이슈·정답셋 구성 |
