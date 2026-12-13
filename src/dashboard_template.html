@@ -67,7 +67,7 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <h1>손해보험 AI 데이터 플랫폼</h1>
 <p class="lede">기간계 데이터 정합성 확보(사고 시점 계약 상태, 동일인 통합, 중복 청구), 약관·청구서류(OCR)·상담 녹취(STT) RAG 파이프라인, 고객–계약–상담 Graph DB 구축. Medallion(Bronze→Silver→Gold), Vector DB(Qdrant), Graph DB(Kùzu).</p>
 <p class="note">데이터는 전부 합성 데이터입니다. OCR·STT는 엔진 응답 형식 샘플이며, 범위는 후처리·적재·검색입니다.</p>
-<nav class="nav"><a href="#bg">프로젝트 배경</a><a href="#kpi">목표 지표</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#limits">고도화 계획</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
+<nav class="nav"><a href="#bg">프로젝트 배경</a><a href="#kpi">목표 지표</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#tech">기술 선택</a><a href="#limits">고도화 계획</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
 </div></header>
 
 <section class="band" id="bg"><div class="wrap">
@@ -136,6 +136,13 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <ul class="checks" id="checks"></ul>
 <h3 style="margin-top:22px">리니지</h3>
 <div class="scroll"><table class="stack" id="lin"><thead><tr><th>입력</th><th>변환</th><th>출력</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="tech"><div class="wrap">
+<h2>기술 선택 근거</h2>
+<p>검토자가 저장소를 받아 <code>./run_all.sh</code> 한 번으로 같은 결과를 재현할 수 있도록 서버·클라우드 계정·유료 API 없이 실행되는 임베디드 엔진을 사용했습니다. 운영 서비스와 같은 데이터 형식·질의 언어·클라이언트 인터페이스를 유지해 운영 전환 비용을 줄였습니다.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>구성 요소</th><th>포트폴리오 선택</th><th>선택 근거</th><th>운영 환경 전환</th></tr></thead><tbody><tr><td><b>저장·변환</b></td><td>DuckDB + Parquet</td><td>서버 없이 프로세스 안에서 SQL을 실행해 설치만으로 동작. Parquet은 S3 데이터 레이크의 표준 열 기반 형식</td><td>같은 Parquet·SQL을 S3 + Athena, Glue(Spark), Databricks에서 사용</td></tr><tr><td><b>Vector DB</b></td><td>Qdrant 로컬 모드</td><td>서버 없이 파일로 실행되며, payload 메타데이터 필터를 운영 서버와 같은 클라이언트 API로 사용</td><td>Qdrant 서버·클러스터로 연결 설정만 변경, 또는 Amazon OpenSearch·Bedrock Knowledge Bases</td></tr><tr><td><b>임베딩</b></td><td>TF-IDF + TruncatedSVD(LSA) 256차원</td><td>모델 다운로드·API 키 없이 같은 결과 재현. 이 프로젝트의 비교 대상은 임베딩 모델이 아니라 청킹·메타데이터 설계이므로 임베딩은 고정</td><td>encode() 인터페이스 유지한 채 BGE-M3, Amazon Titan Text Embeddings로 교체</td></tr><tr><td><b>Graph DB</b></td><td>Kùzu 0.11.3(임베디드)</td><td>pip 설치만으로 실행되는 Cypher 지원 Graph DB. 질의를 표준 Cypher로 작성해 엔진 교체 시 질의 재작성 최소화</td><td>Neo4j, Amazon Neptune(openCypher): 질의 7개는 Cypher 유지, 적재 코드(COPY FROM → LOAD CSV·Neptune bulk loader)와 일부 함수(SUBSTRING 시작 위치 등) 교체</td></tr><tr><td><b>가명처리 키</b></td><td>로컬 키 파일(권한 600)·환경변수</td><td>외부 키 관리 서비스 없이 키를 데이터와 분리 보관하는 최소 구성</td><td>AWS KMS·Secrets Manager로 키 보관·교체, 접근 권한 분리</td></tr></tbody></table></div>
+<p style="margin-top:14px">Amazon Neptune은 VPC 내 클러스터와 시간 단위 과금이 필요해 검토자가 재현할 수 없고, Neo4j도 별도 서버 실행이 필요합니다. 탐지 정밀도 73.3%→100% 개선은 그래프 엔진이 아니라 적재 전 동일인 통합에서 나온 결과입니다. Kùzu는 2025년 10월 저장소가 아카이브되어 0.11.3으로 버전을 고정했으며, 운영 엔진은 Neo4j 또는 Amazon Neptune을 전제로 합니다.</p>
 </div></section>
 
 <section class="band" id="limits"><div class="wrap">
