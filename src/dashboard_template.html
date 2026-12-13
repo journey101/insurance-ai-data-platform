@@ -67,41 +67,41 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <h1>손해보험 AI 데이터 플랫폼</h1>
 <p class="lede">기간계 데이터 정합성 확보(사고 시점 계약 상태, 동일인 통합, 중복 청구), 약관·청구서류(OCR)·상담 녹취(STT) RAG 파이프라인, 고객–계약–상담 Graph DB 구축. Medallion(Bronze→Silver→Gold), Vector DB(Qdrant), Graph DB(Kùzu).</p>
 <p class="note">데이터는 전부 합성 데이터입니다. OCR·STT는 엔진 응답 형식 샘플이며, 범위는 후처리·적재·검색입니다.</p>
-<nav class="nav"><a href="#kpi">주요 성과</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#limits">한계</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
+<nav class="nav"><a href="#bg">프로젝트 배경</a><a href="#kpi">목표 지표</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#limits">고도화 계획</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
 </div></header>
 
+<section class="band" id="bg"><div class="wrap">
+<h2>프로젝트 배경: 삼성화재 AI 업무와 데이터 과제</h2>
+<div class="scroll"><table class="stack" id="task-t"><thead><tr><th>삼성화재 AI 업무 (공개 자료)</th><th>데이터 과제</th><th>프로젝트</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
 <section class="band" id="kpi"><div class="wrap">
-<h2>주요 성과 (KPI)</h2>
-<p class="note">기준선: 원천 데이터 그대로 사용(현재 계약 상태 스냅샷, 고정 길이 청크·필터 미적용, 동일인 통합 전). 측정 코드 src/kpi.py</p>
-<div class="scroll"><table class="stack" id="kpi-t"><thead><tr><th>프로젝트</th><th>목표 지표</th><th>기준선</th><th>결과</th></tr></thead><tbody></tbody></table></div>
-<h2 style="margin-top:32px">업계 AI 과제와 JD 매핑</h2>
-<p class="note">상담 녹취 STT, 기간계 데이터 정합성은 공개 자료가 없어 자동심사 공통 과제로 다뤘습니다.</p>
-<div class="scroll"><table class="stack" id="task-t"><thead><tr><th>업계 과제</th><th>데이터 과제</th><th>JD 업무</th><th>프로젝트</th></tr></thead><tbody></tbody></table></div>
+<h2>프로젝트 목표 지표</h2>
+<p class="note">기준선: 원천 데이터를 그대로 사용한 경우. 동일 정답셋으로 비교, 측정 코드 src/kpi.py</p>
+<div class="scroll"><table class="stack" id="kpi-t"><thead><tr><th>프로젝트</th><th>목표 지표</th><th>목표</th><th>기준선</th><th>결과</th><th>비고 (정의·수식)</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="career" style="background:var(--zone)"><div class="wrap">
-<h2>JD 요구사항별 실무 경력·프로젝트</h2>
-<p>적재 파이프라인·Medallion·고객 마트·DataOps·상담 메모 텍스트 처리는 실무 경험, 문서 파싱·임베딩·Vector DB·Graph DB는 개인 프로젝트로 보완.</p>
+<h2>핵심 역량과 실무 경력</h2>
+<p>적재 파이프라인·Medallion·고객 마트·DataOps·상담 메모 텍스트 처리는 실무에서 구축·운영, 문서 파싱·임베딩·Vector DB·Graph DB는 개인 프로젝트로 구현.</p>
 <p class="note">실무: 천재교과서 AI데이터플랫폼팀(2023.06–현재), 스터닝 서비스팀(2022.05–2023.06). 실무 수치는 해당 업무 측정값.</p>
-<div class="scroll"><table class="stack" id="career-t"><thead><tr><th>요구사항</th><th>실무 경력</th><th>실무 성과</th><th>개인 프로젝트</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll"><table class="stack" id="career-t"><thead><tr><th>역량</th><th>실무 경력</th><th>실무 성과</th><th>개인 프로젝트</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="rag"><div class="wrap">
 <div class="figs" id="figs"></div>
 <div class="grid2" style="margin-top:28px">
 <div>
-<h2>RAG 검색 품질 평가 (청킹 × 검색기 × 메타데이터 필터)</h2>
+<h2>RAG 검색 품질 평가</h2>
 <p>Hit@1: 고정 120자 청크 30% → 구조 기반 청크(조항·서류·대화 3턴) 62% → 메타데이터 필터(청구번호·상품) 적용 83% (Hit@3 95%).</p>
-<p class="note">진한 막대 Hit@1, 연한 막대 Hit@3. 질문 63개(약관 42·청구서류 21).</p>
+<p class="note">진한 막대 Hit@1, 연한 막대 Hit@3. 평가 질문 63개(약관 42·청구서류 21).</p>
 <div class="bars" id="bars"></div>
 </div>
 <div>
 <h3>답변 예시 (구조 기반 청크 · Hybrid · 필터)</h3>
 <p class="note">상위 3개 근거에서 질문과 가장 가까운 문장을 출처와 함께 인용하는 추출형 답변</p>
 <div id="demos"></div>
-<h3 style="margin-top:18px">1위로 못 찾은 질문</h3>
-<p class="note">주요 원인: 일상 표현과 약관 용어 불일치(누수 ↔ 일상생활배상책임). 개선 과제: 쿼리 재작성·동의어 사전. 순위 없음: OCR 저신뢰로 검수 큐 이관·임베딩 제외 서류.</p>
-<div class="scroll"><table class="stack" id="miss"><thead><tr><th>질문</th><th>정답 순위</th></tr></thead><tbody></tbody></table></div>
+
 </div>
 </div>
 </div></section>
@@ -139,9 +139,8 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 </div></section>
 
 <section class="band" id="limits"><div class="wrap">
-<h2>한계 및 개선 과제</h2>
-<p class="note">합성 데이터 기준이며, 탐지율 100%는 주입 패턴에 대한 규칙 검증 수준. 운영 시 실제 심사 결과를 정답으로 축적해 지표 추적 필요.</p>
-<div class="scroll"><table class="stack" id="lim-t"><thead><tr><th>프로젝트</th><th>한계</th><th>개선 과제 (기술·연구)</th></tr></thead><tbody></tbody></table></div>
+<h2>고도화 계획</h2>
+<div class="scroll"><table class="stack" id="lim-t"><thead><tr><th>영역</th><th>적용 기술</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <script>
@@ -165,15 +164,15 @@ $('figs').innerHTML = [
 ].map(([b, s]) => `<div class="fig"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
 
 const name = r => `${r.chunking === 'structure' ? '구조 기반' : '고정 120자'} · ${{dense:'Dense',sparse:'BM25',hybrid:'Hybrid'}[r.retriever]}`;
-$('bars').innerHTML = D.rag.map(r => `<div class="row${r === best ? ' best' : ''}"><div class="lab">${esc(name(r))}<small>${r.metadata_filter ? '메타데이터 필터' : '필터 없음'}</small></div>
+const shown = [base, D.rag.find(r => r.chunking === 'structure' && r.retriever === 'dense' && !r.metadata_filter), best];
+$('bars').innerHTML = shown.map(r => `<div class="row${r === best ? ' best' : ''}"><div class="lab">${esc(name(r))}<small>${r.metadata_filter ? '메타데이터 필터' : '필터 없음'}</small></div>
 <div class="track" title="Hit@1 ${pct(r['hit@1'])}, Hit@3 ${pct(r['hit@3'])}, MRR ${r['mrr@5']}"><div class="b3" style="width:${r['hit@3']*100}%"></div><div class="b1" style="width:${r['hit@1']*100}%"></div><em>${pct(r['hit@1'])} / ${pct(r['hit@3'])}</em></div></div>`).join('');
 $('demos').innerHTML = D.demos.map(d => `<div class="qa"><q>${esc(d.question)}</q>${esc(d.answer)}<br><code>${esc(d.citation)}</code></div>`).join('');
-$('miss').tBodies[0].innerHTML = D.misses.map(m => `<tr><td>${esc(m.question)}</td><td>${m.rank ? esc(m.rank) + '위' : '검색 제외(검수 큐)'}</td></tr>`).join('');
 
 $('career-t').tBodies[0].innerHTML = D.career.map(c => `<tr><td><b>${esc(c.jd)}</b></td><td>${esc(c.work)}</td><td>${esc(c.metric)}</td><td>${esc(c.proj)}</td></tr>`).join('');
-$('kpi-t').tBodies[0].innerHTML = D.kpi.map(k => `<tr><td><b>${esc(k.p)}</b></td><td>${esc(k.m)}</td><td>${esc(k.b)}</td><td><b>${esc(k.a)}</b></td></tr>`).join('');
-$('task-t').tBodies[0].innerHTML = D.tasks.map(t => `<tr><td>${esc(t.task)} <a href="${esc(t.url)}">${esc(t.src)}</a></td><td>${esc(t.de)}</td><td>${esc(t.jd)}</td><td>${esc(t.proj)}</td></tr>`).join('');
-$('lim-t').tBodies[0].innerHTML = D.limits.map(l => `<tr><td>${esc(l.p)}</td><td>${esc(l.lim)}</td><td>${esc(l.next)}</td></tr>`).join('');
+$('kpi-t').tBodies[0].innerHTML = D.kpi.map(k => `<tr><td><b>${esc(k.p)}</b></td><td>${esc(k.m)}</td><td>${esc(k.t)}</td><td>${esc(k.b)}</td><td><b>${esc(k.a)}</b></td><td class="note">${esc(k.n)}</td></tr>`).join('');
+$('task-t').tBodies[0].innerHTML = D.tasks.map(t => `<tr><td>${esc(t.task)} <a href="${esc(t.url)}">${esc(t.src)}</a></td><td>${esc(t.de)}</td><td>${esc(t.proj)}</td></tr>`).join('');
+$('lim-t').tBodies[0].innerHTML = D.limits.map(l => `<tr><td><b>${esc(l.p)}</b></td><td>${esc(l.next)}</td></tr>`).join('');
 const s = D.silver, b = D.bronze;
 const steps = [
   ['Bronze · 수집', [`원천 ${b.files}개 파일, 매니페스트(sha256·크기·적재 시각)`, `기간계 CSV ${b.by_source['기간계']} · 약관 PDF ${b.by_source['약관문서']} · OCR ${b.by_source['청구서류OCR']} · STT ${b.by_source['콜센터STT']}`, `중복 수신 ${b.duplicates}건 격리`]],

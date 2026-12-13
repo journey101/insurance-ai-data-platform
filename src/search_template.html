@@ -204,7 +204,6 @@ $('kpi-doc').innerHTML = chip('Hit@1', pc(K.project2.baseline['hit@1']), pc(K.pr
 const r0 = K.project1.review_baseline, r1 = K.project1.review_pipeline;
 $('kpi-claim').innerHTML = chip('수동심사 대상 재현율', pc(r0.recall), pc(r1.recall))
   + chip('수동심사 대상 정밀도', pc(r0.precision), pc(r1.precision))
-  + chip('자동심사 처리율(STP)', pc(K.project1.straight_through_baseline), pc(K.project1.straight_through_pipeline))
   + chip('보험사기 의심 탐지 정밀도', pc(K.project3.ring_baseline.precision), pc(K.project3.ring_pipeline.precision));
 
 // 첫 화면 예시

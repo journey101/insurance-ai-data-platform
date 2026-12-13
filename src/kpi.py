@@ -40,8 +40,6 @@ def project1():
     return {
         "target": "수동심사 대상 재현율 100%(오지급 0건), 정밀도 100%(불필요 심사 0건)",
         "review_baseline": pr(pred_base, gold), "review_pipeline": pr(pred_pit, gold),
-        "straight_through_baseline": round(1 - len(pred_base) / len(cl), 3),
-        "straight_through_pipeline": round(1 - len(pred_pit) / len(cl), 3),
         "claims": len(cl), "gold_review": len(gold),
         "duplicate_customer_rate_before": round(1 - cu.master_customer_id.nunique() / len(cu), 4),
         "duplicate_customer_rate_after": 0.0, "customers": len(cu), "persons": int(cu.master_customer_id.nunique()),
