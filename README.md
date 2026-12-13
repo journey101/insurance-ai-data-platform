@@ -4,6 +4,8 @@
 
 **결과 대시보드**: https://journey101.github.io/insurance-ai-data-platform/
 
+**사례 검색 페이지**: https://journey101.github.io/insurance-ai-data-platform/search.html (약관·청구서류·상담 녹취 검색, 청구번호로 사고일 기준 계약 상태·자동 심사 제외 사유 조회)
+
 ## 핵심 결과
 
 | 영역 | 결과 |
@@ -156,7 +158,7 @@ RAG의 답변 품질은 검색이 결정하고, 검색 품질은 **문서를 어
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-./run_all.sh   # 데이터 생성 → 파이프라인 → RAG 평가 → Graph DB → 대시보드
+./run_all.sh   # 데이터 생성 → 파이프라인 → RAG 평가 → Graph DB → 대시보드·사례 검색 페이지
 ```
 
 약관 PDF 생성에 한글 TTF 폰트가 필요합니다(`src/gen_data.py`의 `font_path`).
@@ -168,5 +170,6 @@ pip install -r requirements.txt
 | `src/embed.py`, `src/rag.py` | 임베딩, Dense·BM25·Hybrid 검색, 평가 |
 | `src/graph.py` | 그래프 데이터 사전, Kùzu 적재·검증, 업무 질의 |
 | `reports/` | 실행 결과 리포트와 대시보드 |
+| `search.html`, `src/build_search.py` | 사례 검색 페이지(브라우저 BM25 검색, 청구 단위 통합 조회) |
 
 Stack: Python, DuckDB, Parquet, Qdrant, Kùzu, scikit-learn, rank-bm25, pypdf

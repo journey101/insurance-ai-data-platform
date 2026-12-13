@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사례 검색 · 손해보험 AI Ready Data</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mute:light-dark(#4a5163,#9aa3ba);--zone:light-dark(#eef2ff,#131a33);--line:light-dark(#d5dcf2,#26304f);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff);--warn:light-dark(#c62a2f,#ff7b7f);--ok:light-dark(#127a43,#4cc38a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans KR",sans-serif;font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(28px,4vw,42px)}
+h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 10px;max-width:72ch}
+a{color:var(--co2)}
+.band{padding-block:clamp(24px,4vw,48px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.strip{background:#1240e0;color:#fff}.strip p{color:#dfe6ff}.strip a{color:#fff}
+.note{font-size:13px;color:var(--mute)}.strip .note{color:#c4d0ff}
+.tabs{display:flex;gap:8px;margin-top:18px}
+.tabs button{font:600 15px Inter,"Noto Sans KR",sans-serif;padding:10px 16px;border:1px solid #fff;background:transparent;color:#fff;border-radius:4px;cursor:pointer}
+.tabs button[aria-selected=true]{background:#fff;color:#1240e0}
+form{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+input[type=search],input[type=text]{flex:1 1 320px;font:16px Inter,"Noto Sans KR",sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+select,.btn{font:15px Inter,"Noto Sans KR",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+.btn{background:var(--co);border-color:var(--co);color:#fff;font-weight:600;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.chip{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--zone);color:var(--ink);cursor:pointer}
+.hit{border-top:1px solid var(--line);padding:12px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mute);margin-bottom:4px}
+.tag{font-size:12px;font-weight:600;padding:1px 7px;border-radius:3px;background:var(--zone);color:var(--co2)}
+mark{background:color-mix(in srgb,var(--co2) 22%,transparent);color:inherit;border-radius:2px}
+.card{border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+dl{display:grid;grid-template-columns:8em 1fr;gap:4px 10px;margin:0;font-size:14px}
+dt{color:var(--mute)}dd{margin:0}
+.verdict{padding:10px 12px;border-radius:4px;font-weight:600;margin-bottom:12px}
+.verdict.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.verdict.no{background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--warn)}
+.diff{color:var(--warn);font-weight:600}
+ul{margin:4px 0;padding-left:18px;font-size:14px}
+.doc{background:var(--zone);padding:8px 10px;border-radius:4px;font-size:13px;margin-top:6px;white-space:pre-wrap}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="band strip"><div class="wrap">
+<p class="note"><a href="./">← 결과 대시보드</a> · <a href="https://github.com/journey101/insurance-ai-data-platform">GitHub 코드</a></p>
+<h1>사례 검색</h1>
+<p>파이프라인을 거친 데이터를 직접 검색해 볼 수 있습니다. 약관·청구서류·상담 녹취를 질문으로 찾거나, 청구번호로 자동 심사 판단에 쓰는 데이터를 한 번에 조회합니다.</p>
+<p class="note">모든 데이터는 합성 데이터이며, 개인정보는 마스킹·가명처리된 Silver 데이터만 들어 있습니다. 검색은 브라우저 안에서만 실행됩니다.</p>
+<div class="tabs" role="tablist">
+<button role="tab" id="t-doc" aria-selected="true" aria-controls="p-doc">약관·서류·상담 검색</button>
+<button role="tab" id="t-claim" aria-selected="false" aria-controls="p-claim">청구 사례 조회</button>
+</div>
+</div></header>
+
+<main class="band"><div class="wrap">
+<section id="p-doc" role="tabpanel" aria-labelledby="t-doc">
+<h2>약관·청구서류·상담 녹취 검색</h2>
+<p class="note">구조 기반 청크(약관 조항, 서류 1건, 상담 3턴) 1,623개를 BM25(문자 bigram)로 검색합니다. 질문에 청구번호(CL00000)가 있으면 그 청구의 청크로 범위를 좁히는 메타데이터 필터가 자동으로 걸립니다. 브라우저에서 돌리기 위해 임베딩 검색은 빼고 키워드 검색만 씁니다.</p>
+<form id="f-doc">
+<input type="search" id="q" placeholder="예: 음주운전 사고도 자차 보상이 되나요?" aria-label="질문">
+<select id="src" aria-label="출처"><option value="">전체 출처</option><option value="terms">약관</option><option value="ocr">청구서류(OCR)</option><option value="stt">상담 녹취(STT)</option></select>
+<select id="prd" aria-label="상품"><option value="">전체 상품</option></select>
+<button class="btn">검색</button>
+</form>
+<div class="chips" id="qchips"></div>
+<p class="note" id="docinfo"></p>
+<div id="hits"></div>
+</section>
+
+<section id="p-claim" role="tabpanel" aria-labelledby="t-claim" hidden>
+<h2>청구 사례 조회</h2>
+<p class="note">청구 1건을 판단하는 데 필요한 계약·담보·약관·서류·상담을 모으고, 사고일 기준 계약 상태와 자동 심사 제외 사유를 보여 줍니다. 아래 사례는 기간계 데이터에서 실제로 자주 나오는 문제 유형입니다.</p>
+<form id="f-claim">
+<input type="text" id="cid" placeholder="청구번호 예: CL00004" aria-label="청구번호" autocomplete="off">
+<button class="btn">조회</button>
+</form>
+<div class="chips" id="cchips"></div>
+<div id="claim"></div>
+</section>
+</div></main>
+
+<script>
+const D = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won = n => n == null ? '-' : n.toLocaleString() + '원';
+const SRC = {terms: '약관', ocr: '청구서류', stt: '상담 녹취'};
+
+// 탭
+function tab(which) {
+  for (const t of ['doc', 'claim']) {
+    $('t-' + t).setAttribute('aria-selected', t === which);
+    $('p-' + t).hidden = t !== which;
+  }
+}
+$('t-doc').onclick = () => tab('doc');
+$('t-claim').onclick = () => tab('claim');
+
+// BM25 (문자 bigram, 공백 제거) — 파이프라인 평가와 같은 토큰화
+const toks = t => { t = t.replace(/\s+/g, ''); const o = []; for (let i = 0; i < t.length - 1; i++) o.push(t.slice(i, i + 2)); return o; };
+const docs = D.chunks.map(c => { const tf = new Map(); const tk = toks(c[4]); for (const w of tk) tf.set(w, (tf.get(w) || 0) + 1); return {tf, len: tk.length}; });
+const N = docs.length, avgdl = docs.reduce((a, d) => a + d.len, 0) / N;
+const df = new Map(); for (const d of docs) for (const w of d.tf.keys()) df.set(w, (df.get(w) || 0) + 1);
+const idf = w => { const n = df.get(w) || 0; return Math.log((N - n + 0.5) / (n + 0.5) + 1); };
+const K1 = 1.5, B = 0.75;
+function search(q, src, prd) {
+  const qt = [...new Set(toks(q))];
+  const m = q.toUpperCase().match(/CL\d{5}/);
+  const claimF = m ? m[0] : null;
+  const scored = [];
+  D.chunks.forEach((c, i) => {
+    if (src && c[1] !== src) return;
+    if (prd && c[1] === 'terms' && c[2] !== prd) return;
+    if (claimF && c[3] !== claimF) return;
+    const d = docs[i]; let s = 0;
+    for (const w of qt) { const f = d.tf.get(w); if (f) s += idf(w) * f * (K1 + 1) / (f + K1 * (1 - B + B * d.len / avgdl)); }
+    if (s > 0) scored.push([s, i]);
+  });
+  scored.sort((a, b) => b[0] - a[0]);
+  return {claimF, hits: scored.slice(0, 8)};
+}
+function highlight(text, q) {
+  const qt = new Set(toks(q)); let out = '';
+  const chars = [...text];
+  for (let i = 0; i < chars.length; i++) {
+    let j = i; while (j + 1 < chars.length && qt.has(chars[j] + chars[j + 1])) j++;
+    if (j > i) { out += '<mark>' + esc(chars.slice(i, j + 1).join('')) + '</mark>'; i = j; } else out += esc(chars[i]);
+  }
+  return out;
+}
+for (const [k, v] of Object.entries(D.products)) $('prd').insertAdjacentHTML('beforeend', `<option value="${esc(k)}">${esc(v)}</option>`);
+$('qchips').innerHTML = D.examples.questions.map(q => `<button class="chip" type="button">${esc(q)}</button>`).join('');
+$('qchips').onclick = e => { if (e.target.matches('.chip')) { $('q').value = e.target.textContent; runDoc(); } };
+function runDoc() {
+  const q = $('q').value.trim(); if (!q) return;
+  const {claimF, hits} = search(q, $('src').value, $('prd').value);
+  $('docinfo').textContent = `${hits.length ? '상위 ' + hits.length + '건' : '결과 없음'}${claimF ? ` · 메타데이터 필터: 청구번호 ${claimF}` : ''}`;
+  $('hits').innerHTML = hits.map(([s, i], r) => {
+    const c = D.chunks[i];
+    const claim = c[3] ? ` · <a href="#" data-claim="${esc(c[3])}">청구 ${esc(c[3])} 조회</a>` : '';
+    return `<div class="hit"><div class="meta"><span class="tag">${SRC[c[1]]}</span><span>${r + 1}위 · 점수 ${s.toFixed(2)}</span>${c[2] ? `<span>${esc(D.products[c[2]])}</span>` : ''}<span>${esc(c[0])}${claim}</span></div><div>${highlight(c[4], q)}</div></div>`;
+  }).join('');
+}
+$('f-doc').onsubmit = e => { e.preventDefault(); runDoc(); };
+$('hits').onclick = e => { const a = e.target.closest('[data-claim]'); if (a) { e.preventDefault(); $('cid').value = a.dataset.claim; tab('claim'); showClaim(); } };
+
+// 청구 사례 조회
+$('cchips').innerHTML = D.examples.claims.map(c => `<button class="chip" type="button" data-id="${esc(c.id)}">${esc(c.id)} · ${esc(c.label)}</button>`).join('');
+$('cchips').onclick = e => { const b = e.target.closest('.chip'); if (b) { $('cid').value = b.dataset.id; showClaim(); } };
+function showClaim() {
+  const id = $('cid').value.trim().toUpperCase();
+  const k = D.claims[id];
+  if (!k) { $('claim').innerHTML = `<p class="note">${esc(id)} 청구가 없습니다. CL00001~CL${String(Object.keys(D.claims).length).padStart(5, '0')} 범위로 입력하세요.</p>`; return; }
+  const changed = k.status_now !== k.status_at_accident;
+  $('claim').innerHTML = `<div class="card">
+  <div class="verdict ${k.excluded ? 'no' : 'ok'}">${k.excluded ? '자동 심사 제외 → 사람 검토: ' + k.reasons.map(esc).join(', ') : '자동 심사 대상: 데이터 검증 통과' + (k.shared ? ' · 단, 지급계좌 공유 고객이라 관계도 확인 권장' : '')}</div>
+  <div class="grid">
+   <div><h3>청구 ${esc(id)}</h3><dl>
+    <dt>담보</dt><dd>${esc(k.coverage)} (가입금액 ${won(k.sum_insured)})</dd>
+    <dt>사고일</dt><dd>${esc(k.accident)}</dd><dt>접수일</dt><dd>${esc(k.report)}</dd>
+    <dt>의료기관</dt><dd>${esc(k.hospital)}</dd><dt>청구 금액</dt><dd>${won(k.amount)}</dd><dt>처리 상태</dt><dd>${esc(k.claim_status)}</dd></dl></div>
+   <div><h3>계약 ${esc(k.policy)}</h3><dl>
+    <dt>상품</dt><dd>${esc(k.product)}</dd><dt>보장 기간</dt><dd>${esc(k.start)} ~ ${esc(k.end)}</dd>
+    <dt>사고일 기준 상태</dt><dd class="${k.status_at_accident !== '유지' ? 'diff' : ''}">${esc(k.status_at_accident)}</dd>
+    <dt>현재 상태</dt><dd>${esc(k.status_now)}${changed ? ' <span class="note">(현재 상태로 판정하면 결과가 달라짐)</span>' : ''}</dd></dl></div>
+   <div><h3>고객 ${esc(k.customer)}</h3><dl>
+    <dt>통합 고객번호</dt><dd>${esc(k.master)}${k.master !== k.customer ? ' <span class="diff">(동일인 중복 고객번호)</span>' : ''}</dd>
+    <dt>지역</dt><dd>${esc(k.region)}</dd>
+    <dt>계좌 공유</dt><dd class="${k.shared ? 'diff' : ''}">${k.shared ? `다른 고객 ${k.shared}명과 같은 지급계좌 (심사 확인 대상)` : '없음'}</dd></dl></div>
+  </div>
+  ${k.article ? `<h3 style="margin-top:16px">근거 약관: ${esc(k.article.title)}</h3><p style="font-size:14px">${esc(k.article.text)}</p>` : ''}
+  <h3 style="margin-top:16px">제출 서류 ${k.docs.length}건</h3>
+  ${k.docs.length ? k.docs.map(d => `<div class="doc"><b>${esc(d.type)}</b> · OCR 신뢰도 ${d.conf}${d.review ? ' · <span class="diff">검수 큐(임베딩 제외)</span>' : ''}\n${esc(d.text)}</div>`).join('') : '<p class="note">제출 서류 없음</p>'}
+  <h3 style="margin-top:16px">관련 상담 ${k.calls.length}건</h3>
+  ${k.calls.length ? '<ul>' + k.calls.map(c => `<li>${esc(c.date)} · ${esc(c.intent)}</li>`).join('') + '</ul>' : '<p class="note">관련 상담 없음</p>'}
+  </div>`;
+}
+$('f-claim').onsubmit = e => { e.preventDefault(); showClaim(); };
+
+// 첫 화면 예시
+$('q').value = D.examples.questions[0]; runDoc();
+$('cid').value = D.examples.claims[1].id; showClaim();
+</script>
+</body>
+</html>
