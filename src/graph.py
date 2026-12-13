@@ -94,12 +94,13 @@ RETURN c1.customer_id AS customer_a, c2.customer_id AS customer_b, n_shared AS s
        claims_a + claims_b AS claims, COALESCE(amt_a, 0) + COALESCE(amt_b, 0) AS amount
 ORDER BY shared_identifiers DESC, claims DESC"""},
     "심사_공유네트워크_의료기관집중": {
-        "purpose": "공유 네트워크 고객들의 청구가 특정 의료기관에 몰리는지 확인",
+        "purpose": "계좌를 공유하는 서로 다른 고객이 모두 같은 의료기관에서 청구했는지 확인(한쪽만 청구한 가족 계좌 등록자는 제외)",
         "cypher": """
 MATCH (c1:Customer)-[:USES_ACCOUNT]->(a:Account)<-[:USES_ACCOUNT]-(c2:Customer)
-WHERE c1.customer_id <> c2.customer_id
-MATCH (c1)-[:FILED]->(k:Claim)-[:TREATED_AT]->(h:Hospital)
-RETURN SUBSTRING(a.account_hash, 1, 8) AS account, h.name AS hospital, COUNT(DISTINCT k) AS claims, COLLECT(DISTINCT c1.customer_id) AS customers
+WHERE c1.customer_id < c2.customer_id
+MATCH (c1)-[:FILED]->(k1:Claim)-[:TREATED_AT]->(h:Hospital)<-[:TREATED_AT]-(k2:Claim)<-[:FILED]-(c2)
+RETURN SUBSTRING(a.account_hash, 1, 8) AS account, h.name AS hospital, c1.customer_id AS customer_a, c2.customer_id AS customer_b,
+       COUNT(DISTINCT k1) + COUNT(DISTINCT k2) AS claims
 ORDER BY claims DESC LIMIT 10"""},
     "보상_청구단위_통합조회": {
         "purpose": "보상 담당자·보상 AI가 청구 1건을 판단할 때 필요한 계약·담보·약관·서류·상담을 한 번에 조회(GraphRAG 컨텍스트)",

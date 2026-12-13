@@ -33,7 +33,7 @@
    "EVIDENCES": 371
   }
  },
- "load_sec": 0.64,
+ "load_sec": 1.4,
  "checks": [
   {
    "check": "Customer 노드 수 일치",
@@ -187,7 +187,7 @@
    "cypher": "MATCH (c1:Customer)-[:USES_ACCOUNT|USES_PHONE]->(x)<-[:USES_ACCOUNT|USES_PHONE]-(c2:Customer)\nWHERE c1.customer_id < c2.customer_id AND c1.master_customer_id <> c2.master_customer_id\nWITH c1, c2, COUNT(DISTINCT x) AS n_shared\nOPTIONAL MATCH (c1)-[:FILED]->(k1:Claim)\nWITH c1, c2, n_shared, COUNT(k1) AS claims_a, SUM(k1.amount) AS amt_a\nOPTIONAL MATCH (c2)-[:FILED]->(k2:Claim)\nWITH c1, c2, n_shared, claims_a, amt_a, COUNT(k2) AS claims_b, SUM(k2.amount) AS amt_b\nWHERE claims_a + claims_b > 0\nRETURN c1.customer_id AS customer_a, c2.customer_id AS customer_b, n_shared AS shared_identifiers,\n       claims_a + claims_b AS claims, COALESCE(amt_a, 0) + COALESCE(amt_b, 0) AS amount\nORDER BY shared_identifiers DESC, claims DESC",
    "params": {},
    "rows": 15,
-   "ms": 21.8,
+   "ms": 28.7,
    "result": [
     {
      "customer_a": "CU0122",
@@ -297,102 +297,81 @@
    ]
   },
   "심사_공유네트워크_의료기관집중": {
-   "purpose": "공유 네트워크 고객들의 청구가 특정 의료기관에 몰리는지 확인",
-   "cypher": "MATCH (c1:Customer)-[:USES_ACCOUNT]->(a:Account)<-[:USES_ACCOUNT]-(c2:Customer)\nWHERE c1.customer_id <> c2.customer_id\nMATCH (c1)-[:FILED]->(k:Claim)-[:TREATED_AT]->(h:Hospital)\nRETURN SUBSTRING(a.account_hash, 1, 8) AS account, h.name AS hospital, COUNT(DISTINCT k) AS claims, COLLECT(DISTINCT c1.customer_id) AS customers\nORDER BY claims DESC LIMIT 10",
+   "purpose": "계좌를 공유하는 서로 다른 고객이 모두 같은 의료기관에서 청구했는지 확인(한쪽만 청구한 가족 계좌 등록자는 제외)",
+   "cypher": "MATCH (c1:Customer)-[:USES_ACCOUNT]->(a:Account)<-[:USES_ACCOUNT]-(c2:Customer)\nWHERE c1.customer_id < c2.customer_id\nMATCH (c1)-[:FILED]->(k1:Claim)-[:TREATED_AT]->(h:Hospital)<-[:TREATED_AT]-(k2:Claim)<-[:FILED]-(c2)\nRETURN SUBSTRING(a.account_hash, 1, 8) AS account, h.name AS hospital, c1.customer_id AS customer_a, c2.customer_id AS customer_b,\n       COUNT(DISTINCT k1) + COUNT(DISTINCT k2) AS claims\nORDER BY claims DESC LIMIT 10",
    "params": {},
    "rows": 10,
-   "ms": 10.1,
+   "ms": 20.9,
    "result": [
     {
-     "account": "ebd87ef2",
+     "account": "f028f84c",
+     "hospital": "새봄내과",
+     "customer_a": "CU0011",
+     "customer_b": "CU0012",
+     "claims": 5
+    },
+    {
+     "account": "f028f84c",
      "hospital": "푸른한방병원",
-     "claims": 6,
-     "customers": [
-      "CU0121",
-      "CU0123",
-      "CU0122",
-      "CU0124"
-     ]
+     "customer_a": "CU0011",
+     "customer_b": "CU0014",
+     "claims": 4
     },
     {
-     "account": "add5e1a4",
-     "hospital": "한빛정형외과",
-     "claims": 5,
-     "customers": [
-      "CU0052",
-      "CU0053",
-      "CU0051"
-     ]
-    },
-    {
-     "account": "89fb2223",
+     "account": "bcd52f44",
      "hospital": "새봄내과",
-     "claims": 5,
-     "customers": [
-      "CU0011",
-      "CU0012"
-     ]
+     "customer_a": "CU0052",
+     "customer_b": "CU0053",
+     "claims": 4
     },
     {
-     "account": "89fb2223",
+     "account": "09ae7432",
      "hospital": "푸른한방병원",
-     "claims": 4,
-     "customers": [
-      "CU0011",
-      "CU0014"
-     ]
+     "customer_a": "CU0121",
+     "customer_b": "CU0123",
+     "claims": 4
     },
     {
-     "account": "add5e1a4",
-     "hospital": "새봄내과",
-     "claims": 4,
-     "customers": [
-      "CU0053",
-      "CU0052"
-     ]
+     "account": "09ae7432",
+     "hospital": "푸른한방병원",
+     "customer_a": "CU0121",
+     "customer_b": "CU0124",
+     "claims": 4
     },
     {
-     "account": "ebd87ef2",
+     "account": "09ae7432",
      "hospital": "한빛정형외과",
-     "claims": 4,
-     "customers": [
-      "CU0122",
-      "CU0123"
-     ]
+     "customer_a": "CU0122",
+     "customer_b": "CU0123",
+     "claims": 4
     },
     {
-     "account": "89fb2223",
+     "account": "bcd52f44",
      "hospital": "한빛정형외과",
-     "claims": 3,
-     "customers": [
-      "CU0012",
-      "CU0011",
-      "CU0013"
-     ]
+     "customer_a": "CU0052",
+     "customer_b": "CU0053",
+     "claims": 4
     },
     {
-     "account": "68e92bca",
-     "hospital": "바른척추병원",
-     "claims": 1,
-     "customers": [
-      "CU0131"
-     ]
+     "account": "09ae7432",
+     "hospital": "푸른한방병원",
+     "customer_a": "CU0121",
+     "customer_b": "CU0122",
+     "claims": 4
     },
     {
-     "account": "09cbccbd",
+     "account": "bcd52f44",
      "hospital": "한빛정형외과",
-     "claims": 1,
-     "customers": [
-      "CU0188"
-     ]
+     "customer_a": "CU0051",
+     "customer_b": "CU0053",
+     "claims": 3
     },
     {
-     "account": "ebd87ef2",
-     "hospital": "새봄내과",
-     "claims": 1,
-     "customers": [
-      "CU0123"
-     ]
+     "account": "bcd52f44",
+     "hospital": "한빛정형외과",
+     "customer_a": "CU0051",
+     "customer_b": "CU0052",
+     "claims": 3
     }
    ]
   },
@@ -403,7 +382,7 @@
     "claim_id": "CL00004"
    },
    "rows": 1,
-   "ms": 15.6,
+   "ms": 19.0,
    "result": [
     {
      "customer": "CU0230",
@@ -432,7 +411,7 @@
    "cypher": "MATCH (k:Claim)-[:UNDER_POLICY]->(p:Policy), (k)-[:CLAIMS_COVERAGE]->(cv:Coverage)\nOPTIONAL MATCH (p)-[hc:HAS_COVERAGE]->(cv)\nWITH k, p, cv, hc\nWHERE hc IS NULL OR k.pit_policy_status <> '유지'\nRETURN k.claim_id AS claim, p.policy_id AS policy, k.pit_policy_status AS status_at_accident, p.status AS status_now, cv.name AS coverage, hc IS NULL AS coverage_missing\nORDER BY claim LIMIT 20",
    "params": {},
    "rows": 10,
-   "ms": 4.7,
+   "ms": 6.4,
    "result": [
     {
      "claim": "CL00252",
@@ -521,7 +500,7 @@
    "cypher": "MATCH (k:Claim) WHERE k.status IN ['접수', '심사중']\nOPTIONAL MATCH (d:Document)-[:EVIDENCES]->(k)\nWITH k, COUNT(d) AS n_docs, SUM(CASE WHEN d.needs_review THEN 1 ELSE 0 END) AS n_review\nWHERE n_docs = 0 OR n_review > 0\nRETURN k.claim_id AS claim, k.status AS status, n_docs, n_review ORDER BY n_review DESC, claim LIMIT 20",
    "params": {},
    "rows": 20,
-   "ms": 11.8,
+   "ms": 14.0,
    "result": [
     {
      "claim": "CL00002",
@@ -620,16 +599,16 @@
    "cypher": "MATCH (cu:Customer)-[:CALLED]->(cs:Consultation {intent: '추가가입'})\nMATCH (cu)-[:HOLDS]->(p:Policy {status: '유지'})-[:SOLD_BY]->(ag:Agent)\nWHERE NOT EXISTS { MATCH (cu)-[:HOLDS]->(:Policy {status: '유지'})-[:OF_PRODUCT]->(:Product {line: '장기'}) }\nRETURN ag.agent_id AS agent, ag.channel AS channel, COUNT(DISTINCT cu) AS target_customers, COLLECT(DISTINCT cu.customer_id)[1:6] AS sample\nORDER BY target_customers DESC LIMIT 10",
    "params": {},
    "rows": 10,
-   "ms": 10.2,
+   "ms": 12.5,
    "result": [
     {
      "agent": "AG013",
      "channel": "전속설계사",
      "target_customers": 5,
      "sample": [
-      "CU0275",
       "CU0039",
       "CU0051",
+      "CU0275",
       "CU0294",
       "CU0290"
      ]
@@ -639,10 +618,10 @@
      "channel": "전속설계사",
      "target_customers": 4,
      "sample": [
-      "CU0290",
+      "CU0002",
       "CU0045",
-      "CU0275",
-      "CU0002"
+      "CU0290",
+      "CU0275"
      ]
     },
     {
@@ -650,10 +629,10 @@
      "channel": "GA",
      "target_customers": 4,
      "sample": [
-      "CU0142",
       "CU0039",
+      "CU0296",
       "CU0045",
-      "CU0296"
+      "CU0142"
      ]
     },
     {
@@ -662,25 +641,7 @@
      "target_customers": 3,
      "sample": [
       "CU0076",
-      "CU0195",
-      "CU0247"
-     ]
-    },
-    {
-     "agent": "AG004",
-     "channel": "전속설계사",
-     "target_customers": 2,
-     "sample": [
-      "CU0017",
-      "CU0044"
-     ]
-    },
-    {
-     "agent": "AG008",
-     "channel": "GA",
-     "target_customers": 2,
-     "sample": [
-      "CU0118",
+      "CU0247",
       "CU0195"
      ]
     },
@@ -703,20 +664,38 @@
      ]
     },
     {
+     "agent": "AG004",
+     "channel": "전속설계사",
+     "target_customers": 2,
+     "sample": [
+      "CU0044",
+      "CU0017"
+     ]
+    },
+    {
+     "agent": "AG008",
+     "channel": "GA",
+     "target_customers": 2,
+     "sample": [
+      "CU0195",
+      "CU0118"
+     ]
+    },
+    {
      "agent": "AG002",
      "channel": "다이렉트(CM)",
      "target_customers": 2,
      "sample": [
-      "CU0135",
-      "CU0171"
+      "CU0171",
+      "CU0135"
      ]
     },
     {
-     "agent": "AG020",
-     "channel": "방카슈랑스",
+     "agent": "AG019",
+     "channel": "다이렉트(CM)",
      "target_customers": 1,
      "sample": [
-      "CU0081"
+      "CU0110"
      ]
     }
    ]
@@ -726,7 +705,7 @@
    "cypher": "MATCH (cu:Customer)-[:CALLED]->(cs:Consultation)\nWHERE cs.intent IN ['해지문의', '불만']\nMATCH (cu)-[:HOLDS]->(p:Policy {status: '유지'})\nOPTIONAL MATCH (cu)-[:FILED]->(k:Claim {status: '부지급'})\nWITH cu, COUNT(DISTINCT cs) AS risk_calls, COUNT(DISTINCT k) AS denied_claims, SUM(DISTINCT p.premium_monthly) AS premium\nWHERE risk_calls >= 1\nRETURN cu.customer_id AS customer, risk_calls, denied_claims, premium\nORDER BY denied_claims DESC, risk_calls DESC, premium DESC LIMIT 15",
    "params": {},
    "rows": 15,
-   "ms": 5.6,
+   "ms": 8.0,
    "result": [
     {
      "customer": "CU0123",

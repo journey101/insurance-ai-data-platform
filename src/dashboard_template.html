@@ -163,7 +163,7 @@ $('figs').innerHTML = [
   [passed + ' / ' + D.checks.length, '자동 품질 검사 통과'],
 ].map(([b, s]) => `<div class="fig"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
 
-const name = r => `${r.chunking === 'structure' ? '구조 기반' : '고정 120자'} · ${{dense:'Dense',sparse:'BM25',hybrid:'Hybrid'}[r.retriever]}`;
+const name = r => `${r.chunking === 'structure' ? '구조 기반' : '고정 120자'} · ${{dense:'Dense(LSA)',sparse:'BM25',hybrid:'Hybrid(LSA+BM25)'}[r.retriever]}`;
 const shown = [base, D.rag.find(r => r.chunking === 'structure' && r.retriever === 'dense' && !r.metadata_filter), best];
 $('bars').innerHTML = shown.map(r => `<div class="row${r === best ? ' best' : ''}"><div class="lab">${esc(name(r))}<small>${r.metadata_filter ? '메타데이터 필터' : '필터 없음'}</small></div>
 <div class="track" title="Hit@1 ${pct(r['hit@1'])}, Hit@3 ${pct(r['hit@3'])}, MRR ${r['mrr@5']}"><div class="b3" style="width:${r['hit@3']*100}%"></div><div class="b1" style="width:${r['hit@1']*100}%"></div><em>${pct(r['hit@1'])} / ${pct(r['hit@3'])}</em></div></div>`).join('');
