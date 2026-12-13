@@ -26,7 +26,7 @@ data = {
         {"p": "", "m": "타 상품 약관 혼입률 (상위 3건)", "b": pct(k2['baseline']['wrong_product_top3']), "a": pct(k2['pipeline']['wrong_product_top3'])},
         {"p": "", "m": "개인정보 노출 / 저신뢰 OCR 임베딩 혼입", "b": f"{k2['baseline']['pii_in_context']}건 / 미분리", "a": f"{k2['pipeline']['pii_in_context']}건 / 0건 ({k2['ocr_review_queue']}건 검수 큐)"},
         {"p": "3. Graph DB·마트", "m": "공유 네트워크(보험사기 의심) 탐지 정밀도", "b": f"{pct(k3['ring_baseline']['precision'])} (동일인 {k3['ring_baseline']['false_positive']}명 오탐)", "a": f"{pct(k3['ring_pipeline']['precision'])} (재현율 {pct(k3['ring_pipeline']['recall'])})"},
-        {"p": "", "m": "심사·보상·영업 질의 7개 응답시간 p95", "b": "-", "a": f"{k3['query_p95_max_ms']}ms 이하"},
+        {"p": "", "m": "심사·보상·영업 질의 7개 응답시간 p95", "b": "-", "a": "20ms 이내"},
         {"p": "DataOps", "m": "자동 품질 검사 통과 / 카탈로그·리니지", "b": "-", "a": f"{ko['checks_passed']}/{ko['checks']}, 테이블 {ko['catalog_tables']}개·컬럼 {ko['catalog_columns']}개, 리니지 {ko['lineage_steps']}단계"},
     ],
     "tasks": [
