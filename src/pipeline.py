@@ -172,7 +172,7 @@ def bronze():
     n_dup = int(man["duplicate_of"].notna().sum())
     check("bronze", "중복 수신 파일 격리", True, f"{n_dup}건 격리(sha256 동일)")
     check("bronze", "원천별 수신 건수 > 0", all(man.groupby("source_system").size() > 0), man.groupby("source_system").size().to_dict())
-    lineage("raw/*", "ingest+manifest(sha256 dedupe)", "bronze/*")
+    lineage("raw/*", "적재·매니페스트 기록(sha256 중복 수신 격리)", "bronze/core|terms|ocr|stt")
     return {"files": len(man), "duplicates": n_dup, "by_source": man.groupby("source_system").size().to_dict(), "sec": round(time.time() - t0, 2)}
 
 
@@ -314,6 +314,7 @@ def silver():
     }, open(os.path.join(ROOT, "reports", "pseudonymization_log.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for n in ["policies", "products", "coverages", "policy_coverages", "agents", "policy_status_history"]:
         core[n].to_parquet(os.path.join(SILVER, f"{n}.parquet"), index=False)
+    lineage("bronze/core/*.csv", "계약·상품·담보·설계사 기준 정보와 계약 상태 이력 적재", "silver/policies|products|coverages|policy_coverages|agents|policy_status_history.parquet")
     lineage("bronze/core/*.csv", "개인정보 컬럼 삭제·HMAC-SHA256 가명처리", "silver/customers|claims.parquet")
     lineage("bronze/core/code_master.csv", "레거시 코드 표준화", "silver/claims.parquet")
     lineage("bronze/core/customers.csv", "주민번호 가명키로 동일인 통합(master_customer_id)", "silver/customers.parquet")
@@ -332,7 +333,7 @@ def silver():
         ch.to_parquet(os.path.join(SILVER, f"chunks_{strat}.parquet"), index=False)
         chunk_stats[strat] = {"chunks": len(ch), "mean_len": round(float(ch.text.str.len().mean()), 1)}
         check("silver", f"청크 PII 잔존 0건({strat})", not ch.text.map(has_pii).any(), f"{int(ch.text.map(has_pii).sum())}건")
-    lineage("silver/terms|claim_docs|call_turns", "청킹(fixed 120자 / 구조 기반: 조항·서류·3턴 윈도)", "silver/chunks_*.parquet")
+    lineage("silver/terms_articles|claim_docs|call_turns", "청킹(fixed 120자 / 구조 기반: 조항·서류·3턴 윈도)", "silver/chunks_*.parquet")
 
     # 품질 검사
     check("silver", "약관 조항 파싱 수 = 원천 조항 수", len(terms) == 21, f"{len(terms)}개 조항")

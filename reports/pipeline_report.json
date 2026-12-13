@@ -1053,8 +1053,13 @@
  "lineage": [
   {
    "from": "raw/*",
-   "transform": "ingest+manifest(sha256 dedupe)",
-   "to": "bronze/*"
+   "transform": "적재·매니페스트 기록(sha256 중복 수신 격리)",
+   "to": "bronze/core|terms|ocr|stt"
+  },
+  {
+   "from": "bronze/core/*.csv",
+   "transform": "계약·상품·담보·설계사 기준 정보와 계약 상태 이력 적재",
+   "to": "silver/policies|products|coverages|policy_coverages|agents|policy_status_history.parquet"
   },
   {
    "from": "bronze/core/*.csv",
@@ -1092,7 +1097,7 @@
    "to": "silver/calls|call_turns.parquet"
   },
   {
-   "from": "silver/terms|claim_docs|call_turns",
+   "from": "silver/terms_articles|claim_docs|call_turns",
    "transform": "청킹(fixed 120자 / 구조 기반: 조항·서류·3턴 윈도)",
    "to": "silver/chunks_*.parquet"
   },

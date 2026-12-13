@@ -87,6 +87,6 @@
   "checks_passed": 53,
   "catalog_tables": 15,
   "catalog_columns": 109,
-  "lineage_steps": 11
+  "lineage_steps": 12
  }
 }

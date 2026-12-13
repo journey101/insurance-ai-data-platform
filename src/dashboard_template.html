@@ -47,6 +47,14 @@ table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-weight:600;color:var(--mute);font-size:13px}
 .scroll{overflow-x:auto}
+#lin-g{display:block;margin-top:10px;font-family:inherit}
+#lin-g .ds rect{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+#lin-g .ds text{fill:var(--ink);font-size:11.5px}
+#lin-g .ds .tag{font-size:10px;font-weight:600}
+#lin-g .job rect{fill:var(--zone);stroke:var(--co2);stroke-width:1.5}
+#lin-g .job text{fill:var(--ink);font-size:11px}
+#lin-g path{fill:none;stroke:var(--mute);stroke-width:1.2;opacity:.55}
+#lin-g .hd{fill:var(--mute);font-size:12px;font-weight:600}
 pre{overflow-x:auto;background:var(--zone);padding:12px;font-size:13px;border-radius:4px;margin:8px 0}
 details{border-top:1px solid var(--line);padding:10px 0}
 summary{cursor:pointer;font-weight:600;min-height:32px}
@@ -135,7 +143,11 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <p>파이프라인·그래프 적재 후 자동 실행, 결과 리포트 저장.</p>
 <ul class="checks" id="checks"></ul>
 <h3 style="margin-top:22px">리니지</h3>
+<p class="note">데이터셋(사각형)과 변환 작업(파란 둥근 상자)의 의존 관계. 파이프라인 실행 시 기록한 입력 → 변환 → 출력 단계에서 자동으로 그립니다.</p>
+<div class="scroll"><svg id="lin-g" role="img" aria-label="리니지 그래프"></svg></div>
+<details><summary>표로 보기</summary>
 <div class="scroll"><table class="stack" id="lin"><thead><tr><th>입력</th><th>변환</th><th>출력</th></tr></thead><tbody></tbody></table></div>
+</details>
 </div></section>
 
 <section class="band" id="tech"><div class="wrap">
@@ -212,6 +224,55 @@ $('core').querySelector('tbody').innerHTML = [
 $('checks').innerHTML = D.checks.map(c => `<li><span class="${c.passed ? 'pass' : 'fail'}">${c.passed ? '통과' : '실패'}</span> ${esc(c.layer)} · ${esc(c.check)} <span class="note">${esc(typeof c.detail === 'object' ? JSON.stringify(c.detail) : c.detail)}</span></li>`).join('');
 $('opsh').textContent = `DataOps: 품질 검사 ${passed}/${D.checks.length} 통과`;
 $('lin').tBodies[0].innerHTML = D.lineage.map(l => `<tr><td>${esc(l.from)}</td><td>${esc(l.transform)}</td><td>${esc(l.to)}</td></tr>`).join('');
+{
+  // 리니지 그래프: 데이터셋 ↔ 변환 작업을 노드로 두고 최장 경로 기준으로 열을 나눈다
+  const dsKeys = path => {
+    const i = path.indexOf('/'), layer = path.slice(0, i), rest = path.slice(i + 1);
+    if (layer === 'raw') return [{id: 'raw', layer, name: '기간계·문서·녹취'}];
+    const body = layer === 'bronze' ? rest.split('/')[0] : rest.replace(/\.(parquet|csv|json|pdf)$/, '');
+    return body.split('|').map(n => ({id: layer + '/' + n, layer, name: n}));
+  };
+  const nodes = new Map(), edges = [];
+  D.lineage.forEach((l, i) => {
+    const job = {id: 'job' + i, kind: 'job', name: l.transform};
+    nodes.set(job.id, job);
+    dsKeys(l.from).forEach(d => { if (!nodes.has(d.id)) nodes.set(d.id, {...d, kind: 'ds'}); edges.push([d.id, job.id]); });
+    dsKeys(l.to).forEach(d => { if (!nodes.has(d.id)) nodes.set(d.id, {...d, kind: 'ds'}); edges.push([job.id, d.id]); });
+  });
+  const preds = id => edges.filter(e => e[1] === id).map(e => e[0]);
+  const depth = new Map();
+  const dep = id => { if (depth.has(id)) return depth.get(id); const p = preds(id); const v = p.length ? 1 + Math.max(...p.map(dep)) : 0; depth.set(id, v); return v; };
+  nodes.forEach((_, id) => dep(id));
+  const maxD = Math.max(...depth.values());
+  nodes.forEach((n, id) => { if (n.kind === 'ds' && n.layer === 'gold') depth.set(id, maxD); });
+  const cols = Array.from({length: maxD + 1}, () => []);
+  nodes.forEach((n, id) => cols[depth.get(id)].push(n));
+  const cw = ch => /[\u3131-\uD79D]/.test(ch) ? 11.2 : /[A-Z]/.test(ch) ? 7.3 : 6.2;
+  const wrap = (t, max) => { const out = []; let cur = '', w = 0, cut = -1; for (const ch of t) { if (w + cw(ch) > max) { if (cut > 0) { out.push(cur.slice(0, cut).trim()); cur = cur.slice(cut); } else { out.push(cur.trim()); cur = ''; } w = [...cur].reduce((a, c) => a + cw(c), 0); cut = -1; } cur += ch; w += cw(ch); if (/[\s·,(/_]/.test(ch)) cut = ch === '(' ? cur.length - 1 : cur.length; } if (cur.trim()) out.push(cur.trim()); return out; };
+  const colW = 136, boxW = 120, gapY = 12, top = 34;
+  nodes.forEach(n => { n.lines = wrap(n.name, boxW - 18); n.h = n.kind === 'job' ? 12 + n.lines.length * 15 : 25 + n.lines.length * 15; });
+  const place = () => cols.forEach((c, ci) => { let y = top; c.forEach(n => { n.x = 10 + ci * colW; n.y = y; y += n.h + gapY; }); });
+  place();
+  for (let it = 0; it < 4; it++) {
+    cols.forEach((c, ci) => { if (!ci) return; c.forEach(n => { const p = preds(n.id).map(id => nodes.get(id)); n.bc = p.length ? p.reduce((a, q) => a + q.y + q.h / 2, 0) / p.length : n.y; }); c.sort((a, b) => a.bc - b.bc); });
+    place();
+  }
+  const H = Math.max(...[...nodes.values()].map(n => n.y + n.h)) + 12, W = 20 + cols.length * colW - (colW - boxW);
+  const g = $('lin-g'); g.setAttribute('width', W); g.setAttribute('height', H); g.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const tagC = {raw: 'var(--mute)', bronze: '#b4690e', silver: '#6b7280', gold: '#b8860b'};
+  const heads = {raw: '원천', bronze: 'Bronze', silver: 'Silver', gold: 'Gold'};
+  let out = '';
+  const seen = new Set(); cols.forEach((c, ci) => { const ds = c.find(n => n.kind === 'ds'); if (ds && !seen.has(ds.layer)) { seen.add(ds.layer); out += `<text class="hd" x="${10 + ci * colW}" y="18">${heads[ds.layer]}</text>`; } });
+  edges.forEach(([a, b]) => { const s = nodes.get(a), t = nodes.get(b); const x1 = s.x + boxW, y1 = s.y + s.h / 2, x2 = t.x, y2 = t.y + t.h / 2, mx = (x1 + x2) / 2; out += `<path d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}"/>`; });
+  nodes.forEach(n => {
+    if (n.kind === 'job') {
+      out += `<g class="job"><title>${esc(n.name)}</title><rect x="${n.x}" y="${n.y}" width="${boxW}" height="${n.h}" rx="10"/>` + n.lines.map((l, i) => `<text x="${n.x + 9}" y="${n.y + 19 + i * 15}">${esc(l)}</text>`).join('') + '</g>';
+    } else {
+      out += `<g class="ds"><title>${esc(n.id)}</title><rect x="${n.x}" y="${n.y}" width="${boxW}" height="${n.h}" rx="2"/><text class="tag" x="${n.x + 8}" y="${n.y + 14}" style="fill:${tagC[n.layer]}">${heads[n.layer].toUpperCase()}</text>` + n.lines.map((l, i) => `<text x="${n.x + 8}" y="${n.y + 31 + i * 15}">${esc(l)}</text>`).join('') + '</g>';
+    }
+  });
+  g.innerHTML = out;
+}
 
 const svg = $('schema');
 const pos = {Customer:[.5,.5],Policy:[.78,.32],Product:[.95,.12],Coverage:[.92,.5],TermsArticle:[.92,.8],Agent:[.62,.08],Claim:[.5,.82],Hospital:[.25,.96],Account:[.12,.62],Phone:[.1,.32],Consultation:[.28,.14],Document:[.72,.96]};
