@@ -18,6 +18,22 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
+# 약관 PDF용 한글 TrueType 폰트: KR_FONT_PATH 환경변수 → OS별 기본 경로 순서로 찾는다
+FONT_CANDIDATES = [
+    "/usr/share/fonts/truetype/nanum/NanumGothic.ttf",          # Linux(fonts-nanum)
+    "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc",             # Linux(fonts-wqy-zenhei)
+    "/System/Library/Fonts/Supplemental/AppleGothic.ttf",       # macOS
+    "/Library/Fonts/NanumGothic.ttf",                           # macOS(나눔고딕 설치 시)
+    "C:/Windows/Fonts/malgun.ttf",                              # Windows(맑은 고딕)
+]
+
+
+def korean_font():
+    for path in [os.environ.get("KR_FONT_PATH")] + FONT_CANDIDATES:
+        if path and os.path.exists(path):
+            return path
+    sys.exit("한글 TrueType 폰트를 찾지 못했습니다. KR_FONT_PATH 환경변수에 .ttf 경로를 지정하세요.")
+
 SEED = 42
 rnd = random.Random(SEED)
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "data/raw"
@@ -299,8 +315,7 @@ def main():
         write_csv(os.path.join(core, f"{name}.csv"), rows)
 
     # ---------- 약관 PDF ----------
-    font_path = "/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"
-    pdfmetrics.registerFont(TTFont("KR", font_path, subfontIndex=0))
+    pdfmetrics.registerFont(TTFont("KR", korean_font(), subfontIndex=0))
     os.makedirs(os.path.join(ROOT, "terms"), exist_ok=True)
     eval_rows = []
     for p in PRODUCTS:

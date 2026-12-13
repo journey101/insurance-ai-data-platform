@@ -198,40 +198,81 @@
 
 ## 실행
 
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-./run_all.sh   # 데이터 생성 → 파이프라인 → RAG 평가 → Graph DB → 목표 지표 측정 → 대시보드·사례 검색 페이지
-```
+검토 목적에 따라 두 가지 방법이 있습니다. 결과 화면만 확인하려면 1번, 데이터 생성부터 지표 측정까지 직접 재현하려면 2번을 실행합니다.
 
-약관 PDF 생성에 한글 TTF 폰트가 필요합니다(`src/gen_data.py`의 `font_path`).
+### 1. 대시보드·사례 검색 화면 보기
 
-### 대시보드·사례 검색 화면 로컬 실행
-
-페이지는 데이터가 내장된 단일 HTML 파일이라 외부 호출 없이 동작합니다. 저장소 루트의 `index.html`(대시보드)과 `search.html`(사례 검색)을 로컬 웹 서버로 띄웁니다.
-
-**1) 저장소에 생성된 페이지 바로 보기** (패키지 설치 불필요)
+페이지는 데이터가 내장된 단일 HTML 파일이라 패키지 설치 없이 동작합니다.
 
 ```bash
 git clone https://github.com/journey101/insurance-ai-data-platform.git
 cd insurance-ai-data-platform
-python -m http.server 8000
+python -m http.server 8000      # macOS는 python3
 ```
 
 - 사례 검색: http://localhost:8000/search.html
 - 대시보드: http://localhost:8000/
 - 종료: 터미널에서 `Ctrl + C`
+- 웹 서버 없이 `search.html`, `index.html` 파일을 브라우저로 직접 열어도 동작합니다.
 
-**2) 파이프라인을 다시 실행해 새로 생성한 페이지 보기**
+### 2. 파이프라인 재현
+
+**준비**
+- Python 3.11 이상(3.13에서 검증)
+- 한글 TrueType 폰트(약관 PDF 생성용): macOS·Windows는 기본 폰트(AppleGothic·맑은 고딕)를 자동으로 찾습니다. Linux는 `fonts-nanum` 또는 `fonts-wqy-zenhei`를 설치하거나 `KR_FONT_PATH`로 경로를 지정합니다.
+- Windows는 `run_all.sh` 실행을 위해 Git Bash 또는 WSL에서 실행합니다.
+
+**macOS·Linux**
 
 ```bash
-./run_all.sh                                   # reports/dashboard.html, reports/search.html 생성
-cp reports/dashboard.html index.html
-cp reports/search.html search.html
-python -m http.server 8000                     # http://localhost:8000/search.html
+cd insurance-ai-data-platform
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+./run_all.sh
 ```
 
-웹 서버 없이 `search.html` 파일을 브라우저로 직접 열어도 동작합니다.
+**Windows (Git Bash)**
+
+```bash
+cd insurance-ai-data-platform
+python -m venv .venv
+source .venv/Scripts/activate
+pip install -r requirements.txt
+bash run_all.sh
+```
+
+폰트를 직접 지정할 때:
+
+```bash
+KR_FONT_PATH=/path/to/NanumGothic.ttf ./run_all.sh
+```
+
+**실행 단계와 소요 시간**
+
+`run_all.sh`는 합성 데이터 생성 → Medallion 파이프라인(품질 검사·가명처리·리니지) → RAG 평가(12개 구성) → Graph DB 적재·검증·질의 → 목표 지표 측정 → 대시보드·사례 검색 페이지 생성 순서로 실행합니다. 2코어 환경 기준 의존성 설치 약 15초, 전체 실행 약 40초가 걸립니다.
+
+**결과물 위치**
+
+| 경로 | 내용 |
+|---|---|
+| `data/raw/` | 합성 원천 데이터(기간계 CSV, 약관 PDF, OCR·STT 응답 JSON, 평가셋) |
+| `data/bronze/`, `data/silver/`, `data/gold/` | Medallion 단계별 결과(Parquet, Qdrant 컬렉션, Kùzu 그래프, 고객·계약 마트) |
+| `reports/kpi.json` | 프로젝트 목표 지표(기준선 vs 개선) |
+| `reports/pipeline_report.json`, `rag_eval.json`, `graph_report.json` | 품질 검사·리니지, RAG 평가, 그래프 검증·질의 결과 |
+| `reports/pseudonymization_log.json` | 가명처리 기록 |
+| `reports/dashboard.html`, `reports/search.html` | 새로 생성된 대시보드·사례 검색 페이지 |
+| `secrets/` | 가명처리 키(최초 실행 시 자동 생성, git 제외) |
+
+새로 생성한 페이지를 1번 방법으로 띄우려면 저장소 루트로 복사합니다.
+
+```bash
+cp reports/dashboard.html index.html
+cp reports/search.html search.html
+python3 -m http.server 8000
+```
+
+### 코드 구성
 
 | 파일 | 역할 |
 |---|---|
