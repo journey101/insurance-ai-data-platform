@@ -1,8 +1,8 @@
 """데이터 엔지니어 목표 지표(KPI) 측정
 
-프로젝트마다 "원천을 그대로 쓴 방식(기준선)"과 "이 파이프라인"을 같은 정답으로 비교한다.
-- 프로젝트 1 기간계: 자동 심사에서 사람 검토가 필요한 청구를 골라내는 정밀도·재현율, 동일인 중복률
-- 프로젝트 2 RAG: Hit@1·Hit@3·MRR@5, 다른 상품 약관 혼입률, 검색 결과 개인정보 노출, 저신뢰 OCR 혼입
+프로젝트마다 기준선(원천 데이터 그대로 사용)과 개선안을 동일 정답셋으로 비교한다.
+- 프로젝트 1 기간계: 자동심사에서 수동심사가 필요한 청구를 골라내는 정밀도·재현율, 동일인 중복률
+- 프로젝트 2 RAG: Hit@1·Hit@3·MRR@5, 타 상품 약관 혼입률, 검색 결과 개인정보 노출, 저신뢰 OCR 혼입
 - 프로젝트 3 Graph·마트: 공유 네트워크 탐지 정밀도·재현율(동일인 통합 전후), 질의 응답시간 p95
 - DataOps: 품질 검사 통과율, 카탈로그·리니지 적용 범위
 결과: reports/kpi.json
@@ -38,7 +38,7 @@ def project1():
     pred_base, pred_pit = set(cl.claim_id[base]), set(cl.claim_id[cl.review_excluded])
     cu = S("customers")
     return {
-        "target": "사람 검토가 필요한 청구 재현율 100%(잘못 자동 지급 0건)를 지키면서 불필요한 사람 검토(오탐) 0건",
+        "target": "수동심사 대상 재현율 100%(오지급 0건), 정밀도 100%(불필요 심사 0건)",
         "review_baseline": pr(pred_base, gold), "review_pipeline": pr(pred_pit, gold),
         "straight_through_baseline": round(1 - len(pred_base) / len(cl), 3),
         "straight_through_pipeline": round(1 - len(pred_pit) / len(cl), 3),
@@ -71,7 +71,7 @@ def project2():
     b, p = res[("fixed", "dense", False)], res[("structure", "hybrid", True)]
     sv = pipe["silver"]
     return {
-        "target": "약관·서류 질문 Hit@1 80% 이상, 다른 상품 약관 혼입 0%, 검색 결과 개인정보 노출 0건, 저신뢰 OCR 임베딩 혼입 0건",
+        "target": "약관·서류 질문 Hit@1 80% 이상, 타 상품 약관 혼입 0%, 검색 결과 개인정보 노출 0건, 저신뢰 OCR 임베딩 혼입 0건",
         "baseline": {k: b[k] for k in ["hit@1", "hit@3", "mrr@5", "pii_in_context"]} | {"wrong_product_top3": out["baseline"]},
         "pipeline": {k: p[k] for k in ["hit@1", "hit@3", "mrr@5", "pii_in_context"]} | {"wrong_product_top3": out["pipeline"]},
         "n_questions": rag["n_questions"], "n_terms_questions": len(terms_q),
@@ -101,7 +101,7 @@ def project3():
             t = time.perf_counter(); con.execute(qq["cypher"], params).get_as_df(); ms.append((time.perf_counter() - t) * 1000)
         lat[name] = round(float(np.percentile(ms, 95)), 1)
     return {
-        "target": "공유 네트워크 고객 재현율 100%, 동일인 중복을 사기로 오탐 0명, 심사·보상·영업 질의 p95 100ms 이내",
+        "target": "공유 네트워크 탐지 재현율 100%, 동일인 오탐 0명, 심사·보상·영업 질의 p95 100ms 이내",
         "ring_baseline": pr(base, gold_c), "ring_pipeline": pr(pipe_, gold_c),
         "query_p95_ms": lat, "query_p95_max_ms": max(lat.values()),
         "mart_rows": pipe["gold"]["mart_rows"], "mart_cols": pipe["gold"]["mart_cols"],

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>보험 AI Ready Data 포트폴리오</title>
+<title>손해보험 AI 데이터 플랫폼</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -64,34 +64,34 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <body>
 <header class="band strip"><div class="wrap">
 <p class="note">김현재 · Data Engineer · <a href="https://www.linkedin.com/in/hyeonjae-kim-284100108" style="color:#fff">LinkedIn</a> · <a href="https://github.com/journey101/insurance-ai-data-platform" style="color:#fff">GitHub 코드</a> · <a href="search.html" style="color:#fff">사례 검색</a> · 개인 프로젝트: 손해보험 비정형 데이터 · RAG · Graph DB</p>
-<h1>기간계·비정형 데이터를 AI가 바로 쓰는 데이터로</h1>
-<p class="lede">기간계 원천의 시점 불일치·중복 고객·중복 청구를 Silver에서 바로잡고, 약관 PDF, 청구서류 OCR, 상담 녹취 STT를 Bronze→Silver→Gold로 정제해 Vector DB와 Graph DB에 올리고, 같은 질문 63개로 청킹·검색 전략을 비교했습니다. 고객–계약–상담 관계는 그래프로 정의해 심사·보상·영업 질의를 돌렸습니다.</p>
-<p class="note">모든 고객·계약·청구·상담은 가상의 합성 데이터입니다. OCR·STT는 엔진 응답 형식의 샘플이며, 이 프로젝트는 그 이후의 후처리·적재·검색을 다룹니다.</p>
+<h1>손해보험 AI 데이터 플랫폼</h1>
+<p class="lede">기간계 데이터 정합성 확보(사고 시점 계약 상태, 동일인 통합, 중복 청구), 약관·청구서류(OCR)·상담 녹취(STT) RAG 파이프라인, 고객–계약–상담 Graph DB 구축. Medallion(Bronze→Silver→Gold), Vector DB(Qdrant), Graph DB(Kùzu).</p>
+<p class="note">데이터는 전부 합성 데이터입니다. OCR·STT는 엔진 응답 형식 샘플이며, 범위는 후처리·적재·검색입니다.</p>
 <nav class="nav"><a href="#kpi">목표 지표</a><a href="#career">실무 경력 근거</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#limits">한계</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
 </div></header>
 
 <section class="band" id="kpi"><div class="wrap">
-<h2>목표 지표: 같은 정답으로 기준선과 비교</h2>
-<p class="note">기준선은 원천을 그대로 쓴 방식(현재 계약 상태 스냅샷, 고정 길이 청크·필터 없음, 동일인 통합 전)입니다. 측정 코드 src/kpi.py</p>
+<h2>주요 성과 (KPI)</h2>
+<p class="note">기준선: 원천 데이터 그대로 사용(현재 계약 상태 스냅샷, 고정 길이 청크·필터 미적용, 동일인 통합 전). 측정 코드 src/kpi.py</p>
 <div class="scroll"><table class="stack" id="kpi-t"><thead><tr><th>프로젝트</th><th>목표 지표</th><th>기준선</th><th>결과</th></tr></thead><tbody></tbody></table></div>
-<h2 style="margin-top:32px">왜 이 지표인가: 공개된 손해보험 AI 과제와 JD 매칭</h2>
-<p class="note">상담 녹취 STT와 기간계 데이터 문제는 직접 공개된 자료가 없어 자동 심사에 필요한 업계 공통 문제로 다뤘습니다.</p>
-<div class="scroll"><table class="stack" id="task-t"><thead><tr><th>공개 과제</th><th>데이터 엔지니어가 풀 문제</th><th>JD 업무</th><th>프로젝트</th></tr></thead><tbody></tbody></table></div>
+<h2 style="margin-top:32px">업계 AI 과제와 JD 매핑</h2>
+<p class="note">상담 녹취 STT, 기간계 데이터 정합성은 공개 자료가 없어 자동심사 공통 과제로 다뤘습니다.</p>
+<div class="scroll"><table class="stack" id="task-t"><thead><tr><th>업계 과제</th><th>데이터 과제</th><th>JD 업무</th><th>프로젝트</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="career" style="background:var(--zone)"><div class="wrap">
-<h2>AI Data Engineer 요구사항별 근거: 실무 경력과 이 프로젝트</h2>
-<p>파이프라인·Medallion·고객 마트·DataOps와 상담 메모 텍스트 처리는 실무에서 운영한 경험이고, 실무에 없던 문서 파싱·임베딩·Vector DB·Graph DB는 이 프로젝트로 보완했습니다.</p>
-<p class="note">실무: 천재교과서 AI데이터플랫폼팀(2023.06–현재), 스터닝 서비스팀(2022.05–2023.06). 실무 수치는 해당 업무에서 측정한 값입니다.</p>
-<div class="scroll"><table class="stack" id="career-t"><thead><tr><th>요구사항</th><th>실무 경력</th><th>실무 성과</th><th>이 프로젝트</th></tr></thead><tbody></tbody></table></div>
+<h2>JD 요구사항별 실무 경력·프로젝트</h2>
+<p>적재 파이프라인·Medallion·고객 마트·DataOps·상담 메모 텍스트 처리는 실무 경험, 문서 파싱·임베딩·Vector DB·Graph DB는 개인 프로젝트로 보완.</p>
+<p class="note">실무: 천재교과서 AI데이터플랫폼팀(2023.06–현재), 스터닝 서비스팀(2022.05–2023.06). 실무 수치는 해당 업무 측정값.</p>
+<div class="scroll"><table class="stack" id="career-t"><thead><tr><th>요구사항</th><th>실무 경력</th><th>실무 성과</th><th>개인 프로젝트</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="rag"><div class="wrap">
 <div class="figs" id="figs"></div>
 <div class="grid2" style="margin-top:28px">
 <div>
-<h2>청킹 전략이 검색 정확도를 가장 크게 바꿨다</h2>
-<p>고정 길이(120자) 청크는 조항이 잘려 필터 없이 Hit@1 30%에 그쳤고, 조항·서류·대화 3턴 단위 청크는 같은 검색기로 62%를 냈습니다. 청구번호·상품 메타데이터 필터를 더하면 83%(Hit@3 95%)입니다.</p>
+<h2>RAG 검색 품질 평가 (청킹 × 검색기 × 메타데이터 필터)</h2>
+<p>Hit@1: 고정 120자 청크 30% → 구조 기반 청크(조항·서류·대화 3턴) 62% → 메타데이터 필터(청구번호·상품) 적용 83% (Hit@3 95%).</p>
 <p class="note">진한 막대 Hit@1, 연한 막대 Hit@3. 질문 63개(약관 42·청구서류 21).</p>
 <div class="bars" id="bars"></div>
 </div>
@@ -100,24 +100,24 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <p class="note">상위 3개 근거에서 질문과 가장 가까운 문장을 출처와 함께 인용하는 추출형 답변</p>
 <div id="demos"></div>
 <h3 style="margin-top:18px">1위로 못 찾은 질문</h3>
-<p class="note">대부분 일상 표현과 약관 용어가 다른 경우(누수 ↔ 일상생활배상책임). 쿼리 재작성·동의어 사전이 다음 개선점입니다. 순위 없음은 OCR 저신뢰로 검수 큐에 보내 임베딩에서 뺀 서류입니다.</p>
+<p class="note">주요 원인: 일상 표현과 약관 용어 불일치(누수 ↔ 일상생활배상책임). 개선 과제: 쿼리 재작성·동의어 사전. 순위 없음: OCR 저신뢰로 검수 큐 이관·임베딩 제외 서류.</p>
 <div class="scroll"><table class="stack" id="miss"><thead><tr><th>질문</th><th>정답 순위</th></tr></thead><tbody></tbody></table></div>
 </div>
 </div>
 </div></section>
 
 <section class="band" id="pipe"><div class="wrap">
-<h2>Medallion 파이프라인: 기간계·약관·OCR·STT 원천에서 AI Ready 청크와 고객·계약 마트까지</h2>
-<p>각 계층은 Parquet로 저장되고, 단계마다 품질 검사와 리니지를 남깁니다.</p>
+<h2>Medallion 파이프라인 (Bronze → Silver → Gold)</h2>
+<p>계층별 Parquet 저장, 단계별 품질 검사·리니지 기록.</p>
 <div class="flow" id="flow"></div>
 <h3 style="margin-top:26px">기간계 원천의 데이터 문제와 Silver 처리</h3>
-<p>기간계 운영에서 자주 나오는 문제를 원천에 넣고, Silver에서 처리한 결과를 주입 정답과 대조했습니다. 문제가 있는 청구는 자동 심사 대상에서 빼고 사람이 보도록 표시합니다.</p>
+<p>기간계 데이터 정합성 이슈를 원천에 주입하고 Silver 처리 결과를 정답과 대조. 이슈 청구는 자동심사에서 제외하고 수동심사 플래그 부여.</p>
 <div class="scroll"><table class="stack" id="core"><thead><tr><th>문제</th><th>AI에 주는 영향</th><th>처리</th><th>결과</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="graph"><div class="wrap">
-<h2>고객–계약–상담 그래프: 12개 노드, 16개 관계로 심사·보상·영업을 한 모델에</h2>
-<p>기간계 정형 데이터와 OCR·STT에서 뽑은 관계를 하나의 그래프로 정의했습니다. 개인정보 원문은 들어가지 않습니다. 계좌·연락처는 키 기반 해시(HMAC-SHA256) 가명값 노드로만 두고, 공유 관계는 이 노드를 통해 탐지합니다.</p>
+<h2>고객–계약–상담 Graph DB (노드 12종·관계 16종)</h2>
+<p>기간계 정형 데이터와 OCR·STT 추출 관계를 단일 그래프 모델로 정의. 개인정보 원문 미적재, 계좌·연락처는 HMAC-SHA256 가명값 노드로 구성해 공유 관계 탐지.</p>
 <div class="grid2">
 <div><svg id="schema" role="img" aria-label="그래프 스키마 도식" style="width:100%;height:440px"></svg></div>
 <div>
@@ -132,16 +132,16 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 
 <section class="band" id="ops" style="background:var(--zone)"><div class="wrap">
 <h2 id="opsh">DataOps: 품질 검사 전부 통과</h2>
-<p>파이프라인과 그래프 적재가 끝날 때마다 아래 검사를 자동으로 돌려 결과를 리포트로 남깁니다.</p>
+<p>파이프라인·그래프 적재 후 자동 실행, 결과 리포트 저장.</p>
 <ul class="checks" id="checks"></ul>
 <h3 style="margin-top:22px">리니지</h3>
 <div class="scroll"><table class="stack" id="lin"><thead><tr><th>입력</th><th>변환</th><th>출력</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <section class="band" id="limits"><div class="wrap">
-<h2>한계와 개선 방향</h2>
-<p class="note">모든 데이터는 합성입니다. 탐지율 100%는 주입한 패턴에 대한 규칙 검증 수준이며, 실제 운영에서는 사람 심사 결과를 정답으로 쌓아 지표를 추적해야 합니다.</p>
-<div class="scroll"><table class="stack" id="lim-t"><thead><tr><th>프로젝트</th><th>한계</th><th>개선 방향 (기술·연구)</th></tr></thead><tbody></tbody></table></div>
+<h2>한계 및 개선 과제</h2>
+<p class="note">합성 데이터 기준이며, 탐지율 100%는 주입 패턴에 대한 규칙 검증 수준. 운영 시 실제 심사 결과를 정답으로 축적해 지표 추적 필요.</p>
+<div class="scroll"><table class="stack" id="lim-t"><thead><tr><th>프로젝트</th><th>한계</th><th>개선 과제 (기술·연구)</th></tr></thead><tbody></tbody></table></div>
 </div></section>
 
 <script>
@@ -197,14 +197,14 @@ ${tbl(q.result)}<pre><code>${esc(q.cypher)}</code></pre></details>`).join('');
 
 const ci = D.silver.core_issues, cr = ci.current_status_rule;
 $('core').querySelector('tbody').innerHTML = [
-  ['계약 상태를 현재 값으로만 판정', '사고 후 만기된 계약을 보장 제외로 잘못 보고, 실효 후 부활한 계약의 실효 중 사고를 놓침', '계약 상태 이력과 사고일로 Point-in-Time 조인', `현재 상태 기준 오탐 ${cr.false_positive}건·미탐 ${cr.missed}건 → 사고일 기준 실효 중 사고 ${ci.lapse_accident}건 정확히 탐지`],
-  ['동일인 중복 고객번호', '한 사람이 두 사람으로 집계되고, 같은 계좌를 쓰는 동일인이 사기 네트워크로 오탐', '주민번호 가명키(HMAC)로 통합 고객번호 부여 후 주민번호 삭제', `${ci.duplicate_customer}명 통합, 공유 네트워크 오탐 0`],
-  ['중복 청구', '같은 사고가 두 번 학습·지급 대상이 됨', '고객·계약·담보·사고일·병원·금액 기준 중복 판정', `${ci.duplicate_claim}건 탐지`],
-  ['날짜 이상', '사고–접수 경과일 같은 특성이 음수가 되고, 보장 전 사고가 정상 청구로 학습됨', '접수일<사고일, 사고일<보장개시일 검사', `${ci.report_before_accident + ci.accident_before_start}건 탐지`],
-  ['레거시 코드 혼재', '같은 상태가 다른 값으로 집계됨', '코드 마스터로 표준 코드 변환, 미매핑 0건 검사', `${ci.legacy_code_converted}건 변환`],
+  ['계약 상태를 현재 값으로만 판정', '사고 후 만기 계약 오탐, 실효 후 부활 계약의 실효 중 사고 누락', '계약 상태 이력과 사고일로 Point-in-Time 조인', `현재 상태 기준 오탐 ${cr.false_positive}건·미탐 ${cr.missed}건 → 사고일 기준 실효 중 사고 ${ci.lapse_accident}건 정확히 탐지`],
+  ['동일인 중복 고객번호', '고객 수 중복 집계, 본인 계좌가 공유 계좌로 집계되어 사기 의심 오탐', '주민번호 가명키(HMAC)로 통합 고객번호 부여 후 주민번호 삭제', `${ci.duplicate_customer}명 통합, 공유 네트워크 오탐 0`],
+  ['중복 청구', '동일 사고 중복 지급·학습', '고객·계약·담보·사고일·병원·금액 기준 중복 판정', `${ci.duplicate_claim}건 탐지`],
+  ['날짜 이상', '경과일 음수 등 피처 오류, 보장개시 전 사고의 정상 청구 처리', '접수일<사고일, 사고일<보장개시일 검사', `${ci.report_before_accident + ci.accident_before_start}건 탐지`],
+  ['레거시 코드 혼재', '동일 상태의 코드값 분산 집계', '코드 마스터로 표준 코드 변환, 미매핑 0건 검사', `${ci.legacy_code_converted}건 변환`],
 ].map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('');
 $('checks').innerHTML = D.checks.map(c => `<li><span class="${c.passed ? 'pass' : 'fail'}">${c.passed ? '통과' : '실패'}</span> ${esc(c.layer)} · ${esc(c.check)} <span class="note">${esc(typeof c.detail === 'object' ? JSON.stringify(c.detail) : c.detail)}</span></li>`).join('');
-$('opsh').textContent = `DataOps: 품질 검사 ${D.checks.length}개 중 ${passed}개 통과`;
+$('opsh').textContent = `DataOps: 품질 검사 ${passed}/${D.checks.length} 통과`;
 $('lin').tBodies[0].innerHTML = D.lineage.map(l => `<tr><td>${esc(l.from)}</td><td>${esc(l.transform)}</td><td>${esc(l.to)}</td></tr>`).join('');
 
 const svg = $('schema');

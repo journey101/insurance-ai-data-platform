@@ -1,7 +1,7 @@
 """Silver 데이터 → 사례 검색 페이지(search.html, 단일 파일, 외부 데이터 호출 없음)
 
 - 약관·청구서류·상담 검색: 구조 기반 청크(개인정보 마스킹 완료)를 BM25(문자 bigram)로 브라우저에서 검색
-- 청구 사례 조회: 청구 1건의 계약·담보·약관·서류·상담, 사고일 기준 계약 상태, 자동 심사 제외 사유, 계좌 공유 여부
+- 청구 사례 조회: 청구 1건의 계약·담보·약관·서류·상담, 사고일 기준 계약 상태, 자동심사 제외 사유, 계좌 공유 여부
 """
 import json, os, sys
 
@@ -24,9 +24,9 @@ si = {(r.policy_id, r.coverage_id): int(r.sum_insured) for r in S["policy_covera
 terms = S["terms_articles"]
 cust = S["customers"].set_index("customer_id")
 share = S["customers"].groupby("account_hash").master_customer_id.nunique()
-FLAG = {"flag_not_in_force": "사고일 기준 계약이 유지 상태가 아님", "flag_before_start": "보장개시 전 사고",
-        "flag_report_before_accident": "접수일이 사고일보다 빠름(입력 오류 의심)", "flag_coverage_missing": "청구 담보가 계약에 없음",
-        "flag_duplicate": "같은 사고의 중복 청구"}
+FLAG = {"flag_not_in_force": "사고일 기준 계약 효력 없음(실효·해지)", "flag_before_start": "보장개시 전 사고",
+        "flag_report_before_accident": "접수일 < 사고일(입력 오류 의심)", "flag_coverage_missing": "청구 담보가 계약에 없음",
+        "flag_duplicate": "동일 사고 중복 청구"}
 dup_of = {d: o for o, d in cases["duplicate_claim"]}
 
 
@@ -67,13 +67,13 @@ examples = {
                   "화재로 집에 못 살게 되면 숙박비를 받을 수 있나요?", "청구 CL00005의 진단 병명과 질병분류코드는?",
                   "보험금 지급이 늦어진다는 불만 상담 사례", "아랫집에 누수 피해를 줬을 때 보상되나요?"],
     "claims": [
-        {"id": "CL00004", "label": "정상 청구 (서류·상담 연결)"},
-        {"id": cases["lapse_accident"][0], "label": "실효 중 사고 (지금은 유지)"},
+        {"id": "CL00004", "label": "정상 청구"},
+        {"id": cases["lapse_accident"][0], "label": "실효 기간 중 사고"},
         {"id": cases["duplicate_claim"][0][1], "label": "중복 청구"},
         {"id": cases["accident_before_start"][0], "label": "보장개시 전 사고"},
-        {"id": cases["report_before_accident"][0], "label": "접수일 < 사고일"},
-        {"id": base_fp, "label": "사고 후 만기·해지 (현재 상태로는 오탐)"},
-        {"id": ring_claim, "label": "계좌 공유 네트워크 고객"},
+        {"id": cases["report_before_accident"][0], "label": "접수일 오류"},
+        {"id": base_fp, "label": "사고 후 만기·해지 (기준선 오탐)"},
+        {"id": ring_claim, "label": "지급계좌 공유 고객"},
     ],
 }
 kpi = json.load(open(os.path.join(ROOT, "reports", "kpi.json"), encoding="utf-8"))
