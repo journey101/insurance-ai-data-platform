@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00192_진료비영수증.jpg",
+ "claim_id": "CL00192",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 98.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 조예준  연락처 010-6904-4262",
+   "Confidence": 93.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 346,587원  비급여 323,413원",
+   "Confidence": 94.03
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 670,000원",
+   "Confidence": 96.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원  수납일 2023-01-23",
+   "Confidence": 96.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "조예준",
+   "Confidence": 91.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-12-14~2023-01-23",
+   "Confidence": 87.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "346587",
+   "Confidence": 94.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "323413",
+   "Confidence": 88.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "670000",
+   "Confidence": 90.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 97.61
+  }
+ ]
+}

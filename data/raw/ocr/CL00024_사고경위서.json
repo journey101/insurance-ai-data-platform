@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00024_사고경위서.jpg",
+ "claim_id": "CL00024",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 92.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 서유진  연락처 010-2208-3053",
+   "Confidence": 93.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-10-22  장소 경남 일대",
+   "Confidence": 98.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 90.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 99.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "서유진",
+   "Confidence": 91.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2208-3053",
+   "Confidence": 87.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-10-22",
+   "Confidence": 94.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 97.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 91.74
+  }
+ ]
+}

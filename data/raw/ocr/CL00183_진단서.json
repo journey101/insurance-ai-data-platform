@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00183_진단서.jpg",
+ "claim_id": "CL00183",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 최선우  주민등록번호 790614-2829504",
+   "Confidence": 97.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 92.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-09-08  진단일 2021-09-10",
+   "Confidence": 99.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 3주간 치료 요함",
+   "Confidence": 96.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 96.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "최선우",
+   "Confidence": 86.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "790614-2829504",
+   "Confidence": 87.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 86.76
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 98.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-09-08",
+   "Confidence": 98.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-09-10",
+   "Confidence": 85.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 96.17
+  }
+ ]
+}

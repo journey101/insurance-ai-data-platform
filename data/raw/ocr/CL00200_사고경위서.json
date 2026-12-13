@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00200_사고경위서.jpg",
+ "claim_id": "CL00200",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 95.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임예준  연락처 010-8238-8244",
+   "Confidence": 96.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-09-25  장소 대전 일대",
+   "Confidence": 97.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 90.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 96.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임예준",
+   "Confidence": 92.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-8238-8244",
+   "Confidence": 94.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-09-25",
+   "Confidence": 95.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대전 일대",
+   "Confidence": 85.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 97.21
+  }
+ ]
+}

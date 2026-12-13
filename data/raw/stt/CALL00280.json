@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00280",
+ "call_date": "2026-05-24",
+ "customer_id": "CU0057",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.0,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.98
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.34,
+    "end_time": 13.32,
+    "transcript": "네, 저는 조현우이고 연락처는 010-4545-8933입니다. 아이가 태어나서 보장을 추가하고 싶어요.",
+    "confidence": 0.839
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.74,
+    "end_time": 19.09,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.934
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.36,
+    "end_time": 21.52,
+    "transcript": "621218-1이요.",
+    "confidence": 0.873
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.05,
+    "end_time": 25.85,
+    "transcript": "계약번호 PL00100 확인되었습니다. ",
+    "confidence": 0.975
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.2,
+    "end_time": 31.81,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.908
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.66,
+    "end_time": 35.3,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.98
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 조현우이고 연락처는 010-4545-8933입니다. 아이가 태어나서 보장을 추가하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 621218-1이요. 계약번호 PL00100 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

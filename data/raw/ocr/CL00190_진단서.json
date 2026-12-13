@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00190_진단서.jpg",
+ "claim_id": "CL00190",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 94.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송예준  주민등록번호 780910-1405116",
+   "Confidence": 94.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 93.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-02  진단일 2024-11-05",
+   "Confidence": 95.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 2주간 치료 요함",
+   "Confidence": 92.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 95.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송예준",
+   "Confidence": 93.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "780910-1405116",
+   "Confidence": 96.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 86.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 87.44
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-02",
+   "Confidence": 94.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-05",
+   "Confidence": 93.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 97.57
+  }
+ ]
+}

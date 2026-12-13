@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00220_진단서.jpg",
+ "claim_id": "CL00220",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 98.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 오준서  주민등록번호 751109-1118959",
+   "Confidence": 98.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 96.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-01-05  진단일 2023-01-20",
+   "Confidence": 93.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 95.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 93.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "오준서",
+   "Confidence": 97.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "751109-1118959",
+   "Confidence": 86.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 93.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 96.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-01-05",
+   "Confidence": 97.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-01-20",
+   "Confidence": 94.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 93.34
+  }
+ ]
+}

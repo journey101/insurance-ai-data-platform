@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00087",
+ "call_date": "2026-04-10",
+ "customer_id": "CU0231",
+ "agent_channel": "콜센터",
+ "intent_label": "갱신문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.28,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.949
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.13,
+    "end_time": 13.45,
+    "transcript": "네, 저는 신서연이고 연락처는 010-3396-6277입니다. 실손 갱신 안내 문자를 받았는데 보험료가 왜 올랐나요?",
+    "confidence": 0.847
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.43,
+    "end_time": 20.4,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.831
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 21.29,
+    "end_time": 23.61,
+    "transcript": "721105-1이요.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.34,
+    "end_time": 27.63,
+    "transcript": "계약번호 PL00425 확인되었습니다. ",
+    "confidence": 0.832
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.99,
+    "end_time": 34.37,
+    "transcript": "갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다.",
+    "confidence": 0.935
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.3,
+    "end_time": 38.22,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.894
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 신서연이고 연락처는 010-3396-6277입니다. 실손 갱신 안내 문자를 받았는데 보험료가 왜 올랐나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 721105-1이요. 계약번호 PL00425 확인되었습니다.  갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

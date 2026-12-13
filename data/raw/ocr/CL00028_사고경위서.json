@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00028_사고경위서.jpg",
+ "claim_id": "CL00028",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 62.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 송하은  연락처 010-3274-5405",
+   "Confidence": 55.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-05-21  장소 대구 일대",
+   "Confidence": 69.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 71.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 73.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "송하은",
+   "Confidence": 86.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3274-5405",
+   "Confidence": 92.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-05-21",
+   "Confidence": 95.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대구 일대",
+   "Confidence": 89.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 94.23
+  }
+ ]
+}

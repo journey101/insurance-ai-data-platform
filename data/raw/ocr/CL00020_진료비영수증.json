@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00020_진료비영수증.jpg",
+ "claim_id": "CL00020",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 99.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임채원  연락처 010-3927-9317",
+   "Confidence": 95.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,996,414원  비급여 1,923,586원",
+   "Confidence": 91.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,920,000원",
+   "Confidence": 96.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2023-09-16",
+   "Confidence": 97.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임채원",
+   "Confidence": 85.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-08-07~2023-09-16",
+   "Confidence": 86.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1996414",
+   "Confidence": 96.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1923586",
+   "Confidence": 87.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3920000",
+   "Confidence": 90.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 90.74
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00157_사고경위서.jpg",
+ "claim_id": "CL00157",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 장하은  연락처 010-4919-5499",
+   "Confidence": 92.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-06-26  장소 충북 일대",
+   "Confidence": 93.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 92.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 97.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "장하은",
+   "Confidence": 98.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4919-5499",
+   "Confidence": 90.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-06-26",
+   "Confidence": 97.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충북 일대",
+   "Confidence": 98.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 94.95
+  }
+ ]
+}

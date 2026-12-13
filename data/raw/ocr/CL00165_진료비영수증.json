@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00165_진료비영수증.jpg",
+ "claim_id": "CL00165",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김서연  연락처 010-8267-2204",
+   "Confidence": 93.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 91,246원  비급여 118,754원",
+   "Confidence": 93.2
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 210,000원",
+   "Confidence": 93.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2021-12-12",
+   "Confidence": 97.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김서연",
+   "Confidence": 93.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-12-10~2021-12-12",
+   "Confidence": 97.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "91246",
+   "Confidence": 96.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "118754",
+   "Confidence": 91.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "210000",
+   "Confidence": 92.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 94.66
+  }
+ ]
+}

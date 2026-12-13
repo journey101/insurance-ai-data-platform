@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00251_진단서.jpg",
+ "claim_id": "CL00251",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송하은  주민등록번호 740827-1385709",
+   "Confidence": 96.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌 (S33.5)",
+   "Confidence": 95.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-09-27  진단일 2023-09-30",
+   "Confidence": 98.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 2주간 치료 요함",
+   "Confidence": 90.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 92.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송하은",
+   "Confidence": 94.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "740827-1385709",
+   "Confidence": 96.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 99.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 86.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-09-27",
+   "Confidence": 89.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-09-30",
+   "Confidence": 89.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 88.02
+  }
+ ]
+}

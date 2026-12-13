@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00156_사고경위서.jpg",
+ "claim_id": "CL00156",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 94.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 안지민  연락처 010-3114-8088",
+   "Confidence": 97.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-03-13  장소 대구 일대",
+   "Confidence": 95.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 93.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 94.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "안지민",
+   "Confidence": 93.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3114-8088",
+   "Confidence": 97.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-03-13",
+   "Confidence": 93.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대구 일대",
+   "Confidence": 90.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 95.2
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00149_진단서.jpg",
+ "claim_id": "CL00149",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 94.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류우진  주민등록번호 640601-2109627",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 98.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-04-03  진단일 2022-04-03",
+   "Confidence": 92.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 95.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 93.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류우진",
+   "Confidence": 89.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "640601-2109627",
+   "Confidence": 98.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 92.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 90.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-04-03",
+   "Confidence": 97.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-04-03",
+   "Confidence": 94.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 95.08
+  }
+ ]
+}

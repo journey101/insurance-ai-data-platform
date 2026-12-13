@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00369",
+ "call_date": "2025-07-25",
+ "customer_id": "CU0242",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.28,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.914
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.11,
+    "end_time": 13.09,
+    "transcript": "네, 저는 홍소윤이고 연락처는 010-5942-4366입니다. 보험료가 부담돼서 해지를 고민 중이에요.",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.97,
+    "end_time": 20.01,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.947
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.51,
+    "end_time": 22.69,
+    "transcript": "930525-1이요.",
+    "confidence": 0.901
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.08,
+    "end_time": 26.51,
+    "transcript": "계약번호 PL00444 확인되었습니다. ",
+    "confidence": 0.862
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.91,
+    "end_time": 34.03,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.948
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.75,
+    "end_time": 37.47,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.859
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 홍소윤이고 연락처는 010-5942-4366입니다. 보험료가 부담돼서 해지를 고민 중이에요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 930525-1이요. 계약번호 PL00444 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

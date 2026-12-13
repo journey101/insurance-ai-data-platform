@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00148_진단서.jpg",
+ "claim_id": "CL00148",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 90.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 정서연  주민등록번호 830226-2749014",
+   "Confidence": 93.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌 (S13.4)",
+   "Confidence": 93.87
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-11-08  진단일 2023-11-09",
+   "Confidence": 91.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 2주간 치료 요함",
+   "Confidence": 97.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 93.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "정서연",
+   "Confidence": 91.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "830226-2749014",
+   "Confidence": 97.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 88.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 98.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-11-08",
+   "Confidence": 91.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-11-09",
+   "Confidence": 98.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 92.39
+  }
+ ]
+}

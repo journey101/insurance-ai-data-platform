@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00251_진료비영수증.jpg",
+ "claim_id": "CL00251",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송하은  연락처 010-1417-9148",
+   "Confidence": 94.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 115,481원  비급여 144,519원",
+   "Confidence": 97.23
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 260,000원",
+   "Confidence": 96.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2023-09-30",
+   "Confidence": 92.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송하은",
+   "Confidence": 89.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-09-27~2023-09-30",
+   "Confidence": 92.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "115481",
+   "Confidence": 93.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "144519",
+   "Confidence": 90.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "260000",
+   "Confidence": 93.99
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 95.39
+  }
+ ]
+}

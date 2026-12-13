@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00164_사고경위서.jpg",
+ "claim_id": "CL00164",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임건우  연락처 010-4070-8061",
+   "Confidence": 92.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-04-20  장소 경북 일대",
+   "Confidence": 90.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 94.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 93.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임건우",
+   "Confidence": 94.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4070-8061",
+   "Confidence": 91.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-04-20",
+   "Confidence": 93.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경북 일대",
+   "Confidence": 90.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 92.43
+  }
+ ]
+}

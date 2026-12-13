@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00038_진단서.jpg",
+ "claim_id": "CL00038",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 92.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 박수아  주민등록번호 610925-1694083",
+   "Confidence": 97.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 91.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-04-25  진단일 2024-04-27",
+   "Confidence": 97.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 8주간 치료 요함",
+   "Confidence": 96.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 95.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "박수아",
+   "Confidence": 85.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "610925-1694083",
+   "Confidence": 91.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 95.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 89.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-04-25",
+   "Confidence": 90.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-04-27",
+   "Confidence": 96.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 96.15
+  }
+ ]
+}

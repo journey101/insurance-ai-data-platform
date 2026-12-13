@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00105_진단서.jpg",
+ "claim_id": "CL00105",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 97.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 홍예준  주민등록번호 840205-2007096",
+   "Confidence": 91.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 98.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-03-24  진단일 2022-03-27",
+   "Confidence": 91.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 91.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 98.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "홍예준",
+   "Confidence": 90.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "840205-2007096",
+   "Confidence": 93.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 94.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 95.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-03-24",
+   "Confidence": 89.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-03-27",
+   "Confidence": 97.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 88.62
+  }
+ ]
+}

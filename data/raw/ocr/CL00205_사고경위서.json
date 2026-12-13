@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00205_사고경위서.jpg",
+ "claim_id": "CL00205",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 64.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 황지우  연락처 010-7043-3749",
+   "Confidence": 65.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-05-06  장소 대전 일대",
+   "Confidence": 71.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 58.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 71.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "황지우",
+   "Confidence": 95.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7043-3749",
+   "Confidence": 97.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-05-06",
+   "Confidence": 92.7
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대전 일대",
+   "Confidence": 98.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 93.58
+  }
+ ]
+}

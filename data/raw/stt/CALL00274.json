@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00274",
+ "call_date": "2025-01-27",
+ "customer_id": "CU0177",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.82,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.894
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.62,
+    "end_time": 13.55,
+    "transcript": "네, 저는 한우진이고 연락처는 010-9008-2489입니다. 보험료가 부담돼서 해지를 고민 중이에요.",
+    "confidence": 0.949
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.25,
+    "end_time": 19.85,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.854
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.71,
+    "end_time": 22.79,
+    "transcript": "830222-1이요.",
+    "confidence": 0.955
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.05,
+    "end_time": 26.86,
+    "transcript": "계약번호 PL00329 확인되었습니다. ",
+    "confidence": 0.849
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.39,
+    "end_time": 34.44,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.935
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.1,
+    "end_time": 37.49,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.886
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 한우진이고 연락처는 010-9008-2489입니다. 보험료가 부담돼서 해지를 고민 중이에요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 830222-1이요. 계약번호 PL00329 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

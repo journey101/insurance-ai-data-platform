@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00340",
+ "call_date": "2025-09-07",
+ "customer_id": "CU0122",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.23,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.945
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.06,
+    "end_time": 12.19,
+    "transcript": "네, 저는 박수아이고 연락처는 010-1417-9148입니다. 암진단비를 더 늘릴 수 있을까요?",
+    "confidence": 0.93
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.76,
+    "end_time": 18.41,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.92
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.04,
+    "end_time": 21.58,
+    "transcript": "610925-1이요.",
+    "confidence": 0.858
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.12,
+    "end_time": 25.76,
+    "transcript": "계약번호 PL00231 확인되었습니다. ",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.67,
+    "end_time": 33.04,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.926
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.59,
+    "end_time": 35.96,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.959
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 박수아이고 연락처는 010-1417-9148입니다. 암진단비를 더 늘릴 수 있을까요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 610925-1이요. 계약번호 PL00231 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

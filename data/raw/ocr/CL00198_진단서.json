@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00198_진단서.jpg",
+ "claim_id": "CL00198",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 90.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임하은  주민등록번호 580419-1089814",
+   "Confidence": 94.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 91.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-02-23  진단일 2024-03-09",
+   "Confidence": 92.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 90.45
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 93.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임하은",
+   "Confidence": 91.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "580419-1089814",
+   "Confidence": 88.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 89.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 88.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-02-23",
+   "Confidence": 98.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-03-09",
+   "Confidence": 85.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 86.11
+  }
+ ]
+}

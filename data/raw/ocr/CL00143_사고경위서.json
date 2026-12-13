@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00143_사고경위서.jpg",
+ "claim_id": "CL00143",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 94.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 이하준  연락처 010-6632-9871",
+   "Confidence": 90.06
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2021-04-07  장소 울산 일대",
+   "Confidence": 97.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 98.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "이하준",
+   "Confidence": 96.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6632-9871",
+   "Confidence": 85.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2021-04-07",
+   "Confidence": 87.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "울산 일대",
+   "Confidence": 89.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 94.9
+  }
+ ]
+}

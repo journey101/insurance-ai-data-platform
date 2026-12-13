@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00129_진료비영수증.jpg",
+ "claim_id": "CL00129",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 92.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김지민  연락처 010-5347-1858",
+   "Confidence": 96.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 214,247원  비급여 195,753원",
+   "Confidence": 92.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 410,000원",
+   "Confidence": 90.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원  수납일 2023-04-27",
+   "Confidence": 91.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김지민",
+   "Confidence": 87.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-04-12~2023-04-27",
+   "Confidence": 91.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "214247",
+   "Confidence": 98.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "195753",
+   "Confidence": 99.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "410000",
+   "Confidence": 98.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 86.74
+  }
+ ]
+}

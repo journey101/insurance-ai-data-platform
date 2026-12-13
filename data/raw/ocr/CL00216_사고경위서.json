@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00216_사고경위서.jpg",
+ "claim_id": "CL00216",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 97.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 장건우  연락처 010-3009-3223",
+   "Confidence": 93.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-03-29  장소 경남 일대",
+   "Confidence": 95.45
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 94.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 91.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "장건우",
+   "Confidence": 99.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3009-3223",
+   "Confidence": 89.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-03-29",
+   "Confidence": 99.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 91.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 97.06
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00120",
+ "call_date": "2025-07-28",
+ "customer_id": "CU0157",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.82,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.896
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.69,
+    "end_time": 13.29,
+    "transcript": "네, 저는 최준서이고 연락처는 010-3363-4261입니다. 운전자 보험도 같이 들고 싶어요.",
+    "confidence": 0.837
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.76,
+    "end_time": 20.04,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.858
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.36,
+    "end_time": 23.14,
+    "transcript": "780618-2이요.",
+    "confidence": 0.946
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.08,
+    "end_time": 27.27,
+    "transcript": "계약번호 PL00294 확인되었습니다. ",
+    "confidence": 0.854
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.01,
+    "end_time": 34.27,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.942
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.79,
+    "end_time": 37.68,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.959
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 최준서이고 연락처는 010-3363-4261입니다. 운전자 보험도 같이 들고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 780618-2이요. 계약번호 PL00294 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

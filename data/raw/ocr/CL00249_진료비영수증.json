@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00249_진료비영수증.jpg",
+ "claim_id": "CL00249",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 홍서윤  연락처 010-1417-9148",
+   "Confidence": 95.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 642,594원  비급여 507,406원",
+   "Confidence": 99.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,150,000원",
+   "Confidence": 98.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2024-04-15",
+   "Confidence": 92.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "홍서윤",
+   "Confidence": 94.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-04-12~2024-04-15",
+   "Confidence": 95.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "642594",
+   "Confidence": 91.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "507406",
+   "Confidence": 90.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1150000",
+   "Confidence": 97.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 96.42
+  }
+ ]
+}

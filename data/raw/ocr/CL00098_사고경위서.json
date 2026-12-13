@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00098_사고경위서.jpg",
+ "claim_id": "CL00098",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 70.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 윤지우  연락처 010-9561-7232",
+   "Confidence": 64.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2025-04-26  장소 경북 일대",
+   "Confidence": 67.29
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 69.23
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 58.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "윤지우",
+   "Confidence": 98.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9561-7232",
+   "Confidence": 90.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2025-04-26",
+   "Confidence": 87.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경북 일대",
+   "Confidence": 86.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 88.39
+  }
+ ]
+}

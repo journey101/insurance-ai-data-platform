@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00130_사고경위서.jpg",
+ "claim_id": "CL00130",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 최현우  연락처 010-8157-8982",
+   "Confidence": 91.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-12-05  장소 전북 일대",
+   "Confidence": 91.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 97.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 94.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "최현우",
+   "Confidence": 97.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-8157-8982",
+   "Confidence": 95.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-12-05",
+   "Confidence": 88.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 85.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 93.17
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00139_사고경위서.jpg",
+ "claim_id": "CL00139",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 류하은  연락처 010-3497-4214",
+   "Confidence": 92.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-04-17  장소 울산 일대",
+   "Confidence": 96.07
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 99.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 96.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "류하은",
+   "Confidence": 93.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3497-4214",
+   "Confidence": 94.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-04-17",
+   "Confidence": 99.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "울산 일대",
+   "Confidence": 92.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 90.1
+  }
+ ]
+}

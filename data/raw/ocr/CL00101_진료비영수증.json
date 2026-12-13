@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00101_진료비영수증.jpg",
+ "claim_id": "CL00101",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강지호  연락처 010-3972-3347",
+   "Confidence": 97.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,477,420원  비급여 1,662,580원",
+   "Confidence": 93.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,140,000원",
+   "Confidence": 94.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2024-05-29",
+   "Confidence": 98.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강지호",
+   "Confidence": 96.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-05-28~2024-05-29",
+   "Confidence": 90.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1477420",
+   "Confidence": 89.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1662580",
+   "Confidence": 90.7
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3140000",
+   "Confidence": 91.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 92.87
+  }
+ ]
+}

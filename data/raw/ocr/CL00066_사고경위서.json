@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00066_사고경위서.jpg",
+ "claim_id": "CL00066",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 92.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임하은  연락처 010-6378-5564",
+   "Confidence": 97.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-04-05  장소 전북 일대",
+   "Confidence": 94.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 90.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 95.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임하은",
+   "Confidence": 86.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6378-5564",
+   "Confidence": 99.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-04-05",
+   "Confidence": 97.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 86.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 95.33
+  }
+ ]
+}

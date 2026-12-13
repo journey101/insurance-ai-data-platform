@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00226_사고경위서.jpg",
+ "claim_id": "CL00226",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 류채원  연락처 010-6908-2108",
+   "Confidence": 93.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-02-26  장소 경기 일대",
+   "Confidence": 99.33
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 92.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 93.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "류채원",
+   "Confidence": 86.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6908-2108",
+   "Confidence": 85.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-02-26",
+   "Confidence": 92.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 89.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 93.97
+  }
+ ]
+}

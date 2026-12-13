@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00194_사고경위서.jpg",
+ "claim_id": "CL00194",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 신소윤  연락처 010-6147-3910",
+   "Confidence": 92.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-10-07  장소 제주 일대",
+   "Confidence": 94.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 90.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 97.7
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "신소윤",
+   "Confidence": 92.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6147-3910",
+   "Confidence": 93.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-10-07",
+   "Confidence": 90.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 94.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 91.52
+  }
+ ]
+}

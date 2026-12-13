@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00235",
+ "call_date": "2026-08-08",
+ "customer_id": "CU0071",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.05,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.822
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.28,
+    "end_time": 12.97,
+    "transcript": "네, 저는 권서연이고 연락처는 010-5719-8178입니다. 진단서 말고 영수증만 내도 되나요?",
+    "confidence": 0.851
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.58,
+    "end_time": 19.86,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.921
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.69,
+    "end_time": 23.45,
+    "transcript": "680518-1이요.",
+    "confidence": 0.961
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.29,
+    "end_time": 28.38,
+    "transcript": "계약번호 PL00126 확인되었습니다. ",
+    "confidence": 0.937
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.81,
+    "end_time": 34.68,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.87
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.26,
+    "end_time": 38.15,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.837
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 권서연이고 연락처는 010-5719-8178입니다. 진단서 말고 영수증만 내도 되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 680518-1이요. 계약번호 PL00126 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

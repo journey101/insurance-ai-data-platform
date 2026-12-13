@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00181",
+ "call_date": "2026-02-19",
+ "customer_id": "CU0133",
+ "agent_channel": "콜센터",
+ "intent_label": "갱신문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.39,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.845
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.36,
+    "end_time": 13.91,
+    "transcript": "네, 저는 류현우이고 연락처는 010-3868-8612입니다. 실손 갱신 안내 문자를 받았는데 보험료가 왜 올랐나요?",
+    "confidence": 0.848
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.87,
+    "end_time": 20.41,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.831
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.73,
+    "end_time": 22.92,
+    "transcript": "630112-2이요.",
+    "confidence": 0.924
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.39,
+    "end_time": 27.38,
+    "transcript": "계약번호 PL00250 확인되었습니다. ",
+    "confidence": 0.83
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.07,
+    "end_time": 34.94,
+    "transcript": "갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다.",
+    "confidence": 0.978
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.37,
+    "end_time": 38.47,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.929
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 류현우이고 연락처는 010-3868-8612입니다. 실손 갱신 안내 문자를 받았는데 보험료가 왜 올랐나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 630112-2이요. 계약번호 PL00250 확인되었습니다.  갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

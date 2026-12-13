@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00198_진료비영수증.jpg",
+ "claim_id": "CL00198",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 90.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임하은  연락처 010-8962-2133",
+   "Confidence": 94.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 235,358원  비급여 454,642원",
+   "Confidence": 95.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 690,000원",
+   "Confidence": 97.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원  수납일 2024-03-09",
+   "Confidence": 91.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임하은",
+   "Confidence": 99.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-02-23~2024-03-09",
+   "Confidence": 92.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "235358",
+   "Confidence": 95.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "454642",
+   "Confidence": 88.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "690000",
+   "Confidence": 88.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 90.38
+  }
+ ]
+}

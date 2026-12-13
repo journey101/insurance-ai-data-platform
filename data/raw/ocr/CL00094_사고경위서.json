@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00094_사고경위서.jpg",
+ "claim_id": "CL00094",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 서지민  연락처 010-2106-6649",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-01-12  장소 부산 일대",
+   "Confidence": 94.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 91.8
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 93.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "서지민",
+   "Confidence": 98.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2106-6649",
+   "Confidence": 88.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-01-12",
+   "Confidence": 94.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "부산 일대",
+   "Confidence": 98.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 90.77
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00108_사고경위서.jpg",
+ "claim_id": "CL00108",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 한서연  연락처 010-5386-2084",
+   "Confidence": 90.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2021-11-03  장소 충남 일대",
+   "Confidence": 98.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 99.08
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 90.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "한서연",
+   "Confidence": 93.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5386-2084",
+   "Confidence": 89.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2021-11-03",
+   "Confidence": 87.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충남 일대",
+   "Confidence": 91.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 90.63
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00062_진료비영수증.jpg",
+ "claim_id": "CL00062",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 91.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강채원  연락처 010-2260-6916",
+   "Confidence": 90.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 26,437원  비급여 23,563원",
+   "Confidence": 93.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 50,000원",
+   "Confidence": 92.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원  수납일 2021-12-16",
+   "Confidence": 94.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강채원",
+   "Confidence": 85.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-12-01~2021-12-16",
+   "Confidence": 99.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "26437",
+   "Confidence": 91.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "23563",
+   "Confidence": 91.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "50000",
+   "Confidence": 98.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 91.39
+  }
+ ]
+}

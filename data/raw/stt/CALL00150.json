@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00150",
+ "call_date": "2025-04-24",
+ "customer_id": "CU0164",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.93,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.822
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.18,
+    "end_time": 13.41,
+    "transcript": "네, 저는 임하은이고 연락처는 010-9011-6194입니다. 지난주에 접수한 사고 보상 진행 상황이 궁금해서요.",
+    "confidence": 0.939
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.01,
+    "end_time": 20.25,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.844
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.46,
+    "end_time": 23.18,
+    "transcript": "740523-1이요.",
+    "confidence": 0.82
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.54,
+    "end_time": 26.9,
+    "transcript": "계약번호 PL00306 확인되었습니다. ",
+    "confidence": 0.83
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.12,
+    "end_time": 33.3,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.86
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.73,
+    "end_time": 36.74,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.885
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임하은이고 연락처는 010-9011-6194입니다. 지난주에 접수한 사고 보상 진행 상황이 궁금해서요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 740523-1이요. 계약번호 PL00306 확인되었습니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

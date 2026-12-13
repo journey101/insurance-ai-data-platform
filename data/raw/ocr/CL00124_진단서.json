@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00124_진단서.jpg",
+ "claim_id": "CL00124",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강지호  주민등록번호 881014-1974036",
+   "Confidence": 97.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 96.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-05-21  진단일 2022-06-30",
+   "Confidence": 90.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 3주간 치료 요함",
+   "Confidence": 97.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 94.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강지호",
+   "Confidence": 94.71
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "881014-1974036",
+   "Confidence": 95.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 92.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 85.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-05-21",
+   "Confidence": 93.55
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-06-30",
+   "Confidence": 88.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 93.45
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00176_진료비영수증.jpg",
+ "claim_id": "CL00176",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.45
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김하은  연락처 010-1797-5009",
+   "Confidence": 93.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,178,256원  비급여 2,131,744원",
+   "Confidence": 96.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,310,000원",
+   "Confidence": 93.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2023-11-16",
+   "Confidence": 91.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김하은",
+   "Confidence": 89.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-11-13~2023-11-16",
+   "Confidence": 99.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1178256",
+   "Confidence": 91.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "2131744",
+   "Confidence": 89.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3310000",
+   "Confidence": 98.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 93.22
+  }
+ ]
+}

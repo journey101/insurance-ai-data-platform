@@ -1,0 +1,47 @@
+{
+ "processed_at": "2026-12-13T08:19:37+00:00",
+ "purpose": "심사(계좌·연락처 공유 탐지)·보상·영업 AI용 데이터 연결",
+ "method": "키 기반 해시 HMAC-SHA256(출력 256비트 전체), 키는 추가정보로 분리 보관",
+ "key_storage": "로컬 키 파일(secrets/, git 제외, 권한 600)",
+ "pseudonymized": [
+  {
+   "table": "customers",
+   "from": "phone",
+   "to": "phone_hash",
+   "rows": 305
+  },
+  {
+   "table": "customers",
+   "from": "bank_account",
+   "to": "account_hash",
+   "rows": 305
+  },
+  {
+   "table": "claims",
+   "from": "payee_account",
+   "to": "payee_account_hash",
+   "rows": 270
+  }
+ ],
+ "deleted": [
+  {
+   "table": "customers",
+   "columns": [
+    "name",
+    "rrn"
+   ],
+   "reason": "처리 목적에 불필요(최소 처리 원칙). 주민번호는 동일인 통합 키를 만드는 데만 쓰고 저장하지 않음"
+  }
+ ],
+ "text_masking": [
+  "RRN",
+  "RRN_PARTIAL",
+  "DRIVER_LICENSE",
+  "PASSPORT",
+  "CARD",
+  "PHONE",
+  "ACCOUNT",
+  "EMAIL",
+  "NAME(고객명 사전)"
+ ]
+}

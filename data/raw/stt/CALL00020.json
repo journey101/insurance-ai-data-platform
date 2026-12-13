@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00020",
+ "call_date": "2026-03-18",
+ "customer_id": "CU0211",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.44,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.866
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.68,
+    "end_time": 12.86,
+    "transcript": "네, 저는 윤현우이고 연락처는 010-2865-4273입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다.",
+    "confidence": 0.863
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.25,
+    "end_time": 18.72,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.872
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.06,
+    "end_time": 21.62,
+    "transcript": "790527-2이요.",
+    "confidence": 0.975
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.36,
+    "end_time": 26.1,
+    "transcript": "계약번호 PL00390 확인되었습니다. ",
+    "confidence": 0.913
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.03,
+    "end_time": 33.57,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.891
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.78,
+    "end_time": 36.79,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.966
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 윤현우이고 연락처는 010-2865-4273입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 790527-2이요. 계약번호 PL00390 확인되었습니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

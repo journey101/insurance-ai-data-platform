@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00104_진단서.jpg",
+ "claim_id": "CL00104",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 98.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류하은  주민등록번호 640109-2309531",
+   "Confidence": 91.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 99.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-11-01  진단일 2021-11-16",
+   "Confidence": 93.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 99.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 96.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류하은",
+   "Confidence": 95.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "640109-2309531",
+   "Confidence": 97.7
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 94.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 96.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-11-01",
+   "Confidence": 86.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-11-16",
+   "Confidence": 85.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 97.5
+  }
+ ]
+}

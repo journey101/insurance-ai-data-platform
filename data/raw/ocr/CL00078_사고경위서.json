@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00078_사고경위서.jpg",
+ "claim_id": "CL00078",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 96.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 서소윤  연락처 010-8501-3826",
+   "Confidence": 95.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-11-07  장소 인천 일대",
+   "Confidence": 97.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 95.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 93.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "서소윤",
+   "Confidence": 95.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-8501-3826",
+   "Confidence": 87.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-11-07",
+   "Confidence": 86.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "인천 일대",
+   "Confidence": 93.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 97.72
+  }
+ ]
+}

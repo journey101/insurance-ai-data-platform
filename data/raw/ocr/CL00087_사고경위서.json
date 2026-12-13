@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00087_사고경위서.jpg",
+ "claim_id": "CL00087",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 안건우  연락처 010-1344-4770",
+   "Confidence": 96.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-02-18  장소 경기 일대",
+   "Confidence": 98.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 95.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 96.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "안건우",
+   "Confidence": 92.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-1344-4770",
+   "Confidence": 95.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-02-18",
+   "Confidence": 94.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 89.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 86.96
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00167_진단서.jpg",
+ "claim_id": "CL00167",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 71.73
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 한채원  주민등록번호 930904-2943199",
+   "Confidence": 73.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 60.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-06-13  진단일 2022-06-28",
+   "Confidence": 76.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 8주간 치료 요함",
+   "Confidence": 58.81
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 70.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "한채원",
+   "Confidence": 86.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "930904-2943199",
+   "Confidence": 94.71
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 96.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 89.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-06-13",
+   "Confidence": 95.55
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-06-28",
+   "Confidence": 90.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 91.8
+  }
+ ]
+}

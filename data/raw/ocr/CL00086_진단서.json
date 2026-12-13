@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00086_진단서.jpg",
+ "claim_id": "CL00086",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 91.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임지우  주민등록번호 680908-2515929",
+   "Confidence": 95.08
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 98.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-01-04  진단일 2022-01-05",
+   "Confidence": 94.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 2주간 치료 요함",
+   "Confidence": 95.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 99.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임지우",
+   "Confidence": 98.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "680908-2515929",
+   "Confidence": 98.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 98.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 92.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-01-04",
+   "Confidence": 90.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-01-05",
+   "Confidence": 91.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 86.69
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00242_사고경위서.jpg",
+ "claim_id": "CL00242",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 97.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 송유진  연락처 010-5022-2419",
+   "Confidence": 91.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-03-14  장소 경남 일대",
+   "Confidence": 98.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 93.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 95.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "송유진",
+   "Confidence": 92.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5022-2419",
+   "Confidence": 95.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-03-14",
+   "Confidence": 96.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 92.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 94.88
+  }
+ ]
+}

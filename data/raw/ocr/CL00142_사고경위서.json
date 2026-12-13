@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00142_사고경위서.jpg",
+ "claim_id": "CL00142",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 류선우  연락처 010-5687-9775",
+   "Confidence": 95.06
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-10-15  장소 강원 일대",
+   "Confidence": 91.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 94.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 98.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "류선우",
+   "Confidence": 85.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5687-9775",
+   "Confidence": 93.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-10-15",
+   "Confidence": 91.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "강원 일대",
+   "Confidence": 94.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 99.04
+  }
+ ]
+}

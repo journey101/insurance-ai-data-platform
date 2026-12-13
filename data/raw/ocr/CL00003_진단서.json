@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00003_진단서.jpg",
+ "claim_id": "CL00003",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 97.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 홍수아  주민등록번호 920617-2743167",
+   "Confidence": 94.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 97.29
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-25  진단일 2024-06-09",
+   "Confidence": 92.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 94.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 90.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "홍수아",
+   "Confidence": 99.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "920617-2743167",
+   "Confidence": 93.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 90.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 91.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-25",
+   "Confidence": 88.22
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-06-09",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 89.04
+  }
+ ]
+}

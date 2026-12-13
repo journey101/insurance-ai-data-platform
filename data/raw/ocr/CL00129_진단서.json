@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00129_진단서.jpg",
+ "claim_id": "CL00129",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 57.47
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김지민  주민등록번호 701011-1182710",
+   "Confidence": 55.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌 (S13.4)",
+   "Confidence": 55.72
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-04-12  진단일 2023-04-27",
+   "Confidence": 56.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 3주간 치료 요함",
+   "Confidence": 55.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 61.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김지민",
+   "Confidence": 85.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "701011-1182710",
+   "Confidence": 91.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 95.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 98.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-04-12",
+   "Confidence": 86.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-04-27",
+   "Confidence": 90.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 94.36
+  }
+ ]
+}

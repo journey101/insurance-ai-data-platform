@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00240_진료비영수증.jpg",
+ "claim_id": "CL00240",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 95.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송유진  연락처 010-5022-2419",
+   "Confidence": 96.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,619,396원  비급여 1,880,604원",
+   "Confidence": 94.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,500,000원",
+   "Confidence": 92.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2023-10-25",
+   "Confidence": 91.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송유진",
+   "Confidence": 97.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-10-23~2023-10-25",
+   "Confidence": 89.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1619396",
+   "Confidence": 95.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1880604",
+   "Confidence": 92.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3500000",
+   "Confidence": 94.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 94.39
+  }
+ ]
+}

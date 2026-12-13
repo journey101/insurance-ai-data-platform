@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00105_진료비영수증.jpg",
+ "claim_id": "CL00105",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 90.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 홍예준  연락처 010-7483-6443",
+   "Confidence": 90.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 461,060원  비급여 328,940원",
+   "Confidence": 98.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 790,000원",
+   "Confidence": 94.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과  수납일 2022-03-27",
+   "Confidence": 94.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "홍예준",
+   "Confidence": 96.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-03-24~2022-03-27",
+   "Confidence": 93.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "461060",
+   "Confidence": 99.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "328940",
+   "Confidence": 90.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "790000",
+   "Confidence": 91.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 93.29
+  }
+ ]
+}

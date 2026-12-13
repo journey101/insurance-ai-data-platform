@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00101_진단서.jpg",
+ "claim_id": "CL00101",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 96.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강지호  주민등록번호 990511-2006402",
+   "Confidence": 92.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 93.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-28  진단일 2024-05-29",
+   "Confidence": 98.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 5주간 치료 요함",
+   "Confidence": 94.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 94.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강지호",
+   "Confidence": 98.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "990511-2006402",
+   "Confidence": 91.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 89.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 94.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-28",
+   "Confidence": 86.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-29",
+   "Confidence": 92.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 88.57
+  }
+ ]
+}

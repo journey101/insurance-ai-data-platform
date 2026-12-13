@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00170_사고경위서.jpg",
+ "claim_id": "CL00170",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김서연  연락처 010-2376-5240",
+   "Confidence": 92.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-04-28  장소 광주 일대",
+   "Confidence": 94.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 92.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 92.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김서연",
+   "Confidence": 96.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2376-5240",
+   "Confidence": 89.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-04-28",
+   "Confidence": 93.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "광주 일대",
+   "Confidence": 93.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 97.37
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00182_사고경위서.jpg",
+ "claim_id": "CL00182",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 69.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김준서  연락처 010-3704-8657",
+   "Confidence": 76.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-08-31  장소 서울 일대",
+   "Confidence": 55.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 57.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 72.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김준서",
+   "Confidence": 88.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3704-8657",
+   "Confidence": 94.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-08-31",
+   "Confidence": 94.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "서울 일대",
+   "Confidence": 91.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 98.14
+  }
+ ]
+}

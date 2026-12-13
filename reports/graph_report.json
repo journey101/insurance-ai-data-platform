@@ -1,0 +1,834 @@
+{
+ "counts": {
+  "nodes": {
+   "Customer": 305,
+   "Policy": 551,
+   "Product": 3,
+   "Coverage": 12,
+   "TermsArticle": 21,
+   "Agent": 20,
+   "Claim": 270,
+   "Hospital": 8,
+   "Account": 292,
+   "Phone": 302,
+   "Consultation": 420,
+   "Document": 371
+  },
+  "edges": {
+   "HOLDS": 551,
+   "OF_PRODUCT": 551,
+   "HAS_COVERAGE": 1670,
+   "DEFINED_IN": 12,
+   "SOLD_BY": 551,
+   "FILED": 270,
+   "UNDER_POLICY": 270,
+   "CLAIMS_COVERAGE": 270,
+   "TREATED_AT": 270,
+   "PAID_TO": 270,
+   "USES_ACCOUNT": 305,
+   "USES_PHONE": 305,
+   "CALLED": 420,
+   "ABOUT_CLAIM": 130,
+   "ABOUT_POLICY": 290,
+   "EVIDENCES": 371
+  }
+ },
+ "load_sec": 0.64,
+ "checks": [
+  {
+   "check": "Customer 노드 수 일치",
+   "passed": true,
+   "detail": "305/305"
+  },
+  {
+   "check": "Policy 노드 수 일치",
+   "passed": true,
+   "detail": "551/551"
+  },
+  {
+   "check": "Product 노드 수 일치",
+   "passed": true,
+   "detail": "3/3"
+  },
+  {
+   "check": "Coverage 노드 수 일치",
+   "passed": true,
+   "detail": "12/12"
+  },
+  {
+   "check": "TermsArticle 노드 수 일치",
+   "passed": true,
+   "detail": "21/21"
+  },
+  {
+   "check": "Agent 노드 수 일치",
+   "passed": true,
+   "detail": "20/20"
+  },
+  {
+   "check": "Claim 노드 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "Hospital 노드 수 일치",
+   "passed": true,
+   "detail": "8/8"
+  },
+  {
+   "check": "Account 노드 수 일치",
+   "passed": true,
+   "detail": "292/292"
+  },
+  {
+   "check": "Phone 노드 수 일치",
+   "passed": true,
+   "detail": "302/302"
+  },
+  {
+   "check": "Consultation 노드 수 일치",
+   "passed": true,
+   "detail": "420/420"
+  },
+  {
+   "check": "Document 노드 수 일치",
+   "passed": true,
+   "detail": "371/371"
+  },
+  {
+   "check": "HOLDS 관계 수 일치",
+   "passed": true,
+   "detail": "551/551"
+  },
+  {
+   "check": "OF_PRODUCT 관계 수 일치",
+   "passed": true,
+   "detail": "551/551"
+  },
+  {
+   "check": "HAS_COVERAGE 관계 수 일치",
+   "passed": true,
+   "detail": "1670/1670"
+  },
+  {
+   "check": "DEFINED_IN 관계 수 일치",
+   "passed": true,
+   "detail": "12/12"
+  },
+  {
+   "check": "SOLD_BY 관계 수 일치",
+   "passed": true,
+   "detail": "551/551"
+  },
+  {
+   "check": "FILED 관계 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "UNDER_POLICY 관계 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "CLAIMS_COVERAGE 관계 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "TREATED_AT 관계 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "PAID_TO 관계 수 일치",
+   "passed": true,
+   "detail": "270/270"
+  },
+  {
+   "check": "USES_ACCOUNT 관계 수 일치",
+   "passed": true,
+   "detail": "305/305"
+  },
+  {
+   "check": "USES_PHONE 관계 수 일치",
+   "passed": true,
+   "detail": "305/305"
+  },
+  {
+   "check": "CALLED 관계 수 일치",
+   "passed": true,
+   "detail": "420/420"
+  },
+  {
+   "check": "ABOUT_CLAIM 관계 수 일치",
+   "passed": true,
+   "detail": "130/130"
+  },
+  {
+   "check": "ABOUT_POLICY 관계 수 일치",
+   "passed": true,
+   "detail": "290/290"
+  },
+  {
+   "check": "EVIDENCES 관계 수 일치",
+   "passed": true,
+   "detail": "371/371"
+  },
+  {
+   "check": "계약 없는 청구 0건",
+   "passed": true,
+   "detail": "0건"
+  }
+ ],
+ "queries": {
+  "심사_계좌연락처공유_네트워크": {
+   "purpose": "서로 다른 고객이 같은 지급계좌·연락처를 공유하면서 청구한 네트워크(보험사기 의심) 탐지",
+   "cypher": "MATCH (c1:Customer)-[:USES_ACCOUNT|USES_PHONE]->(x)<-[:USES_ACCOUNT|USES_PHONE]-(c2:Customer)\nWHERE c1.customer_id < c2.customer_id AND c1.master_customer_id <> c2.master_customer_id\nWITH c1, c2, COUNT(DISTINCT x) AS n_shared\nOPTIONAL MATCH (c1)-[:FILED]->(k1:Claim)\nWITH c1, c2, n_shared, COUNT(k1) AS claims_a, SUM(k1.amount) AS amt_a\nOPTIONAL MATCH (c2)-[:FILED]->(k2:Claim)\nWITH c1, c2, n_shared, claims_a, amt_a, COUNT(k2) AS claims_b, SUM(k2.amount) AS amt_b\nWHERE claims_a + claims_b > 0\nRETURN c1.customer_id AS customer_a, c2.customer_id AS customer_b, n_shared AS shared_identifiers,\n       claims_a + claims_b AS claims, COALESCE(amt_a, 0) + COALESCE(amt_b, 0) AS amount\nORDER BY shared_identifiers DESC, claims DESC",
+   "params": {},
+   "rows": 15,
+   "ms": 21.8,
+   "result": [
+    {
+     "customer_a": "CU0122",
+     "customer_b": "CU0123",
+     "shared_identifiers": 2,
+     "claims": 7,
+     "amount": 16300000.0
+    },
+    {
+     "customer_a": "CU0011",
+     "customer_b": "CU0014",
+     "shared_identifiers": 2,
+     "claims": 7,
+     "amount": 11920000.0
+    },
+    {
+     "customer_a": "CU0123",
+     "customer_b": "CU0124",
+     "shared_identifiers": 2,
+     "claims": 5,
+     "amount": 10250000.0
+    },
+    {
+     "customer_a": "CU0122",
+     "customer_b": "CU0124",
+     "shared_identifiers": 2,
+     "claims": 4,
+     "amount": 6570000.0
+    },
+    {
+     "customer_a": "CU0011",
+     "customer_b": "CU0012",
+     "shared_identifiers": 1,
+     "claims": 10,
+     "amount": 14970000.0
+    },
+    {
+     "customer_a": "CU0052",
+     "customer_b": "CU0053",
+     "shared_identifiers": 1,
+     "claims": 8,
+     "amount": 15940000.0
+    },
+    {
+     "customer_a": "CU0121",
+     "customer_b": "CU0123",
+     "shared_identifiers": 1,
+     "claims": 7,
+     "amount": 15910000.0
+    },
+    {
+     "customer_a": "CU0011",
+     "customer_b": "CU0013",
+     "shared_identifiers": 1,
+     "claims": 7,
+     "amount": 12800000.0
+    },
+    {
+     "customer_a": "CU0121",
+     "customer_b": "CU0122",
+     "shared_identifiers": 1,
+     "claims": 6,
+     "amount": 12230000.0
+    },
+    {
+     "customer_a": "CU0051",
+     "customer_b": "CU0052",
+     "shared_identifiers": 1,
+     "claims": 6,
+     "amount": 13130000.0
+    },
+    {
+     "customer_a": "CU0051",
+     "customer_b": "CU0053",
+     "shared_identifiers": 1,
+     "claims": 6,
+     "amount": 10770000.0
+    },
+    {
+     "customer_a": "CU0012",
+     "customer_b": "CU0013",
+     "shared_identifiers": 1,
+     "claims": 5,
+     "amount": 9030000.0
+    },
+    {
+     "customer_a": "CU0012",
+     "customer_b": "CU0014",
+     "shared_identifiers": 1,
+     "claims": 5,
+     "amount": 8150000.0
+    },
+    {
+     "customer_a": "CU0121",
+     "customer_b": "CU0124",
+     "shared_identifiers": 1,
+     "claims": 4,
+     "amount": 6180000.0
+    },
+    {
+     "customer_a": "CU0013",
+     "customer_b": "CU0014",
+     "shared_identifiers": 1,
+     "claims": 2,
+     "amount": 5980000.0
+    }
+   ]
+  },
+  "심사_공유네트워크_의료기관집중": {
+   "purpose": "공유 네트워크 고객들의 청구가 특정 의료기관에 몰리는지 확인",
+   "cypher": "MATCH (c1:Customer)-[:USES_ACCOUNT]->(a:Account)<-[:USES_ACCOUNT]-(c2:Customer)\nWHERE c1.customer_id <> c2.customer_id\nMATCH (c1)-[:FILED]->(k:Claim)-[:TREATED_AT]->(h:Hospital)\nRETURN SUBSTRING(a.account_hash, 1, 8) AS account, h.name AS hospital, COUNT(DISTINCT k) AS claims, COLLECT(DISTINCT c1.customer_id) AS customers\nORDER BY claims DESC LIMIT 10",
+   "params": {},
+   "rows": 10,
+   "ms": 10.1,
+   "result": [
+    {
+     "account": "ebd87ef2",
+     "hospital": "푸른한방병원",
+     "claims": 6,
+     "customers": [
+      "CU0121",
+      "CU0123",
+      "CU0122",
+      "CU0124"
+     ]
+    },
+    {
+     "account": "add5e1a4",
+     "hospital": "한빛정형외과",
+     "claims": 5,
+     "customers": [
+      "CU0052",
+      "CU0053",
+      "CU0051"
+     ]
+    },
+    {
+     "account": "89fb2223",
+     "hospital": "새봄내과",
+     "claims": 5,
+     "customers": [
+      "CU0011",
+      "CU0012"
+     ]
+    },
+    {
+     "account": "89fb2223",
+     "hospital": "푸른한방병원",
+     "claims": 4,
+     "customers": [
+      "CU0011",
+      "CU0014"
+     ]
+    },
+    {
+     "account": "add5e1a4",
+     "hospital": "새봄내과",
+     "claims": 4,
+     "customers": [
+      "CU0053",
+      "CU0052"
+     ]
+    },
+    {
+     "account": "ebd87ef2",
+     "hospital": "한빛정형외과",
+     "claims": 4,
+     "customers": [
+      "CU0122",
+      "CU0123"
+     ]
+    },
+    {
+     "account": "89fb2223",
+     "hospital": "한빛정형외과",
+     "claims": 3,
+     "customers": [
+      "CU0012",
+      "CU0011",
+      "CU0013"
+     ]
+    },
+    {
+     "account": "68e92bca",
+     "hospital": "바른척추병원",
+     "claims": 1,
+     "customers": [
+      "CU0131"
+     ]
+    },
+    {
+     "account": "09cbccbd",
+     "hospital": "한빛정형외과",
+     "claims": 1,
+     "customers": [
+      "CU0188"
+     ]
+    },
+    {
+     "account": "ebd87ef2",
+     "hospital": "새봄내과",
+     "claims": 1,
+     "customers": [
+      "CU0123"
+     ]
+    }
+   ]
+  },
+  "보상_청구단위_통합조회": {
+   "purpose": "보상 담당자·보상 AI가 청구 1건을 판단할 때 필요한 계약·담보·약관·서류·상담을 한 번에 조회(GraphRAG 컨텍스트)",
+   "cypher": "MATCH (cu:Customer)-[:FILED]->(k:Claim {claim_id: $claim_id})-[:UNDER_POLICY]->(p:Policy)-[:OF_PRODUCT]->(pr:Product)\nMATCH (k)-[:CLAIMS_COVERAGE]->(cv:Coverage)\nOPTIONAL MATCH (p)-[hc:HAS_COVERAGE]->(cv)\nOPTIONAL MATCH (cv)-[:DEFINED_IN]->(t:TermsArticle)\nOPTIONAL MATCH (d:Document)-[:EVIDENCES]->(k)\nOPTIONAL MATCH (cs:Consultation)-[:ABOUT_CLAIM]->(k)\nRETURN cu.customer_id AS customer, k.claim_id AS claim, k.status AS claim_status, k.amount AS amount, k.report_lag_days AS report_lag,\n       p.policy_id AS policy, p.status AS policy_status, pr.name AS product, cv.name AS coverage, hc.sum_insured AS sum_insured,\n       t.title AS terms_article, COLLECT(DISTINCT d.doc_type) AS documents, COLLECT(DISTINCT cs.intent) AS consult_intents",
+   "params": {
+    "claim_id": "CL00004"
+   },
+   "rows": 1,
+   "ms": 15.6,
+   "result": [
+    {
+     "customer": "CU0230",
+     "claim": "CL00004",
+     "claim_status": "접수",
+     "amount": 1160000,
+     "report_lag": 0,
+     "policy": "PL00424",
+     "policy_status": "유지",
+     "product": "무배당 건강보험(실손)",
+     "coverage": "수술비",
+     "sum_insured": 30000000,
+     "terms_article": "제9조(수술비)",
+     "documents": [
+      "진료비영수증",
+      "진단서"
+     ],
+     "consult_intents": [
+      "불만"
+     ]
+    }
+   ]
+  },
+  "보상_담보미가입_청구": {
+   "purpose": "청구 담보가 계약에 없거나, 사고일 기준(Point-in-Time) 계약 상태가 유지가 아닌 청구(자동 심사 제외 대상) 탐지. 현재 계약 상태로 보면 실효 후 부활한 계약을 놓치고 사고 후 만기된 계약을 잘못 잡는다",
+   "cypher": "MATCH (k:Claim)-[:UNDER_POLICY]->(p:Policy), (k)-[:CLAIMS_COVERAGE]->(cv:Coverage)\nOPTIONAL MATCH (p)-[hc:HAS_COVERAGE]->(cv)\nWITH k, p, cv, hc\nWHERE hc IS NULL OR k.pit_policy_status <> '유지'\nRETURN k.claim_id AS claim, p.policy_id AS policy, k.pit_policy_status AS status_at_accident, p.status AS status_now, cv.name AS coverage, hc IS NULL AS coverage_missing\nORDER BY claim LIMIT 20",
+   "params": {},
+   "rows": 10,
+   "ms": 4.7,
+   "result": [
+    {
+     "claim": "CL00252",
+     "policy": "PL00062",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "임시거주비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00253",
+     "policy": "PL00429",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "상해입원의료비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00254",
+     "policy": "PL00284",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "가족일상생활배상책임",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00255",
+     "policy": "PL00383",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "상해입원의료비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00256",
+     "policy": "PL00026",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "상해입원의료비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00257",
+     "policy": "PL00492",
+     "status_at_accident": "실효",
+     "status_now": "유지",
+     "coverage": "자기신체사고",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00267",
+     "policy": "PL00328",
+     "status_at_accident": "보장개시전",
+     "status_now": "유지",
+     "coverage": "상해입원의료비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00268",
+     "policy": "PL00434",
+     "status_at_accident": "보장개시전",
+     "status_now": "유지",
+     "coverage": "임시거주비",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00269",
+     "policy": "PL00101",
+     "status_at_accident": "보장개시전",
+     "status_now": "유지",
+     "coverage": "자기차량손해",
+     "coverage_missing": false
+    },
+    {
+     "claim": "CL00270",
+     "policy": "PL00191",
+     "status_at_accident": "보장개시전",
+     "status_now": "유지",
+     "coverage": "임시거주비",
+     "coverage_missing": false
+    }
+   ]
+  },
+  "보상_서류미비_청구": {
+   "purpose": "진행 중 청구 중 필수 서류가 없거나 OCR 검수 대기 서류만 있는 청구(보상 무인화 대상 제외)",
+   "cypher": "MATCH (k:Claim) WHERE k.status IN ['접수', '심사중']\nOPTIONAL MATCH (d:Document)-[:EVIDENCES]->(k)\nWITH k, COUNT(d) AS n_docs, SUM(CASE WHEN d.needs_review THEN 1 ELSE 0 END) AS n_review\nWHERE n_docs = 0 OR n_review > 0\nRETURN k.claim_id AS claim, k.status AS status, n_docs, n_review ORDER BY n_review DESC, claim LIMIT 20",
+   "params": {},
+   "rows": 20,
+   "ms": 11.8,
+   "result": [
+    {
+     "claim": "CL00002",
+     "status": "심사중",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00015",
+     "status": "접수",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00022",
+     "status": "심사중",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00052",
+     "status": "접수",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00055",
+     "status": "심사중",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00060",
+     "status": "접수",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00081",
+     "status": "심사중",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00103",
+     "status": "심사중",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00129",
+     "status": "심사중",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00138",
+     "status": "접수",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00177",
+     "status": "심사중",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00181",
+     "status": "접수",
+     "n_docs": 2,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00182",
+     "status": "접수",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00205",
+     "status": "심사중",
+     "n_docs": 1,
+     "n_review": 1.0
+    },
+    {
+     "claim": "CL00210",
+     "status": "심사중",
+     "n_docs": 2,
+     "n_review": 1.0
+    }
+   ]
+  },
+  "영업_추가가입의도_미보유상품": {
+   "purpose": "상담에서 추가가입 의도를 보였지만 장기(건강) 상품이 없는 고객을 모집 설계사별로 연결(영업 AI 기회 리스트)",
+   "cypher": "MATCH (cu:Customer)-[:CALLED]->(cs:Consultation {intent: '추가가입'})\nMATCH (cu)-[:HOLDS]->(p:Policy {status: '유지'})-[:SOLD_BY]->(ag:Agent)\nWHERE NOT EXISTS { MATCH (cu)-[:HOLDS]->(:Policy {status: '유지'})-[:OF_PRODUCT]->(:Product {line: '장기'}) }\nRETURN ag.agent_id AS agent, ag.channel AS channel, COUNT(DISTINCT cu) AS target_customers, COLLECT(DISTINCT cu.customer_id)[1:6] AS sample\nORDER BY target_customers DESC LIMIT 10",
+   "params": {},
+   "rows": 10,
+   "ms": 10.2,
+   "result": [
+    {
+     "agent": "AG013",
+     "channel": "전속설계사",
+     "target_customers": 5,
+     "sample": [
+      "CU0275",
+      "CU0039",
+      "CU0051",
+      "CU0294",
+      "CU0290"
+     ]
+    },
+    {
+     "agent": "AG006",
+     "channel": "전속설계사",
+     "target_customers": 4,
+     "sample": [
+      "CU0290",
+      "CU0045",
+      "CU0275",
+      "CU0002"
+     ]
+    },
+    {
+     "agent": "AG016",
+     "channel": "GA",
+     "target_customers": 4,
+     "sample": [
+      "CU0142",
+      "CU0039",
+      "CU0045",
+      "CU0296"
+     ]
+    },
+    {
+     "agent": "AG010",
+     "channel": "방카슈랑스",
+     "target_customers": 3,
+     "sample": [
+      "CU0076",
+      "CU0195",
+      "CU0247"
+     ]
+    },
+    {
+     "agent": "AG004",
+     "channel": "전속설계사",
+     "target_customers": 2,
+     "sample": [
+      "CU0017",
+      "CU0044"
+     ]
+    },
+    {
+     "agent": "AG008",
+     "channel": "GA",
+     "target_customers": 2,
+     "sample": [
+      "CU0118",
+      "CU0195"
+     ]
+    },
+    {
+     "agent": "AG009",
+     "channel": "방카슈랑스",
+     "target_customers": 2,
+     "sample": [
+      "CU0045",
+      "CU0195"
+     ]
+    },
+    {
+     "agent": "AG018",
+     "channel": "TM",
+     "target_customers": 2,
+     "sample": [
+      "CU0017",
+      "CU0135"
+     ]
+    },
+    {
+     "agent": "AG002",
+     "channel": "다이렉트(CM)",
+     "target_customers": 2,
+     "sample": [
+      "CU0135",
+      "CU0171"
+     ]
+    },
+    {
+     "agent": "AG020",
+     "channel": "방카슈랑스",
+     "target_customers": 1,
+     "sample": [
+      "CU0081"
+     ]
+    }
+   ]
+  },
+  "영업_이탈위험_고객": {
+   "purpose": "해지 문의나 불만 상담이 있고 최근 부지급 청구가 있는 유지 계약 고객(리텐션 대상)",
+   "cypher": "MATCH (cu:Customer)-[:CALLED]->(cs:Consultation)\nWHERE cs.intent IN ['해지문의', '불만']\nMATCH (cu)-[:HOLDS]->(p:Policy {status: '유지'})\nOPTIONAL MATCH (cu)-[:FILED]->(k:Claim {status: '부지급'})\nWITH cu, COUNT(DISTINCT cs) AS risk_calls, COUNT(DISTINCT k) AS denied_claims, SUM(DISTINCT p.premium_monthly) AS premium\nWHERE risk_calls >= 1\nRETURN cu.customer_id AS customer, risk_calls, denied_claims, premium\nORDER BY denied_claims DESC, risk_calls DESC, premium DESC LIMIT 15",
+   "params": {},
+   "rows": 15,
+   "ms": 5.6,
+   "result": [
+    {
+     "customer": "CU0123",
+     "risk_calls": 2,
+     "denied_claims": 1,
+     "premium": 420000.0
+    },
+    {
+     "customer": "CU0010",
+     "risk_calls": 1,
+     "denied_claims": 1,
+     "premium": 100000.0
+    },
+    {
+     "customer": "CU0084",
+     "risk_calls": 4,
+     "denied_claims": 0,
+     "premium": 540000.0
+    },
+    {
+     "customer": "CU0160",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 490000.0
+    },
+    {
+     "customer": "CU0115",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 490000.0
+    },
+    {
+     "customer": "CU0168",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 400000.0
+    },
+    {
+     "customer": "CU0137",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 350000.0
+    },
+    {
+     "customer": "CU0234",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 340000.0
+    },
+    {
+     "customer": "CU0014",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 290000.0
+    },
+    {
+     "customer": "CU0113",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 230000.0
+    },
+    {
+     "customer": "CU0189",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 200000.0
+    },
+    {
+     "customer": "CU0208",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 190000.0
+    },
+    {
+     "customer": "CU0112",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 170000.0
+    },
+    {
+     "customer": "CU0217",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 160000.0
+    },
+    {
+     "customer": "CU0007",
+     "risk_calls": 2,
+     "denied_claims": 0,
+     "premium": 130000.0
+    }
+   ]
+  }
+ },
+ "fraud_detection_eval": {
+  "injected_rings": 3,
+  "ring_customers": 11,
+  "flagged_customers": 11,
+  "recall": 1.0,
+  "false_positive_customers": 0,
+  "note": "청구가 있는 고객 쌍만 반환하므로 청구 이력 없는 링 구성원은 제외될 수 있음"
+ },
+ "graphrag_context": "청구 CL00004(접수, 1,160,000원, 사고 후 0일 접수)는 계약 PL00424(무배당 건강보험(실손), 유지)의 수술비 담보(가입금액 30,000,000원) 청구입니다. 제출 서류: 진료비영수증, 진단서. 관련 상담: 불만. 근거 약관 제9조(수술비): 회사는 피보험자가 질병 또는 상해로 그 치료를 직접적인 목적으로 수술을 받은 경우 수술 1회당 수술비를 지급합니다. 동시에 두 종류 이상의 수술을 받은 경우 가장 높은 금액 하나만 지급합니다.",
+ "sample_claim": "CL00004"
+}

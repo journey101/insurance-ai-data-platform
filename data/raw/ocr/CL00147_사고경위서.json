@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00147_사고경위서.jpg",
+ "claim_id": "CL00147",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 황유진  연락처 010-7625-4986",
+   "Confidence": 95.03
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-03-27  장소 전북 일대",
+   "Confidence": 99.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 95.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 92.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "황유진",
+   "Confidence": 95.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7625-4986",
+   "Confidence": 97.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-03-27",
+   "Confidence": 90.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 88.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 88.81
+  }
+ ]
+}

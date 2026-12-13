@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00012",
+ "call_date": "2025-02-25",
+ "customer_id": "CU0110",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.0,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.913
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.86,
+    "end_time": 13.98,
+    "transcript": "네, 저는 김건우이고 연락처는 010-7626-7843입니다. 아이가 태어나서 보장을 추가하고 싶어요.",
+    "confidence": 0.857
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.54,
+    "end_time": 19.98,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.851
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.93,
+    "end_time": 23.3,
+    "transcript": "590619-2이요.",
+    "confidence": 0.906
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.81,
+    "end_time": 27.71,
+    "transcript": "계약번호 PL00204 확인되었습니다. ",
+    "confidence": 0.841
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.59,
+    "end_time": 34.39,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.832
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.18,
+    "end_time": 37.64,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.843
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 김건우이고 연락처는 010-7626-7843입니다. 아이가 태어나서 보장을 추가하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 590619-2이요. 계약번호 PL00204 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

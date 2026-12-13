@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00160_진단서.jpg",
+ "claim_id": "CL00160",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 96.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 정채원  주민등록번호 790215-2610527",
+   "Confidence": 95.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 97.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-03  진단일 2024-05-04",
+   "Confidence": 98.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 3주간 치료 요함",
+   "Confidence": 98.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 97.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "정채원",
+   "Confidence": 89.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "790215-2610527",
+   "Confidence": 91.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 91.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 87.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-03",
+   "Confidence": 85.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-04",
+   "Confidence": 98.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 93.74
+  }
+ ]
+}

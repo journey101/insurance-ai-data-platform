@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00261",
+ "call_date": "2026-07-15",
+ "customer_id": "CU0057",
+ "agent_channel": "콜센터",
+ "intent_label": "갱신문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.97,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.881
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.22,
+    "end_time": 13.26,
+    "transcript": "네, 저는 조현우이고 연락처는 010-4545-8933입니다. 자동차보험 만기가 다가오는데 갱신하려고요.",
+    "confidence": 0.94
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.05,
+    "end_time": 19.99,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.963
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.7,
+    "end_time": 22.88,
+    "transcript": "621218-1이요.",
+    "confidence": 0.941
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.59,
+    "end_time": 27.22,
+    "transcript": "계약번호 PL00100 확인되었습니다. ",
+    "confidence": 0.89
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.1,
+    "end_time": 34.5,
+    "transcript": "갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다.",
+    "confidence": 0.835
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.19,
+    "end_time": 37.52,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.968
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 조현우이고 연락처는 010-4545-8933입니다. 자동차보험 만기가 다가오는데 갱신하려고요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 621218-1이요. 계약번호 PL00100 확인되었습니다.  갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

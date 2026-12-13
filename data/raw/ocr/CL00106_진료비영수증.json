@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00106_진료비영수증.jpg",
+ "claim_id": "CL00106",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 박수아  연락처 010-6620-2791",
+   "Confidence": 99.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 753,244원  비급여 526,756원",
+   "Confidence": 90.81
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,280,000원",
+   "Confidence": 95.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2025-02-14",
+   "Confidence": 97.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "박수아",
+   "Confidence": 85.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2025-01-05~2025-02-14",
+   "Confidence": 97.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "753244",
+   "Confidence": 91.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "526756",
+   "Confidence": 87.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1280000",
+   "Confidence": 97.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 87.78
+  }
+ ]
+}

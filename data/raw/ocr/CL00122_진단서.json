@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00122_진단서.jpg",
+ "claim_id": "CL00122",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 91.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 조서연  주민등록번호 580717-2659104",
+   "Confidence": 99.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 91.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-10-08  진단일 2023-10-23",
+   "Confidence": 98.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 95.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 93.61
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "조서연",
+   "Confidence": 89.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "580717-2659104",
+   "Confidence": 95.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 92.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 94.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-10-08",
+   "Confidence": 94.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-10-23",
+   "Confidence": 90.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 89.74
+  }
+ ]
+}

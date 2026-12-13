@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00012_사고경위서.jpg",
+ "claim_id": "CL00012",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 97.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 정유진  연락처 010-8843-8216",
+   "Confidence": 93.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-02-18  장소 강원 일대",
+   "Confidence": 94.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 96.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 98.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "정유진",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-8843-8216",
+   "Confidence": 87.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-02-18",
+   "Confidence": 90.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "강원 일대",
+   "Confidence": 98.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 99.43
+  }
+ ]
+}

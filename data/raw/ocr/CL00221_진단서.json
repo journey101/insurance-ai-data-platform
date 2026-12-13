@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00221_진단서.jpg",
+ "claim_id": "CL00221",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송서윤  주민등록번호 811116-2682139",
+   "Confidence": 94.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 90.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-03-12  진단일 2024-03-15",
+   "Confidence": 99.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 3주간 치료 요함",
+   "Confidence": 96.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 98.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송서윤",
+   "Confidence": 89.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "811116-2682139",
+   "Confidence": 92.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 90.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 95.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-03-12",
+   "Confidence": 97.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-03-15",
+   "Confidence": 94.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 96.28
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00140_진단서.jpg",
+ "claim_id": "CL00140",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 98.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임지호  주민등록번호 920112-1325486",
+   "Confidence": 93.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 95.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-09-01  진단일 2021-09-01",
+   "Confidence": 90.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 96.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 96.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임지호",
+   "Confidence": 90.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "920112-1325486",
+   "Confidence": 99.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 92.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 85.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-09-01",
+   "Confidence": 85.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-09-01",
+   "Confidence": 92.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 98.14
+  }
+ ]
+}

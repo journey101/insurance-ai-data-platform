@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00034",
+ "call_date": "2026-07-04",
+ "customer_id": "CU0093",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.18,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.897
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.91,
+    "end_time": 12.84,
+    "transcript": "네, 저는 홍민준이고 연락처는 010-4362-2124입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.841
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.29,
+    "end_time": 18.66,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.824
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 18.92,
+    "end_time": 21.02,
+    "transcript": "580608-1이요.",
+    "confidence": 0.977
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.3,
+    "end_time": 25.35,
+    "transcript": "계약번호 PL00170 확인되었습니다. ",
+    "confidence": 0.956
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.2,
+    "end_time": 31.99,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.948
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.7,
+    "end_time": 35.99,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.821
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 홍민준이고 연락처는 010-4362-2124입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 580608-1이요. 계약번호 PL00170 확인되었습니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

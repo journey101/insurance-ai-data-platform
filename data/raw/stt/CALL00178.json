@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00178",
+ "call_date": "2025-06-11",
+ "customer_id": "CU0115",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.78,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.945
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.33,
+    "end_time": 12.91,
+    "transcript": "네, 저는 임지호이고 연락처는 010-8565-8404입니다. 보험료가 부담돼서 해지를 고민 중이에요.",
+    "confidence": 0.909
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.54,
+    "end_time": 19.8,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.825
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.32,
+    "end_time": 23.07,
+    "transcript": "920112-1이요.",
+    "confidence": 0.862
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.39,
+    "end_time": 26.88,
+    "transcript": "계약번호 PL00214 확인되었습니다. ",
+    "confidence": 0.937
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.74,
+    "end_time": 34.43,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.837
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.11,
+    "end_time": 38.15,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.856
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임지호이고 연락처는 010-8565-8404입니다. 보험료가 부담돼서 해지를 고민 중이에요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 920112-1이요. 계약번호 PL00214 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

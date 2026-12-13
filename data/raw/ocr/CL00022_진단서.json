@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00022_진단서.jpg",
+ "claim_id": "CL00022",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 58.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임서윤  주민등록번호 860103-1243923",
+   "Confidence": 57.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 67.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-07-01  진단일 2024-07-01",
+   "Confidence": 64.06
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 4주간 치료 요함",
+   "Confidence": 59.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 65.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임서윤",
+   "Confidence": 90.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "860103-1243923",
+   "Confidence": 91.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 88.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 98.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-07-01",
+   "Confidence": 90.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-07-01",
+   "Confidence": 89.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 98.56
+  }
+ ]
+}

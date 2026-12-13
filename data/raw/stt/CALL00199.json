@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00199",
+ "call_date": "2026-03-09",
+ "customer_id": "CU0024",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.42,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.929
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.76,
+    "end_time": 12.26,
+    "transcript": "네, 저는 송하준이고 연락처는 010-6617-4335입니다. 진단서 말고 영수증만 내도 되나요?",
+    "confidence": 0.919
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.13,
+    "end_time": 19.19,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.978
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.41,
+    "end_time": 22.07,
+    "transcript": "720520-1이요.",
+    "confidence": 0.948
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.78,
+    "end_time": 26.77,
+    "transcript": "계약번호 PL00040 확인되었습니다. ",
+    "confidence": 0.955
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.48,
+    "end_time": 33.47,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.77,
+    "end_time": 36.53,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.862
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 송하준이고 연락처는 010-6617-4335입니다. 진단서 말고 영수증만 내도 되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 720520-1이요. 계약번호 PL00040 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00204",
+ "call_date": "2026-06-24",
+ "customer_id": "CU0103",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.27,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.916
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.59,
+    "end_time": 11.84,
+    "transcript": "네, 저는 최지민이고 연락처는 010-4705-8030입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.75,
+    "end_time": 18.25,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.902
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 18.88,
+    "end_time": 21.22,
+    "transcript": "900604-2이요.",
+    "confidence": 0.964
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.19,
+    "end_time": 25.64,
+    "transcript": "청구번호 CL00009 건으로 확인됩니다. ",
+    "confidence": 0.845
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 25.96,
+    "end_time": 31.67,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.971
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.31,
+    "end_time": 35.26,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.943
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 최지민이고 연락처는 010-4705-8030입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 900604-2이요. 청구번호 CL00009 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

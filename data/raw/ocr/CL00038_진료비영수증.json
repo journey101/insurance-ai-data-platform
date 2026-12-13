@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00038_진료비영수증.jpg",
+ "claim_id": "CL00038",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 박수아  연락처 010-1417-9148",
+   "Confidence": 94.2
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 2,044,499원  비급여 1,925,501원",
+   "Confidence": 91.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,970,000원",
+   "Confidence": 91.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2024-04-27",
+   "Confidence": 92.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "박수아",
+   "Confidence": 96.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-04-25~2024-04-27",
+   "Confidence": 95.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "2044499",
+   "Confidence": 86.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1925501",
+   "Confidence": 87.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3970000",
+   "Confidence": 90.99
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 89.93
+  }
+ ]
+}

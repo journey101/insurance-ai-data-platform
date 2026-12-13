@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00243_사고경위서.jpg",
+ "claim_id": "CL00243",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍준서  연락처 010-4937-1930",
+   "Confidence": 96.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-07-28  장소 충남 일대",
+   "Confidence": 92.33
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 90.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 92.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍준서",
+   "Confidence": 85.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4937-1930",
+   "Confidence": 97.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-07-28",
+   "Confidence": 90.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충남 일대",
+   "Confidence": 99.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 90.52
+  }
+ ]
+}

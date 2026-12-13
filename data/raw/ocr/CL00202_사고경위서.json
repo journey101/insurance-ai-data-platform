@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00202_사고경위서.jpg",
+ "claim_id": "CL00202",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 57.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 권서연  연락처 010-1686-6170",
+   "Confidence": 69.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-11-22  장소 제주 일대",
+   "Confidence": 55.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 61.33
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 58.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "권서연",
+   "Confidence": 87.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-1686-6170",
+   "Confidence": 95.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-11-22",
+   "Confidence": 95.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 87.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 88.03
+  }
+ ]
+}

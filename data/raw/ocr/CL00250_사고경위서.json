@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00250_사고경위서.jpg",
+ "claim_id": "CL00250",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍서윤  연락처 010-1417-9148",
+   "Confidence": 99.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2021-09-24  장소 경남 일대",
+   "Confidence": 98.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 99.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 97.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍서윤",
+   "Confidence": 91.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-1417-9148",
+   "Confidence": 89.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2021-09-24",
+   "Confidence": 86.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 97.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 97.8
+  }
+ ]
+}

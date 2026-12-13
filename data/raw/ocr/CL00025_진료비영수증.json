@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00025_진료비영수증.jpg",
+ "claim_id": "CL00025",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송다은  연락처 010-2294-9377",
+   "Confidence": 98.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,750,775원  비급여 1,599,225원",
+   "Confidence": 94.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,350,000원",
+   "Confidence": 97.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2022-02-02",
+   "Confidence": 96.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송다은",
+   "Confidence": 97.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-01-31~2022-02-02",
+   "Confidence": 99.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1750775",
+   "Confidence": 86.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1599225",
+   "Confidence": 87.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3350000",
+   "Confidence": 91.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 96.01
+  }
+ ]
+}

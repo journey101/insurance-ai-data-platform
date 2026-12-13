@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00265",
+ "call_date": "2025-05-22",
+ "customer_id": "CU0281",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.08,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.952
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.81,
+    "end_time": 13.39,
+    "transcript": "네, 저는 송다은이고 연락처는 010-2571-1813입니다. 아이가 태어나서 보장을 추가하고 싶어요.",
+    "confidence": 0.949
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.64,
+    "end_time": 19.88,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.849
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.68,
+    "end_time": 22.51,
+    "transcript": "711110-2이요.",
+    "confidence": 0.825
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.86,
+    "end_time": 26.05,
+    "transcript": "계약번호 PL00514 확인되었습니다. ",
+    "confidence": 0.973
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.59,
+    "end_time": 32.47,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.924
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.42,
+    "end_time": 36.63,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.823
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 송다은이고 연락처는 010-2571-1813입니다. 아이가 태어나서 보장을 추가하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 711110-2이요. 계약번호 PL00514 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

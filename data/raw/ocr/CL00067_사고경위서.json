@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00067_사고경위서.jpg",
+ "claim_id": "CL00067",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍소윤  연락처 010-5942-4366",
+   "Confidence": 94.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-07-19  장소 충북 일대",
+   "Confidence": 99.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 90.81
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 98.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍소윤",
+   "Confidence": 92.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5942-4366",
+   "Confidence": 90.76
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-07-19",
+   "Confidence": 98.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충북 일대",
+   "Confidence": 99.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 87.83
+  }
+ ]
+}

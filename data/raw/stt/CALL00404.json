@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00404",
+ "call_date": "2025-12-13",
+ "customer_id": "CU0157",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.18,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.921
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.6,
+    "end_time": 13.49,
+    "transcript": "네, 저는 최준서이고 연락처는 010-3363-4261입니다. 진단서 말고 영수증만 내도 되나요?",
+    "confidence": 0.932
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.83,
+    "end_time": 19.82,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.871
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.25,
+    "end_time": 22.15,
+    "transcript": "780618-2이요.",
+    "confidence": 0.903
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.99,
+    "end_time": 26.82,
+    "transcript": "계약번호 PL00295 확인되었습니다. ",
+    "confidence": 0.927
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.63,
+    "end_time": 33.75,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.834
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.26,
+    "end_time": 37.01,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.902
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 최준서이고 연락처는 010-3363-4261입니다. 진단서 말고 영수증만 내도 되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 780618-2이요. 계약번호 PL00295 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

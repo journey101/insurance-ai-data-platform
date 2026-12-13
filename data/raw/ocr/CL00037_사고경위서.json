@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00037_사고경위서.jpg",
+ "claim_id": "CL00037",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 98.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 정현우  연락처 010-9446-3290",
+   "Confidence": 92.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-11-20  장소 대전 일대",
+   "Confidence": 97.08
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 90.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 97.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "정현우",
+   "Confidence": 94.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9446-3290",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-11-20",
+   "Confidence": 92.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대전 일대",
+   "Confidence": 91.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 90.59
+  }
+ ]
+}

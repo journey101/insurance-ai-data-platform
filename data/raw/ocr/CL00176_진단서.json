@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00176_진단서.jpg",
+ "claim_id": "CL00176",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 96.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김하은  주민등록번호 680204-1468127",
+   "Confidence": 99.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 95.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-11-13  진단일 2023-11-16",
+   "Confidence": 95.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 5주간 치료 요함",
+   "Confidence": 99.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 92.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김하은",
+   "Confidence": 91.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "680204-1468127",
+   "Confidence": 85.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 87.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 87.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-11-13",
+   "Confidence": 85.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-11-16",
+   "Confidence": 85.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 97.37
+  }
+ ]
+}

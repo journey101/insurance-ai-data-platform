@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00179_사고경위서.jpg",
+ "claim_id": "CL00179",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 62.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 한채원  연락처 010-9366-9499",
+   "Confidence": 64.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-09-08  장소 전남 일대",
+   "Confidence": 69.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 73.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 65.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "한채원",
+   "Confidence": 97.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9366-9499",
+   "Confidence": 98.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-09-08",
+   "Confidence": 98.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전남 일대",
+   "Confidence": 93.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 88.35
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00230_진료비영수증.jpg",
+ "claim_id": "CL00230",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 90.06
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송서연  연락처 010-1794-1104",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,006,802원  비급여 1,263,198원",
+   "Confidence": 94.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2,270,000원",
+   "Confidence": 93.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2021-12-25",
+   "Confidence": 98.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송서연",
+   "Confidence": 85.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-12-25~2021-12-25",
+   "Confidence": 85.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1006802",
+   "Confidence": 97.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1263198",
+   "Confidence": 96.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2270000",
+   "Confidence": 92.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 86.09
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00074_진단서.jpg",
+ "claim_id": "CL00074",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 94.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 서지우  주민등록번호 851021-1170557",
+   "Confidence": 95.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 95.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-06-11  진단일 2022-06-13",
+   "Confidence": 95.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 8주간 치료 요함",
+   "Confidence": 98.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 96.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "서지우",
+   "Confidence": 85.61
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "851021-1170557",
+   "Confidence": 86.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 97.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 94.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-06-11",
+   "Confidence": 86.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-06-13",
+   "Confidence": 86.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 99.02
+  }
+ ]
+}

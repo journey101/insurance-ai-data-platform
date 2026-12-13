@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00209_사고경위서.jpg",
+ "claim_id": "CL00209",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 정민준  연락처 010-8916-8993",
+   "Confidence": 91.45
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-02-27  장소 경북 일대",
+   "Confidence": 94.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 94.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 96.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "정민준",
+   "Confidence": 86.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-8916-8993",
+   "Confidence": 96.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-02-27",
+   "Confidence": 91.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경북 일대",
+   "Confidence": 94.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 99.39
+  }
+ ]
+}

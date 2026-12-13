@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00121_진단서.jpg",
+ "claim_id": "CL00121",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 92.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 서채원  주민등록번호 660821-1581868",
+   "Confidence": 90.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 98.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-01-21  진단일 2022-03-02",
+   "Confidence": 95.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 94.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 92.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "서채원",
+   "Confidence": 90.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "660821-1581868",
+   "Confidence": 95.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 97.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 89.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-01-21",
+   "Confidence": 87.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-03-02",
+   "Confidence": 89.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 85.42
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00057_진단서.jpg",
+ "claim_id": "CL00057",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 91.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 윤도윤  주민등록번호 600505-2746247",
+   "Confidence": 97.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 92.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-28  진단일 2024-11-28",
+   "Confidence": 91.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 90.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 95.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "윤도윤",
+   "Confidence": 97.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "600505-2746247",
+   "Confidence": 96.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 92.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-28",
+   "Confidence": 89.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-28",
+   "Confidence": 89.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 88.34
+  }
+ ]
+}

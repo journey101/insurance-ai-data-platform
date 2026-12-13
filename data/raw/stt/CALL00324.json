@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00324",
+ "call_date": "2025-05-25",
+ "customer_id": "CU0203",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.3,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.838
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.28,
+    "end_time": 12.79,
+    "transcript": "네, 저는 장건우이고 연락처는 010-4043-7227입니다. 진단서 말고 영수증만 내도 되나요?",
+    "confidence": 0.826
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.69,
+    "end_time": 19.35,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.12,
+    "end_time": 22.12,
+    "transcript": "860412-2이요.",
+    "confidence": 0.863
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.89,
+    "end_time": 26.21,
+    "transcript": "계약번호 PL00374 확인되었습니다. ",
+    "confidence": 0.972
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.86,
+    "end_time": 33.17,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.876
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.74,
+    "end_time": 36.09,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.857
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 장건우이고 연락처는 010-4043-7227입니다. 진단서 말고 영수증만 내도 되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 860412-2이요. 계약번호 PL00374 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

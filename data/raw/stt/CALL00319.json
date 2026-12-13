@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00319",
+ "call_date": "2025-03-17",
+ "customer_id": "CU0228",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.99,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.883
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.62,
+    "end_time": 13.72,
+    "transcript": "네, 저는 권다은이고 연락처는 010-1528-8368입니다. 보험금 청구하려면 어떤 서류가 필요한가요?",
+    "confidence": 0.902
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.57,
+    "end_time": 20.01,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.71,
+    "end_time": 23.05,
+    "transcript": "680704-1이요.",
+    "confidence": 0.876
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.04,
+    "end_time": 27.94,
+    "transcript": "계약번호 PL00419 확인되었습니다. ",
+    "confidence": 0.868
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.51,
+    "end_time": 34.63,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.861
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.19,
+    "end_time": 37.49,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.876
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 권다은이고 연락처는 010-1528-8368입니다. 보험금 청구하려면 어떤 서류가 필요한가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 680704-1이요. 계약번호 PL00419 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

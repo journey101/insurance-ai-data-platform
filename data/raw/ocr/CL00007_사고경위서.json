@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00007_사고경위서.jpg",
+ "claim_id": "CL00007",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 강소윤  연락처 010-2734-4986",
+   "Confidence": 90.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-09-09  장소 인천 일대",
+   "Confidence": 94.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 91.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 93.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "강소윤",
+   "Confidence": 93.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2734-4986",
+   "Confidence": 88.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-09-09",
+   "Confidence": 94.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "인천 일대",
+   "Confidence": 98.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 88.98
+  }
+ ]
+}

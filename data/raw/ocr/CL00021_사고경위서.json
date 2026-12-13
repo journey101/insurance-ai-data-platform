@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00021_사고경위서.jpg",
+ "claim_id": "CL00021",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 58.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 최유진  연락처 010-7070-4559",
+   "Confidence": 75.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-06-21  장소 전북 일대",
+   "Confidence": 61.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 56.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 60.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "최유진",
+   "Confidence": 87.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7070-4559",
+   "Confidence": 86.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-06-21",
+   "Confidence": 88.55
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 94.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 97.26
+  }
+ ]
+}

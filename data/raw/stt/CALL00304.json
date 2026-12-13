@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00304",
+ "call_date": "2025-02-23",
+ "customer_id": "CU0109",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.24,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.946
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.57,
+    "end_time": 12.53,
+    "transcript": "네, 저는 신서윤이고 연락처는 010-6802-2180입니다. 진단서 말고 영수증만 내도 되나요?",
+    "confidence": 0.906
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.06,
+    "end_time": 19.08,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.922
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.84,
+    "end_time": 22.04,
+    "transcript": "630718-1이요.",
+    "confidence": 0.956
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.75,
+    "end_time": 26.14,
+    "transcript": "계약번호 PL00202 확인되었습니다. ",
+    "confidence": 0.967
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.05,
+    "end_time": 33.35,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.916
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.57,
+    "end_time": 36.86,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.967
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 신서윤이고 연락처는 010-6802-2180입니다. 진단서 말고 영수증만 내도 되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 630718-1이요. 계약번호 PL00202 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

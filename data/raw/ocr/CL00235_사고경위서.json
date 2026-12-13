@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00235_사고경위서.jpg",
+ "claim_id": "CL00235",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 95.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 안건우  연락처 010-1344-4770",
+   "Confidence": 99.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-07-18  장소 경기 일대",
+   "Confidence": 93.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 91.87
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 94.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "안건우",
+   "Confidence": 97.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-1344-4770",
+   "Confidence": 92.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-07-18",
+   "Confidence": 89.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 93.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 95.53
+  }
+ ]
+}

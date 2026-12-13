@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00050_사고경위서.jpg",
+ "claim_id": "CL00050",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍준서  연락처 010-4937-1930",
+   "Confidence": 92.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-08-21  장소 충남 일대",
+   "Confidence": 93.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 94.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 97.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍준서",
+   "Confidence": 91.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4937-1930",
+   "Confidence": 99.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-08-21",
+   "Confidence": 85.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충남 일대",
+   "Confidence": 94.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 94.97
+  }
+ ]
+}

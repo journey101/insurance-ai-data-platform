@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00013",
+ "call_date": "2025-08-16",
+ "customer_id": "CU0217",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.45,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.899
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.7,
+    "end_time": 12.76,
+    "transcript": "네, 저는 임현우이고 연락처는 010-8801-2599입니다. 수리비가 얼마나 나오는지 확인하고 싶어요.",
+    "confidence": 0.83
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.53,
+    "end_time": 19.79,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.889
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.68,
+    "end_time": 22.52,
+    "transcript": "840417-2이요.",
+    "confidence": 0.857
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.82,
+    "end_time": 26.24,
+    "transcript": "계약번호 PL00402 확인되었습니다. ",
+    "confidence": 0.924
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.16,
+    "end_time": 33.16,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.862
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.06,
+    "end_time": 37.19,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.93
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임현우이고 연락처는 010-8801-2599입니다. 수리비가 얼마나 나오는지 확인하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 840417-2이요. 계약번호 PL00402 확인되었습니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

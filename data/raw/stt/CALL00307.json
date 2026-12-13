@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00307",
+ "call_date": "2026-06-14",
+ "customer_id": "CU0265",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.33,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.955
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.89,
+    "end_time": 11.77,
+    "transcript": "네, 저는 김준서이고 연락처는 010-4066-5505입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.835
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.71,
+    "end_time": 18.05,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.962
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 18.88,
+    "end_time": 21.36,
+    "transcript": "980706-2이요.",
+    "confidence": 0.885
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.05,
+    "end_time": 26.12,
+    "transcript": "청구번호 CL00061 건으로 확인됩니다. ",
+    "confidence": 0.923
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.48,
+    "end_time": 32.72,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.89
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.01,
+    "end_time": 35.83,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.882
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 김준서이고 연락처는 010-4066-5505입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 980706-2이요. 청구번호 CL00061 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

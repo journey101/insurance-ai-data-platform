@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00083_진료비영수증.jpg",
+ "claim_id": "CL00083",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 91.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임유진  연락처 010-1086-2298",
+   "Confidence": 99.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 496,212원  비급여 673,788원",
+   "Confidence": 97.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,170,000원",
+   "Confidence": 99.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원  수납일 2022-10-08",
+   "Confidence": 98.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임유진",
+   "Confidence": 85.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-10-06~2022-10-08",
+   "Confidence": 98.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "496212",
+   "Confidence": 95.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "673788",
+   "Confidence": 89.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1170000",
+   "Confidence": 86.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 90.85
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00175_사고경위서.jpg",
+ "claim_id": "CL00175",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 75.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 강지호  연락처 010-6327-5536",
+   "Confidence": 58.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-02-04  장소 전북 일대",
+   "Confidence": 77.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 57.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 71.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "강지호",
+   "Confidence": 89.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6327-5536",
+   "Confidence": 89.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-02-04",
+   "Confidence": 89.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 88.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 91.98
+  }
+ ]
+}

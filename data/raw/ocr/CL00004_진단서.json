@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00004_진단서.jpg",
+ "claim_id": "CL00004",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 96.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 이선우  주민등록번호 770909-1339375",
+   "Confidence": 93.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 97.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-07  진단일 2024-11-07",
+   "Confidence": 99.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 5주간 치료 요함",
+   "Confidence": 90.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 91.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "이선우",
+   "Confidence": 97.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "770909-1339375",
+   "Confidence": 92.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 88.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 87.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-07",
+   "Confidence": 93.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-07",
+   "Confidence": 91.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 95.48
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00219_진단서.jpg",
+ "claim_id": "CL00219",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 권다은  주민등록번호 820901-1078898",
+   "Confidence": 93.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염 (K35.8)",
+   "Confidence": 94.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-10-24  진단일 2024-10-27",
+   "Confidence": 94.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 5주간 치료 요함",
+   "Confidence": 93.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 95.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "권다은",
+   "Confidence": 97.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "820901-1078898",
+   "Confidence": 97.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 85.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 87.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-10-24",
+   "Confidence": 96.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-10-27",
+   "Confidence": 99.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 85.43
+  }
+ ]
+}

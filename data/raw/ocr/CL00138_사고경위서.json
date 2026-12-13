@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00138_사고경위서.jpg",
+ "claim_id": "CL00138",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 55.72
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 신하은  연락처 010-2276-7108",
+   "Confidence": 57.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-07-16  장소 경기 일대",
+   "Confidence": 59.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 72.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 56.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "신하은",
+   "Confidence": 88.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2276-7108",
+   "Confidence": 98.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-07-16",
+   "Confidence": 91.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 90.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 90.84
+  }
+ ]
+}

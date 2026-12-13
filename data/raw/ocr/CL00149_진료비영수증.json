@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00149_진료비영수증.jpg",
+ "claim_id": "CL00149",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 95.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류우진  연락처 010-5840-7815",
+   "Confidence": 94.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,473,578원  비급여 1,586,422원",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,060,000원",
+   "Confidence": 94.8
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원  수납일 2022-04-03",
+   "Confidence": 93.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류우진",
+   "Confidence": 92.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-04-03~2022-04-03",
+   "Confidence": 94.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1473578",
+   "Confidence": 88.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1586422",
+   "Confidence": 88.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3060000",
+   "Confidence": 88.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 89.19
+  }
+ ]
+}

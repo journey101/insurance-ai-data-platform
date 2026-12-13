@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00075_사고경위서.jpg",
+ "claim_id": "CL00075",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 송하은  연락처 010-9872-6675",
+   "Confidence": 95.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-07-24  장소 전남 일대",
+   "Confidence": 90.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 99.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 90.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "송하은",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9872-6675",
+   "Confidence": 96.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-07-24",
+   "Confidence": 95.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전남 일대",
+   "Confidence": 97.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 88.68
+  }
+ ]
+}

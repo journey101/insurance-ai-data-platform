@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00162_사고경위서.jpg",
+ "claim_id": "CL00162",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 95.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 강수아  연락처 010-6873-7141",
+   "Confidence": 98.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2025-01-12  장소 경북 일대",
+   "Confidence": 93.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 92.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 99.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "강수아",
+   "Confidence": 87.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6873-7141",
+   "Confidence": 97.44
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2025-01-12",
+   "Confidence": 86.83
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경북 일대",
+   "Confidence": 85.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 86.06
+  }
+ ]
+}

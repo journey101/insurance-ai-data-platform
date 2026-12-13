@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00099_사고경위서.jpg",
+ "claim_id": "CL00099",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 56.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍서윤  연락처 010-6372-5843",
+   "Confidence": 63.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-09-01  장소 경북 일대",
+   "Confidence": 68.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 74.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 72.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍서윤",
+   "Confidence": 85.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-6372-5843",
+   "Confidence": 92.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-09-01",
+   "Confidence": 85.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경북 일대",
+   "Confidence": 96.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 91.91
+  }
+ ]
+}

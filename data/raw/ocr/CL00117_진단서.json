@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00117_진단서.jpg",
+ "claim_id": "CL00117",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 77.11
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임준서  주민등록번호 631023-1324620",
+   "Confidence": 56.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 62.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-11-16  진단일 2023-12-26",
+   "Confidence": 65.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 61.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 60.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임준서",
+   "Confidence": 98.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "631023-1324620",
+   "Confidence": 96.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 91.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 85.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-11-16",
+   "Confidence": 89.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-12-26",
+   "Confidence": 87.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 94.14
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00026_사고경위서.jpg",
+ "claim_id": "CL00026",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 93.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임소윤  연락처 010-2494-5066",
+   "Confidence": 99.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-09-29  장소 경기 일대",
+   "Confidence": 95.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 91.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 97.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임소윤",
+   "Confidence": 95.55
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2494-5066",
+   "Confidence": 91.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-09-29",
+   "Confidence": 85.7
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 89.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 86.76
+  }
+ ]
+}

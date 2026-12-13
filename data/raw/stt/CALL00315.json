@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00315",
+ "call_date": "2025-04-04",
+ "customer_id": "CU0234",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.54,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.901
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.31,
+    "end_time": 13.01,
+    "transcript": "네, 저는 신예준이고 연락처는 010-9967-3139입니다. 보험료가 부담돼서 해지를 고민 중이에요.",
+    "confidence": 0.963
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.69,
+    "end_time": 19.1,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.911
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.68,
+    "end_time": 21.59,
+    "transcript": "860511-2이요.",
+    "confidence": 0.86
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.98,
+    "end_time": 26.02,
+    "transcript": "계약번호 PL00429 확인되었습니다. ",
+    "confidence": 0.901
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.55,
+    "end_time": 33.32,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.956
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.07,
+    "end_time": 36.61,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.845
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 신예준이고 연락처는 010-9967-3139입니다. 보험료가 부담돼서 해지를 고민 중이에요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 860511-2이요. 계약번호 PL00429 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

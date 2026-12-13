@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00173_사고경위서.jpg",
+ "claim_id": "CL00173",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 96.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 오하은  연락처 010-3616-7642",
+   "Confidence": 90.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-05-21  장소 충북 일대",
+   "Confidence": 95.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 96.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 90.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "오하은",
+   "Confidence": 97.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3616-7642",
+   "Confidence": 94.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-05-21",
+   "Confidence": 95.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충북 일대",
+   "Confidence": 96.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 90.2
+  }
+ ]
+}

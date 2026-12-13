@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00371",
+ "call_date": "2025-05-17",
+ "customer_id": "CU0258",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.62,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.832
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.4,
+    "end_time": 13.33,
+    "transcript": "네, 저는 류선우이고 연락처는 010-5778-5276입니다. 수리비가 얼마나 나오는지 확인하고 싶어요.",
+    "confidence": 0.888
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.61,
+    "end_time": 19.55,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.924
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.16,
+    "end_time": 22.65,
+    "transcript": "580722-1이요.",
+    "confidence": 0.865
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.22,
+    "end_time": 26.94,
+    "transcript": "계약번호 PL00474 확인되었습니다. ",
+    "confidence": 0.884
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.66,
+    "end_time": 34.1,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.881
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.01,
+    "end_time": 38.02,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.823
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 류선우이고 연락처는 010-5778-5276입니다. 수리비가 얼마나 나오는지 확인하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 580722-1이요. 계약번호 PL00474 확인되었습니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

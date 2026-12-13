@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00183",
+ "call_date": "2025-04-11",
+ "customer_id": "CU0171",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.13,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.918
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.82,
+    "end_time": 14.47,
+    "transcript": "네, 저는 안건우이고 연락처는 010-3662-8518입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요?",
+    "confidence": 0.839
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.87,
+    "end_time": 20.67,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.852
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 21.25,
+    "end_time": 23.38,
+    "transcript": "720426-1이요.",
+    "confidence": 0.879
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.71,
+    "end_time": 27.76,
+    "transcript": "계약번호 PL00320 확인되었습니다. ",
+    "confidence": 0.881
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.44,
+    "end_time": 35.45,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.923
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 36.1,
+    "end_time": 39.3,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.875
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 안건우이고 연락처는 010-3662-8518입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 720426-1이요. 계약번호 PL00320 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

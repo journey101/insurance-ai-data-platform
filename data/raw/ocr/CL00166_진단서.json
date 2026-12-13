@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00166_진단서.jpg",
+ "claim_id": "CL00166",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 95.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강다은  주민등록번호 590301-2472387",
+   "Confidence": 90.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 99.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-15  진단일 2024-11-17",
+   "Confidence": 99.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 93.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 96.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강다은",
+   "Confidence": 91.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "590301-2472387",
+   "Confidence": 95.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 88.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 87.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-15",
+   "Confidence": 98.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-17",
+   "Confidence": 86.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 90.57
+  }
+ ]
+}

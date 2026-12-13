@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00154",
+ "call_date": "2025-06-13",
+ "customer_id": "CU0137",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.91,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.844
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.22,
+    "end_time": 13.14,
+    "transcript": "네, 저는 홍서윤이고 연락처는 010-6372-5843입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다.",
+    "confidence": 0.891
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.08,
+    "end_time": 19.67,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.82
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.64,
+    "end_time": 22.85,
+    "transcript": "890511-1이요.",
+    "confidence": 0.825
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.32,
+    "end_time": 27.59,
+    "transcript": "청구번호 CL00099 건으로 확인됩니다. ",
+    "confidence": 0.9
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.35,
+    "end_time": 34.79,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.895
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.62,
+    "end_time": 38.28,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.975
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 홍서윤이고 연락처는 010-6372-5843입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 890511-1이요. 청구번호 CL00099 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

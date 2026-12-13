@@ -1,0 +1,5 @@
+code_group,code,value
+CLAIM_STATUS,01,접수
+CLAIM_STATUS,02,심사중
+CLAIM_STATUS,03,지급완료
+CLAIM_STATUS,04,부지급

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00127_사고경위서.jpg",
+ "claim_id": "CL00127",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김도윤  연락처 010-4453-7825",
+   "Confidence": 96.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-09-19  장소 충북 일대",
+   "Confidence": 95.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 98.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 92.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김도윤",
+   "Confidence": 92.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4453-7825",
+   "Confidence": 89.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-09-19",
+   "Confidence": 88.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충북 일대",
+   "Confidence": 87.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 89.84
+  }
+ ]
+}

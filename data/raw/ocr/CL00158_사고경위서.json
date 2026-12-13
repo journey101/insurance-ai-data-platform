@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00158_사고경위서.jpg",
+ "claim_id": "CL00158",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 정건우  연락처 010-9683-3196",
+   "Confidence": 96.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-08-03  장소 광주 일대",
+   "Confidence": 90.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 95.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 93.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "정건우",
+   "Confidence": 85.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9683-3196",
+   "Confidence": 91.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-08-03",
+   "Confidence": 91.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "광주 일대",
+   "Confidence": 91.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 91.34
+  }
+ ]
+}

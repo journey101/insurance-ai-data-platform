@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00246_진료비영수증.jpg",
+ "claim_id": "CL00246",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 99.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 신우진  연락처 010-4509-6598",
+   "Confidence": 99.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,960,172원  비급여 2,009,828원",
+   "Confidence": 95.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,970,000원",
+   "Confidence": 90.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2023-03-28",
+   "Confidence": 93.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "신우진",
+   "Confidence": 92.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-03-26~2023-03-28",
+   "Confidence": 94.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1960172",
+   "Confidence": 96.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "2009828",
+   "Confidence": 88.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3970000",
+   "Confidence": 87.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 94.11
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00058_사고경위서.jpg",
+ "claim_id": "CL00058",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 94.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 장건우  연락처 010-4043-7227",
+   "Confidence": 93.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-10-10  장소 충북 일대",
+   "Confidence": 92.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 93.73
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 97.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "장건우",
+   "Confidence": 86.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4043-7227",
+   "Confidence": 87.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-10-10",
+   "Confidence": 98.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "충북 일대",
+   "Confidence": 95.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 86.76
+  }
+ ]
+}

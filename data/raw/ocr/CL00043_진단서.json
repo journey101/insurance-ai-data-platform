@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00043_진단서.jpg",
+ "claim_id": "CL00043",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 90.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송우진  주민등록번호 770724-2368900",
+   "Confidence": 97.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절 (S82.0)",
+   "Confidence": 94.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-07-12  진단일 2022-07-13",
+   "Confidence": 95.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 92.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 97.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송우진",
+   "Confidence": 87.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "770724-2368900",
+   "Confidence": 98.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 97.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 88.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-07-12",
+   "Confidence": 95.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-07-13",
+   "Confidence": 87.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 99.2
+  }
+ ]
+}

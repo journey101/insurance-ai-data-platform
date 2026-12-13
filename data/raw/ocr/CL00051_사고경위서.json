@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00051_사고경위서.jpg",
+ "claim_id": "CL00051",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 홍현우  연락처 010-9129-3304",
+   "Confidence": 95.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-10-28  장소 울산 일대",
+   "Confidence": 90.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 90.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 93.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "홍현우",
+   "Confidence": 92.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9129-3304",
+   "Confidence": 91.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-10-28",
+   "Confidence": 89.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "울산 일대",
+   "Confidence": 91.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 97.77
+  }
+ ]
+}

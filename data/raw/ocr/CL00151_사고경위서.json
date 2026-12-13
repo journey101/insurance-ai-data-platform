@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00151_사고경위서.jpg",
+ "claim_id": "CL00151",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 96.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 송유진  연락처 010-5022-2419",
+   "Confidence": 94.87
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-12-07  장소 경남 일대",
+   "Confidence": 92.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 94.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 92.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "송유진",
+   "Confidence": 93.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5022-2419",
+   "Confidence": 92.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-12-07",
+   "Confidence": 87.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 93.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 88.66
+  }
+ ]
+}

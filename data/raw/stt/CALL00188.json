@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00188",
+ "call_date": "2025-11-04",
+ "customer_id": "CU0010",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.7,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.925
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.52,
+    "end_time": 12.74,
+    "transcript": "네, 저는 임하은이고 연락처는 010-8962-2133입니다. 암진단비를 더 늘릴 수 있을까요?",
+    "confidence": 0.968
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.63,
+    "end_time": 19.57,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.871
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.07,
+    "end_time": 22.68,
+    "transcript": "580419-1이요.",
+    "confidence": 0.883
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.33,
+    "end_time": 26.64,
+    "transcript": "계약번호 PL00012 확인되었습니다. ",
+    "confidence": 0.959
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.84,
+    "end_time": 32.49,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.849
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.28,
+    "end_time": 36.24,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.922
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임하은이고 연락처는 010-8962-2133입니다. 암진단비를 더 늘릴 수 있을까요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 580419-1이요. 계약번호 PL00012 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

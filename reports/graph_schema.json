@@ -1,0 +1,202 @@
+{
+ "nodes": [
+  {
+   "label": "Customer",
+   "key": "customer_id",
+   "props": "master_customer_id(동일인 통합 고객번호), region, join_date",
+   "source": "기간계 고객",
+   "use": "모든 질의의 중심. 원문 개인정보는 넣지 않음"
+  },
+  {
+   "label": "Policy",
+   "key": "policy_id",
+   "props": "status, start_date, end_date, premium_monthly",
+   "source": "기간계 계약",
+   "use": "보장 범위·유지 상태 판단"
+  },
+  {
+   "label": "Product",
+   "key": "product_id",
+   "props": "name, line",
+   "source": "기간계 상품",
+   "use": "상품군(자동차·장기·일반)별 분석"
+  },
+  {
+   "label": "Coverage",
+   "key": "coverage_id",
+   "props": "name",
+   "source": "기간계 담보",
+   "use": "청구 담보와 약관 조항 연결"
+  },
+  {
+   "label": "TermsArticle",
+   "key": "article_id",
+   "props": "product_id, title, text",
+   "source": "약관 PDF 파싱",
+   "use": "보상 판단 근거(GraphRAG 컨텍스트)"
+  },
+  {
+   "label": "Agent",
+   "key": "agent_id",
+   "props": "channel, region",
+   "source": "기간계 판매채널",
+   "use": "영업 AI: 설계사별 기회 고객"
+  },
+  {
+   "label": "Claim",
+   "key": "claim_id",
+   "props": "accident_date, report_lag_days, amount, status, pit_policy_status(사고일 기준 계약 상태), review_excluded",
+   "source": "기간계 사고·보상·계약 상태 이력",
+   "use": "심사·보상 AI 대상"
+  },
+  {
+   "label": "Hospital",
+   "key": "name",
+   "props": "-",
+   "source": "청구 데이터",
+   "use": "의료기관 집중도(사기 의심)"
+  },
+  {
+   "label": "Account",
+   "key": "account_hash",
+   "props": "-",
+   "source": "고객·지급계좌(HMAC 가명값)",
+   "use": "계좌 공유 네트워크 탐지"
+  },
+  {
+   "label": "Phone",
+   "key": "phone_hash",
+   "props": "-",
+   "source": "고객 연락처(HMAC 가명값)",
+   "use": "연락처 공유 네트워크 탐지"
+  },
+  {
+   "label": "Consultation",
+   "key": "call_id",
+   "props": "call_date, intent, duration_sec",
+   "source": "콜센터 녹취 STT",
+   "use": "고객 의도(불만·해지·추가가입) 신호"
+  },
+  {
+   "label": "Document",
+   "key": "doc_id",
+   "props": "doc_type, ocr_conf, needs_review",
+   "source": "청구서류 OCR",
+   "use": "서류 완비·검수 필요 여부"
+  }
+ ],
+ "edges": [
+  {
+   "type": "HOLDS",
+   "from": "Customer",
+   "to": "Policy",
+   "props": "-",
+   "meaning": "고객이 계약을 보유"
+  },
+  {
+   "type": "OF_PRODUCT",
+   "from": "Policy",
+   "to": "Product",
+   "props": "-",
+   "meaning": "계약의 상품"
+  },
+  {
+   "type": "HAS_COVERAGE",
+   "from": "Policy",
+   "to": "Coverage",
+   "props": "sum_insured",
+   "meaning": "계약에 가입된 담보와 가입금액"
+  },
+  {
+   "type": "DEFINED_IN",
+   "from": "Coverage",
+   "to": "TermsArticle",
+   "props": "-",
+   "meaning": "담보를 정의한 약관 조항"
+  },
+  {
+   "type": "SOLD_BY",
+   "from": "Policy",
+   "to": "Agent",
+   "props": "-",
+   "meaning": "모집 설계사·채널"
+  },
+  {
+   "type": "FILED",
+   "from": "Customer",
+   "to": "Claim",
+   "props": "-",
+   "meaning": "고객의 보험금 청구"
+  },
+  {
+   "type": "UNDER_POLICY",
+   "from": "Claim",
+   "to": "Policy",
+   "props": "-",
+   "meaning": "청구 대상 계약"
+  },
+  {
+   "type": "CLAIMS_COVERAGE",
+   "from": "Claim",
+   "to": "Coverage",
+   "props": "-",
+   "meaning": "청구 담보"
+  },
+  {
+   "type": "TREATED_AT",
+   "from": "Claim",
+   "to": "Hospital",
+   "props": "-",
+   "meaning": "치료 의료기관"
+  },
+  {
+   "type": "PAID_TO",
+   "from": "Claim",
+   "to": "Account",
+   "props": "-",
+   "meaning": "보험금 지급 계좌"
+  },
+  {
+   "type": "USES_ACCOUNT",
+   "from": "Customer",
+   "to": "Account",
+   "props": "-",
+   "meaning": "고객 등록 계좌"
+  },
+  {
+   "type": "USES_PHONE",
+   "from": "Customer",
+   "to": "Phone",
+   "props": "-",
+   "meaning": "고객 등록 연락처"
+  },
+  {
+   "type": "CALLED",
+   "from": "Customer",
+   "to": "Consultation",
+   "props": "-",
+   "meaning": "고객 상담 이력"
+  },
+  {
+   "type": "ABOUT_CLAIM",
+   "from": "Consultation",
+   "to": "Claim",
+   "props": "-",
+   "meaning": "상담에서 언급된 청구(STT에서 추출)"
+  },
+  {
+   "type": "ABOUT_POLICY",
+   "from": "Consultation",
+   "to": "Policy",
+   "props": "-",
+   "meaning": "상담에서 언급된 계약(STT에서 추출)"
+  },
+  {
+   "type": "EVIDENCES",
+   "from": "Document",
+   "to": "Claim",
+   "props": "-",
+   "meaning": "청구를 뒷받침하는 서류"
+  }
+ ]
+}

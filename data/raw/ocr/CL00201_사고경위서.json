@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00201_사고경위서.jpg",
+ "claim_id": "CL00201",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 98.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김지우  연락처 010-5082-2988",
+   "Confidence": 90.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2021-11-14  장소 경남 일대",
+   "Confidence": 94.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 92.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 95.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김지우",
+   "Confidence": 85.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5082-2988",
+   "Confidence": 95.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2021-11-14",
+   "Confidence": 98.55
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경남 일대",
+   "Confidence": 95.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 93.07
+  }
+ ]
+}

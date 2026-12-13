@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00030_사고경위서.jpg",
+ "claim_id": "CL00030",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 97.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 송현우  연락처 010-3756-6770",
+   "Confidence": 96.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-12-02  장소 제주 일대",
+   "Confidence": 92.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 94.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 97.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "송현우",
+   "Confidence": 94.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3756-6770",
+   "Confidence": 86.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-12-02",
+   "Confidence": 88.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 95.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 88.21
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00212_진단서.jpg",
+ "claim_id": "CL00212",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 94.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 정서윤  주민등록번호 940122-1285320",
+   "Confidence": 97.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌 (S13.4)",
+   "Confidence": 95.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-02-15  진단일 2023-02-17",
+   "Confidence": 99.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 93.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 90.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "정서윤",
+   "Confidence": 89.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "940122-1285320",
+   "Confidence": 87.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 93.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 95.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-02-15",
+   "Confidence": 93.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-02-17",
+   "Confidence": 85.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 91.81
+  }
+ ]
+}

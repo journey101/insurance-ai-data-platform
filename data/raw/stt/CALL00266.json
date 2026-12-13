@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00266",
+ "call_date": "2025-05-14",
+ "customer_id": "CU0087",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.01,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.824
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.54,
+    "end_time": 13.04,
+    "transcript": "네, 저는 임현우이고 연락처는 010-4696-7511입니다. 수리비가 얼마나 나오는지 확인하고 싶어요.",
+    "confidence": 0.87
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.44,
+    "end_time": 19.48,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.911
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.7,
+    "end_time": 22.5,
+    "transcript": "620803-1이요.",
+    "confidence": 0.884
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.41,
+    "end_time": 27.0,
+    "transcript": "청구번호 CL00054 건으로 확인됩니다. ",
+    "confidence": 0.938
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.31,
+    "end_time": 33.11,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.34,
+    "end_time": 36.63,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.857
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임현우이고 연락처는 010-4696-7511입니다. 수리비가 얼마나 나오는지 확인하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 620803-1이요. 청구번호 CL00054 건으로 확인됩니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

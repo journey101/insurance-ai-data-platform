@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00300",
+ "call_date": "2026-03-28",
+ "customer_id": "CU0189",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.63,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.83,
+    "end_time": 12.94,
+    "transcript": "네, 저는 류다은이고 연락처는 010-1251-4470입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요?",
+    "confidence": 0.841
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.6,
+    "end_time": 19.23,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.905
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.7,
+    "end_time": 21.63,
+    "transcript": "680807-2이요.",
+    "confidence": 0.951
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.87,
+    "end_time": 25.43,
+    "transcript": "계약번호 PL00350 확인되었습니다. ",
+    "confidence": 0.84
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 25.99,
+    "end_time": 32.55,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.899
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.22,
+    "end_time": 35.75,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.871
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 류다은이고 연락처는 010-1251-4470입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 680807-2이요. 계약번호 PL00350 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

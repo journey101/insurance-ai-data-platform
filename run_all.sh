@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# 전체 재현: 샘플 데이터 생성 → Medallion 파이프라인 → RAG 평가 → Graph DB → 대시보드
+set -euo pipefail
+cd "$(dirname "$0")"
+python src/gen_data.py data/raw
+python src/pipeline.py .
+python src/rag.py .
+python src/graph.py .
+python src/build_dashboard.py .
+echo "완료: reports/dashboard.html"

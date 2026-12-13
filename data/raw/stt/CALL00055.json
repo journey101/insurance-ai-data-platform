@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00055",
+ "call_date": "2026-01-08",
+ "customer_id": "CU0113",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.15,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.901
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.79,
+    "end_time": 13.38,
+    "transcript": "네, 저는 정하은이고 연락처는 010-3504-2234입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.871
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.76,
+    "end_time": 19.98,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.948
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.68,
+    "end_time": 23.35,
+    "transcript": "610309-1이요.",
+    "confidence": 0.885
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.66,
+    "end_time": 26.85,
+    "transcript": "계약번호 PL00211 확인되었습니다. ",
+    "confidence": 0.873
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.41,
+    "end_time": 33.39,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.864
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.63,
+    "end_time": 36.29,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.919
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 정하은이고 연락처는 010-3504-2234입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 610309-1이요. 계약번호 PL00211 확인되었습니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

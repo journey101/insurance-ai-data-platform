@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00161_진료비영수증.jpg",
+ "claim_id": "CL00161",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임지호  연락처 010-7999-9120",
+   "Confidence": 90.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 82,382원  비급여 137,618원",
+   "Confidence": 93.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 220,000원",
+   "Confidence": 90.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2022-02-09",
+   "Confidence": 94.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임지호",
+   "Confidence": 96.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-02-06~2022-02-09",
+   "Confidence": 94.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "82382",
+   "Confidence": 90.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "137618",
+   "Confidence": 92.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "220000",
+   "Confidence": 90.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 92.61
+  }
+ ]
+}

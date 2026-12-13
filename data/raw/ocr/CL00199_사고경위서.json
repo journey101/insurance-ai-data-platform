@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00199_사고경위서.jpg",
+ "claim_id": "CL00199",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 황서윤  연락처 010-2758-6489",
+   "Confidence": 94.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-01-19  장소 제주 일대",
+   "Confidence": 99.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 96.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 98.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "황서윤",
+   "Confidence": 97.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-2758-6489",
+   "Confidence": 86.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-01-19",
+   "Confidence": 98.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 93.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 86.36
+  }
+ ]
+}

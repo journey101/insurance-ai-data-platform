@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00224_사고경위서.jpg",
+ "claim_id": "CL00224",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 97.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김건우  연락처 010-7626-7843",
+   "Confidence": 94.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-02-18  장소 서울 일대",
+   "Confidence": 92.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 93.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김건우",
+   "Confidence": 93.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7626-7843",
+   "Confidence": 93.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-02-18",
+   "Confidence": 98.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "서울 일대",
+   "Confidence": 91.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 94.06
+  }
+ ]
+}

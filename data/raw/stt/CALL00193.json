@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00193",
+ "call_date": "2025-10-01",
+ "customer_id": "CU0217",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.82,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.849
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.8,
+    "end_time": 14.32,
+    "transcript": "네, 저는 임현우이고 연락처는 010-8801-2599입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요?",
+    "confidence": 0.961
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 15.17,
+    "end_time": 20.94,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.957
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 21.22,
+    "end_time": 23.59,
+    "transcript": "840417-2이요.",
+    "confidence": 0.823
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.86,
+    "end_time": 27.85,
+    "transcript": "계약번호 PL00402 확인되었습니다. ",
+    "confidence": 0.919
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.5,
+    "end_time": 34.81,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.932
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.04,
+    "end_time": 37.51,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.91
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임현우이고 연락처는 010-8801-2599입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 840417-2이요. 계약번호 PL00402 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

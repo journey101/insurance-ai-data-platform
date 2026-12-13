@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00237_진단서.jpg",
+ "claim_id": "CL00237",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 95.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 박서연  주민등록번호 760217-1292004",
+   "Confidence": 99.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 91.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-10-01  진단일 2023-10-03",
+   "Confidence": 95.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 97.2
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 94.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "박서연",
+   "Confidence": 95.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "760217-1292004",
+   "Confidence": 93.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 88.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 91.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-10-01",
+   "Confidence": 96.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-10-03",
+   "Confidence": 97.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 92.82
+  }
+ ]
+}

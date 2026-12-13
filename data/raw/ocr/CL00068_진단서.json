@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00068_진단서.jpg",
+ "claim_id": "CL00068",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 97.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 권우진  주민등록번호 780116-1385548",
+   "Confidence": 91.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암 (C16.9)",
+   "Confidence": 97.3
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2025-07-05  진단일 2025-07-07",
+   "Confidence": 95.15
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 8주간 치료 요함",
+   "Confidence": 97.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 95.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "권우진",
+   "Confidence": 92.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "780116-1385548",
+   "Confidence": 85.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 92.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 92.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2025-07-05",
+   "Confidence": 95.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2025-07-07",
+   "Confidence": 99.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 87.42
+  }
+ ]
+}

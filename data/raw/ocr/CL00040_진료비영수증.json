@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00040_진료비영수증.jpg",
+ "claim_id": "CL00040",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 권선우  연락처 010-2871-5389",
+   "Confidence": 91.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 175,694원  비급여 174,306원",
+   "Confidence": 95.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 350,000원",
+   "Confidence": 98.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2022-08-17",
+   "Confidence": 92.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "권선우",
+   "Confidence": 88.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-08-14~2022-08-17",
+   "Confidence": 97.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "175694",
+   "Confidence": 93.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "174306",
+   "Confidence": 87.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "350000",
+   "Confidence": 85.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 90.28
+  }
+ ]
+}

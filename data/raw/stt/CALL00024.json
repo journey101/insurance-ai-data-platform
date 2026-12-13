@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00024",
+ "call_date": "2025-08-18",
+ "customer_id": "CU0259",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.8,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.98
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.74,
+    "end_time": 13.68,
+    "transcript": "네, 저는 권지호이고 연락처는 010-2785-3546입니다. 수리비가 얼마나 나오는지 확인하고 싶어요.",
+    "confidence": 0.922
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.1,
+    "end_time": 19.99,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.857
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.28,
+    "end_time": 23.0,
+    "transcript": "690207-1이요.",
+    "confidence": 0.834
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.67,
+    "end_time": 26.92,
+    "transcript": "계약번호 PL00477 확인되었습니다. ",
+    "confidence": 0.888
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.51,
+    "end_time": 33.72,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.86
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.31,
+    "end_time": 37.28,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.949
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 권지호이고 연락처는 010-2785-3546입니다. 수리비가 얼마나 나오는지 확인하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 690207-1이요. 계약번호 PL00477 확인되었습니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

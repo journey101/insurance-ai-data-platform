@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00025_진단서.jpg",
+ "claim_id": "CL00025",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 97.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송다은  주민등록번호 940309-1324960",
+   "Confidence": 96.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염 (J06.9)",
+   "Confidence": 93.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-01-31  진단일 2022-02-02",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 2주간 치료 요함",
+   "Confidence": 91.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 91.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송다은",
+   "Confidence": 92.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "940309-1324960",
+   "Confidence": 94.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 85.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 94.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-01-31",
+   "Confidence": 94.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-02-02",
+   "Confidence": 91.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 85.79
+  }
+ ]
+}

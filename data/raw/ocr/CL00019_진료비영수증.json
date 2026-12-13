@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00019_진료비영수증.jpg",
+ "claim_id": "CL00019",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 91.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 조우진  연락처 010-8972-9633",
+   "Confidence": 90.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 576,067원  비급여 893,933원",
+   "Confidence": 97.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,470,000원",
+   "Confidence": 94.47
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원  수납일 2023-04-21",
+   "Confidence": 95.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "조우진",
+   "Confidence": 91.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-04-06~2023-04-21",
+   "Confidence": 90.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "576067",
+   "Confidence": 97.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "893933",
+   "Confidence": 88.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1470000",
+   "Confidence": 90.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 89.9
+  }
+ ]
+}

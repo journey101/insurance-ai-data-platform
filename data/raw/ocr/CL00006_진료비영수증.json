@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00006_진료비영수증.jpg",
+ "claim_id": "CL00006",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 한우진  연락처 010-9008-2489",
+   "Confidence": 91.33
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 300,624원  비급여 219,376원",
+   "Confidence": 95.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 520,000원",
+   "Confidence": 98.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과  수납일 2023-09-27",
+   "Confidence": 90.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "한우진",
+   "Confidence": 91.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-09-26~2023-09-27",
+   "Confidence": 87.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "300624",
+   "Confidence": 85.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "219376",
+   "Confidence": 99.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "520000",
+   "Confidence": 89.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 87.72
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00048",
+ "call_date": "2025-05-25",
+ "customer_id": "CU0189",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.56,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.87
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.53,
+    "end_time": 12.61,
+    "transcript": "네, 저는 류다은이고 연락처는 010-1251-4470입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.893
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.37,
+    "end_time": 19.34,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.78,
+    "end_time": 22.2,
+    "transcript": "680807-2이요.",
+    "confidence": 0.945
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.48,
+    "end_time": 26.53,
+    "transcript": "청구번호 CL00145 건으로 확인됩니다. ",
+    "confidence": 0.954
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.17,
+    "end_time": 32.99,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.917
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.66,
+    "end_time": 36.9,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.89
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 류다은이고 연락처는 010-1251-4470입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 680807-2이요. 청구번호 CL00145 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

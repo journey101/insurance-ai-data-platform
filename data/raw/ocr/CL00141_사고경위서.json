@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00141_사고경위서.jpg",
+ "claim_id": "CL00141",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 권수아  연락처 010-4111-5861",
+   "Confidence": 96.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-09-18  장소 경기 일대",
+   "Confidence": 95.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 96.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 90.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "권수아",
+   "Confidence": 92.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4111-5861",
+   "Confidence": 86.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-09-18",
+   "Confidence": 87.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "경기 일대",
+   "Confidence": 88.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 93.19
+  }
+ ]
+}

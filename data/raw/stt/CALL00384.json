@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00384",
+ "call_date": "2025-10-24",
+ "customer_id": "CU0046",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.23,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.865
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.09,
+    "end_time": 11.99,
+    "transcript": "네, 저는 권현우이고 연락처는 010-2341-8705입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.941
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.92,
+    "end_time": 18.3,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.912
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 18.51,
+    "end_time": 20.84,
+    "transcript": "760709-2이요.",
+    "confidence": 0.853
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.14,
+    "end_time": 25.0,
+    "transcript": "계약번호 PL00078 확인되었습니다. ",
+    "confidence": 0.861
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 25.99,
+    "end_time": 32.12,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.978
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.58,
+    "end_time": 35.13,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.847
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 권현우이고 연락처는 010-2341-8705입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 760709-2이요. 계약번호 PL00078 확인되었습니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

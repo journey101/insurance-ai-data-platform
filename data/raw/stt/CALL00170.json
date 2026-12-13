@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00170",
+ "call_date": "2025-10-14",
+ "customer_id": "CU0057",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.55,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.836
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.94,
+    "end_time": 12.77,
+    "transcript": "네, 저는 조현우이고 연락처는 010-4545-8933입니다. 수리비가 얼마나 나오는지 확인하고 싶어요.",
+    "confidence": 0.91
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.37,
+    "end_time": 19.01,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.862
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.51,
+    "end_time": 22.27,
+    "transcript": "621218-1이요.",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.01,
+    "end_time": 26.99,
+    "transcript": "청구번호 CL00208 건으로 확인됩니다. ",
+    "confidence": 0.846
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.78,
+    "end_time": 33.46,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.867
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.89,
+    "end_time": 36.95,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.955
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 조현우이고 연락처는 010-4545-8933입니다. 수리비가 얼마나 나오는지 확인하고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 621218-1이요. 청구번호 CL00208 건으로 확인됩니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

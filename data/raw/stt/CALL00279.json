@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00279",
+ "call_date": "2025-11-05",
+ "customer_id": "CU0083",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.34,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.954
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.91,
+    "end_time": 13.24,
+    "transcript": "네, 저는 임예준이고 연락처는 010-6881-5847입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다.",
+    "confidence": 0.871
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.16,
+    "end_time": 20.39,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.832
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 21.34,
+    "end_time": 23.37,
+    "transcript": "790804-1이요.",
+    "confidence": 0.89
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.25,
+    "end_time": 28.0,
+    "transcript": "청구번호 CL00113 건으로 확인됩니다. ",
+    "confidence": 0.881
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.89,
+    "end_time": 34.62,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.831
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.26,
+    "end_time": 38.52,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.826
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 임예준이고 연락처는 010-6881-5847입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 790804-1이요. 청구번호 CL00113 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

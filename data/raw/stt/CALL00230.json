@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00230",
+ "call_date": "2025-11-26",
+ "customer_id": "CU0243",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.46,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.821
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.17,
+    "end_time": 13.43,
+    "transcript": "네, 저는 이하은이고 연락처는 010-2163-9655입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요?",
+    "confidence": 0.846
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.12,
+    "end_time": 19.85,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.859
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.2,
+    "end_time": 22.84,
+    "transcript": "860704-1이요.",
+    "confidence": 0.93
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.52,
+    "end_time": 27.14,
+    "transcript": "계약번호 PL00445 확인되었습니다. ",
+    "confidence": 0.946
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.45,
+    "end_time": 34.16,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.958
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.59,
+    "end_time": 36.93,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.959
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 이하은이고 연락처는 010-2163-9655입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 860704-1이요. 계약번호 PL00445 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

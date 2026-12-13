@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00214_진료비영수증.jpg",
+ "claim_id": "CL00214",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 정현우  연락처 010-7116-3316",
+   "Confidence": 93.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 777,853원  비급여 872,147원",
+   "Confidence": 91.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,650,000원",
+   "Confidence": 92.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과  수납일 2024-11-14",
+   "Confidence": 94.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "정현우",
+   "Confidence": 95.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-10-30~2024-11-14",
+   "Confidence": 90.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "777853",
+   "Confidence": 95.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "872147",
+   "Confidence": 92.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1650000",
+   "Confidence": 88.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 89.49
+  }
+ ]
+}

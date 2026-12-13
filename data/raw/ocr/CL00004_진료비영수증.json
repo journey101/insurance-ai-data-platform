@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00004_진료비영수증.jpg",
+ "claim_id": "CL00004",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 92.47
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 이선우  연락처 010-5794-5740",
+   "Confidence": 93.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 428,885원  비급여 731,115원",
+   "Confidence": 93.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,160,000원",
+   "Confidence": 91.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원  수납일 2024-11-07",
+   "Confidence": 93.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "이선우",
+   "Confidence": 93.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-11-07~2024-11-07",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "428885",
+   "Confidence": 85.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "731115",
+   "Confidence": 95.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1160000",
+   "Confidence": 95.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 96.52
+  }
+ ]
+}

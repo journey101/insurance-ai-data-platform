@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00146_진료비영수증.jpg",
+ "claim_id": "CL00146",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류선우  연락처 010-6179-3473",
+   "Confidence": 91.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,169,725원  비급여 860,275원",
+   "Confidence": 94.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2,030,000원",
+   "Confidence": 94.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과  수납일 2022-07-13",
+   "Confidence": 90.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류선우",
+   "Confidence": 90.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-07-13~2022-07-13",
+   "Confidence": 94.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1169725",
+   "Confidence": 92.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "860275",
+   "Confidence": 96.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2030000",
+   "Confidence": 87.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 86.84
+  }
+ ]
+}

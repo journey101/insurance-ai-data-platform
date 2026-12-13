@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00084_진료비영수증.jpg",
+ "claim_id": "CL00084",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 오준서  연락처 010-8204-8619",
+   "Confidence": 95.13
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 989,602원  비급여 1,030,398원",
+   "Confidence": 90.2
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2,020,000원",
+   "Confidence": 95.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원  수납일 2021-09-14",
+   "Confidence": 99.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "오준서",
+   "Confidence": 85.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-08-05~2021-09-14",
+   "Confidence": 90.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "989602",
+   "Confidence": 87.44
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1030398",
+   "Confidence": 98.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2020000",
+   "Confidence": 92.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 85.07
+  }
+ ]
+}

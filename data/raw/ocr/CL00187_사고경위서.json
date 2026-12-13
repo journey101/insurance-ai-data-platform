@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00187_사고경위서.jpg",
+ "claim_id": "CL00187",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 강현우  연락처 010-7561-1601",
+   "Confidence": 96.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-04-03  장소 강원 일대",
+   "Confidence": 97.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 99.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 92.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "강현우",
+   "Confidence": 97.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7561-1601",
+   "Confidence": 99.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-04-03",
+   "Confidence": 99.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "강원 일대",
+   "Confidence": 90.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 92.23
+  }
+ ]
+}

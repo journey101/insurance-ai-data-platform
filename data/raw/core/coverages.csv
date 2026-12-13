@@ -1,0 +1,13 @@
+coverage_id,product_id,name
+CV-A1,P-AUTO,대인배상Ⅰ
+CV-A2,P-AUTO,대물배상
+CV-A3,P-AUTO,자기신체사고
+CV-A4,P-AUTO,자기차량손해
+CV-A5,P-AUTO,긴급출동서비스
+CV-H1,P-HLTH,상해입원의료비
+CV-H2,P-HLTH,질병통원의료비
+CV-H3,P-HLTH,암진단비
+CV-H4,P-HLTH,수술비
+CV-F1,P-HOME,화재손해
+CV-F2,P-HOME,임시거주비
+CV-F3,P-HOME,가족일상생활배상책임

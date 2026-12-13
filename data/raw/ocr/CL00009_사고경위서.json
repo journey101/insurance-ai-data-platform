@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00009_사고경위서.jpg",
+ "claim_id": "CL00009",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 최지민  연락처 010-4705-8030",
+   "Confidence": 95.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-12-21  장소 강원 일대",
+   "Confidence": 96.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 93.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 95.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "최지민",
+   "Confidence": 97.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4705-8030",
+   "Confidence": 93.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-12-21",
+   "Confidence": 99.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "강원 일대",
+   "Confidence": 95.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 93.93
+  }
+ ]
+}

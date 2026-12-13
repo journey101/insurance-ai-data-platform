@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00126_사고경위서.jpg",
+ "claim_id": "CL00126",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 이선우  연락처 010-5794-5740",
+   "Confidence": 97.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-10-30  장소 부산 일대",
+   "Confidence": 97.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 98.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 긴급출동서비스",
+   "Confidence": 91.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "이선우",
+   "Confidence": 93.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5794-5740",
+   "Confidence": 95.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-10-30",
+   "Confidence": 97.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "부산 일대",
+   "Confidence": 94.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "긴급출동서비스",
+   "Confidence": 97.86
+  }
+ ]
+}

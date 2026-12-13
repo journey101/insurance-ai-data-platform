@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00222_진료비영수증.jpg",
+ "claim_id": "CL00222",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 95.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 윤서연  연락처 010-5965-6094",
+   "Confidence": 94.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,095,186원  비급여 2,374,814원",
+   "Confidence": 91.07
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,470,000원",
+   "Confidence": 96.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2023-07-05",
+   "Confidence": 94.76
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "윤서연",
+   "Confidence": 96.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-05-26~2023-07-05",
+   "Confidence": 94.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1095186",
+   "Confidence": 87.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "2374814",
+   "Confidence": 88.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3470000",
+   "Confidence": 92.61
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 88.82
+  }
+ ]
+}

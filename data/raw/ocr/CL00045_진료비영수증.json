@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00045_진료비영수증.jpg",
+ "claim_id": "CL00045",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 95.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 홍서윤  연락처 010-1417-9148",
+   "Confidence": 93.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,658,441원  비급여 1,701,559원",
+   "Confidence": 96.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,360,000원",
+   "Confidence": 94.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2024-04-29",
+   "Confidence": 96.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "홍서윤",
+   "Confidence": 86.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-04-14~2024-04-29",
+   "Confidence": 95.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1658441",
+   "Confidence": 87.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1701559",
+   "Confidence": 85.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3360000",
+   "Confidence": 97.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 92.39
+  }
+ ]
+}

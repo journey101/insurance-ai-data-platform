@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00210",
+ "call_date": "2026-02-14",
+ "customer_id": "CU0289",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.64,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.832
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.2,
+    "end_time": 12.99,
+    "transcript": "네, 저는 서다은이고 연락처는 010-8506-1202입니다. 암진단비를 더 늘릴 수 있을까요?",
+    "confidence": 0.913
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.33,
+    "end_time": 19.52,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.88
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.51,
+    "end_time": 23.24,
+    "transcript": "800911-2이요.",
+    "confidence": 0.972
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.97,
+    "end_time": 27.26,
+    "transcript": "계약번호 PL00530 확인되었습니다. ",
+    "confidence": 0.966
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.94,
+    "end_time": 34.43,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.908
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.8,
+    "end_time": 37.85,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.938
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 서다은이고 연락처는 010-8506-1202입니다. 암진단비를 더 늘릴 수 있을까요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 800911-2이요. 계약번호 PL00530 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

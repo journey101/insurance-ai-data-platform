@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00181_진료비영수증.jpg",
+ "claim_id": "CL00181",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 77.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 강지호  연락처 010-6327-5536",
+   "Confidence": 59.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 801,722원  비급여 868,278원",
+   "Confidence": 70.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,670,000원",
+   "Confidence": 61.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2025-07-09",
+   "Confidence": 57.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "강지호",
+   "Confidence": 88.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2025-06-24~2025-07-09",
+   "Confidence": 99.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "801722",
+   "Confidence": 93.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "868278",
+   "Confidence": 89.76
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1670000",
+   "Confidence": 92.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 87.9
+  }
+ ]
+}

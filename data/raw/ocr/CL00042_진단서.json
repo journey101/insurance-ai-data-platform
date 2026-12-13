@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00042_진단서.jpg",
+ "claim_id": "CL00042",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 98.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 안다은  주민등록번호 930625-2642412",
+   "Confidence": 90.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌 (S33.5)",
+   "Confidence": 99.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-27  진단일 2024-05-29",
+   "Confidence": 93.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 5주간 치료 요함",
+   "Confidence": 93.03
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 92.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "안다은",
+   "Confidence": 89.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "930625-2642412",
+   "Confidence": 96.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 96.44
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 94.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-27",
+   "Confidence": 90.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-29",
+   "Confidence": 91.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 98.23
+  }
+ ]
+}

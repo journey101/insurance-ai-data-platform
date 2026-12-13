@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00171_진료비영수증.jpg",
+ "claim_id": "CL00171",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 93.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 황준서  연락처 010-5040-9830",
+   "Confidence": 95.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,790,172원  비급여 1,749,828원",
+   "Confidence": 90.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,540,000원",
+   "Confidence": 98.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2024-12-03",
+   "Confidence": 93.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "황준서",
+   "Confidence": 85.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-12-01~2024-12-03",
+   "Confidence": 93.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1790172",
+   "Confidence": 99.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1749828",
+   "Confidence": 93.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3540000",
+   "Confidence": 96.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 87.79
+  }
+ ]
+}

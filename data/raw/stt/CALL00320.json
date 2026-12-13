@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00320",
+ "call_date": "2025-04-17",
+ "customer_id": "CU0046",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.77,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.854
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.59,
+    "end_time": 12.81,
+    "transcript": "네, 저는 권현우이고 연락처는 010-2341-8705입니다. 치료비 청구했는데 언제 지급되나요?",
+    "confidence": 0.958
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.36,
+    "end_time": 19.59,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.917
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.28,
+    "end_time": 22.39,
+    "transcript": "760709-2이요.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.04,
+    "end_time": 27.17,
+    "transcript": "계약번호 PL00078 확인되었습니다. ",
+    "confidence": 0.94
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.48,
+    "end_time": 33.56,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.857
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.56,
+    "end_time": 37.59,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.877
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 권현우이고 연락처는 010-2341-8705입니다. 치료비 청구했는데 언제 지급되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 760709-2이요. 계약번호 PL00078 확인되었습니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

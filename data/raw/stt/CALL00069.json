@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00069",
+ "call_date": "2025-01-30",
+ "customer_id": "CU0119",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.58,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.964
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.86,
+    "end_time": 12.02,
+    "transcript": "네, 저는 한도윤이고 연락처는 010-5128-3463입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.841
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.27,
+    "end_time": 17.59,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.846
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 18.27,
+    "end_time": 20.51,
+    "transcript": "760218-2이요.",
+    "confidence": 0.961
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.26,
+    "end_time": 25.38,
+    "transcript": "청구번호 CL00033 건으로 확인됩니다. ",
+    "confidence": 0.895
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 25.88,
+    "end_time": 32.03,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.958
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.36,
+    "end_time": 35.41,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.905
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 한도윤이고 연락처는 010-5128-3463입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 760218-2이요. 청구번호 CL00033 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

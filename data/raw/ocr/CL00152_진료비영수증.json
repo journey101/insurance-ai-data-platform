@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00152_진료비영수증.jpg",
+ "claim_id": "CL00152",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 93.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임지호  연락처 010-5093-2551",
+   "Confidence": 91.17
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 339,792원  비급여 370,208원",
+   "Confidence": 91.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 710,000원",
+   "Confidence": 93.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원  수납일 2022-12-16",
+   "Confidence": 97.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임지호",
+   "Confidence": 85.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-12-14~2022-12-16",
+   "Confidence": 97.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "339792",
+   "Confidence": 89.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "370208",
+   "Confidence": 92.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "710000",
+   "Confidence": 88.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 96.37
+  }
+ ]
+}

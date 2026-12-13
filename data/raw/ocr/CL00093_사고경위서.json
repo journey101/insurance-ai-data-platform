@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00093_사고경위서.jpg",
+ "claim_id": "CL00093",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 98.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 신서연  연락처 010-3396-6277",
+   "Confidence": 91.86
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-02-02  장소 전남 일대",
+   "Confidence": 97.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 92.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 90.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "신서연",
+   "Confidence": 95.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3396-6277",
+   "Confidence": 85.61
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-02-02",
+   "Confidence": 96.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전남 일대",
+   "Confidence": 86.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 95.0
+  }
+ ]
+}

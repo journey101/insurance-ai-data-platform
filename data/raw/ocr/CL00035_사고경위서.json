@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00035_사고경위서.jpg",
+ "claim_id": "CL00035",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 94.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 장지우  연락처 010-7875-3725",
+   "Confidence": 96.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-11-19  장소 전북 일대",
+   "Confidence": 96.06
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 91.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 대물배상",
+   "Confidence": 96.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "장지우",
+   "Confidence": 99.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7875-3725",
+   "Confidence": 93.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-11-19",
+   "Confidence": 95.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전북 일대",
+   "Confidence": 98.71
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "대물배상",
+   "Confidence": 89.71
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00018_진료비영수증.jpg",
+ "claim_id": "CL00018",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 99.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류채원  연락처 010-8717-2195",
+   "Confidence": 95.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 579,910원  비급여 920,090원",
+   "Confidence": 97.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,500,000원",
+   "Confidence": 92.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원  수납일 2025-03-15",
+   "Confidence": 95.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류채원",
+   "Confidence": 88.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2025-03-12~2025-03-15",
+   "Confidence": 88.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "579910",
+   "Confidence": 88.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "920090",
+   "Confidence": 98.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1500000",
+   "Confidence": 92.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 94.15
+  }
+ ]
+}

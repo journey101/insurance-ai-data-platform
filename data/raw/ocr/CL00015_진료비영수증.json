@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00015_진료비영수증.jpg",
+ "claim_id": "CL00015",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 96.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 류선우  연락처 010-5687-9775",
+   "Confidence": 95.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 523,166원  비급여 776,834원",
+   "Confidence": 94.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,300,000원",
+   "Confidence": 91.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원  수납일 2023-02-11",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "류선우",
+   "Confidence": 95.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-02-09~2023-02-11",
+   "Confidence": 87.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "523166",
+   "Confidence": 93.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "776834",
+   "Confidence": 99.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1300000",
+   "Confidence": 96.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 96.44
+  }
+ ]
+}

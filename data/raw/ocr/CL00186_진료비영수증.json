@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00186_진료비영수증.jpg",
+ "claim_id": "CL00186",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 97.11
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 박지호  연락처 010-1042-5634",
+   "Confidence": 93.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,412,156원  비급여 1,737,844원",
+   "Confidence": 96.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,150,000원",
+   "Confidence": 90.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원  수납일 2023-07-11",
+   "Confidence": 98.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "박지호",
+   "Confidence": 89.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-07-09~2023-07-11",
+   "Confidence": 89.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1412156",
+   "Confidence": 96.92
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1737844",
+   "Confidence": 89.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3150000",
+   "Confidence": 97.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 85.8
+  }
+ ]
+}

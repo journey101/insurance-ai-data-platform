@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00251",
+ "call_date": "2026-02-28",
+ "customer_id": "CU0004",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.27,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.914
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.65,
+    "end_time": 13.13,
+    "transcript": "네, 저는 한서연이고 연락처는 010-5386-2084입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다.",
+    "confidence": 0.914
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.44,
+    "end_time": 19.29,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.963
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.67,
+    "end_time": 22.4,
+    "transcript": "690126-2이요.",
+    "confidence": 0.902
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.34,
+    "end_time": 27.16,
+    "transcript": "청구번호 CL00108 건으로 확인됩니다. ",
+    "confidence": 0.869
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.09,
+    "end_time": 34.55,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.859
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.0,
+    "end_time": 37.72,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.872
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 한서연이고 연락처는 010-5386-2084입니다. 보상 담당자와 연락이 잘 안 돼서 답답합니다. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 690126-2이요. 청구번호 CL00108 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

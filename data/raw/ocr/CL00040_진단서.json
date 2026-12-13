@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00040_진단서.jpg",
+ "claim_id": "CL00040",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 92.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 권선우  주민등록번호 860917-1600534",
+   "Confidence": 92.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌 (S33.5)",
+   "Confidence": 90.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-08-14  진단일 2022-08-17",
+   "Confidence": 91.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 8주간 치료 요함",
+   "Confidence": 95.11
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 90.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "권선우",
+   "Confidence": 97.76
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "860917-1600534",
+   "Confidence": 93.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 95.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 89.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-08-14",
+   "Confidence": 95.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-08-17",
+   "Confidence": 93.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 89.42
+  }
+ ]
+}

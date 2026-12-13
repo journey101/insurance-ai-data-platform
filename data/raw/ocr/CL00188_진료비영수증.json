@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00188_진료비영수증.jpg",
+ "claim_id": "CL00188",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 92.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 임유진  연락처 010-8432-7078",
+   "Confidence": 92.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 294,591원  비급여 515,409원",
+   "Confidence": 98.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 810,000원",
+   "Confidence": 95.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원  수납일 2021-06-16",
+   "Confidence": 95.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "임유진",
+   "Confidence": 97.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-06-14~2021-06-16",
+   "Confidence": 96.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "294591",
+   "Confidence": 92.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "515409",
+   "Confidence": 93.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "810000",
+   "Confidence": 95.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 89.31
+  }
+ ]
+}

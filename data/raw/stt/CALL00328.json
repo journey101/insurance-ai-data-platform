@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00328",
+ "call_date": "2026-02-23",
+ "customer_id": "CU0288",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.16,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.877
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.8,
+    "end_time": 13.09,
+    "transcript": "네, 저는 이채원이고 연락처는 010-3422-5225입니다. 운전자 보험도 같이 들고 싶어요.",
+    "confidence": 0.846
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.62,
+    "end_time": 19.41,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.889
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.92,
+    "end_time": 22.04,
+    "transcript": "601114-1이요.",
+    "confidence": 0.87
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.37,
+    "end_time": 26.37,
+    "transcript": "계약번호 PL00529 확인되었습니다. ",
+    "confidence": 0.95
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.95,
+    "end_time": 33.01,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.821
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.61,
+    "end_time": 36.52,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.859
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 이채원이고 연락처는 010-3422-5225입니다. 운전자 보험도 같이 들고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 601114-1이요. 계약번호 PL00529 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

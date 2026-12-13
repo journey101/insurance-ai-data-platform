@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00239_사고경위서.jpg",
+ "claim_id": "CL00239",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 95.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 황지우  연락처 010-3506-8135",
+   "Confidence": 97.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-12-05  장소 강원 일대",
+   "Confidence": 91.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주차장에서 접촉 사고",
+   "Confidence": 99.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 91.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "황지우",
+   "Confidence": 93.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-3506-8135",
+   "Confidence": 99.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-12-05",
+   "Confidence": 95.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "강원 일대",
+   "Confidence": 98.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 93.08
+  }
+ ]
+}

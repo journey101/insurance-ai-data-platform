@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00077",
+ "call_date": "2025-06-30",
+ "customer_id": "CU0232",
+ "agent_channel": "콜센터",
+ "intent_label": "갱신문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.45,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.974
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.19,
+    "end_time": 12.67,
+    "transcript": "네, 저는 정선우이고 연락처는 010-8405-2237입니다. 자동차보험 만기가 다가오는데 갱신하려고요.",
+    "confidence": 0.905
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.42,
+    "end_time": 18.84,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.97
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.7,
+    "end_time": 22.44,
+    "transcript": "950521-2이요.",
+    "confidence": 0.843
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.74,
+    "end_time": 26.25,
+    "transcript": "계약번호 PL00426 확인되었습니다. ",
+    "confidence": 0.908
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.52,
+    "end_time": 33.59,
+    "transcript": "갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다.",
+    "confidence": 0.865
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.92,
+    "end_time": 36.58,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.975
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 정선우이고 연락처는 010-8405-2237입니다. 자동차보험 만기가 다가오는데 갱신하려고요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 950521-2이요. 계약번호 PL00426 확인되었습니다.  갱신 보험료는 연령 증가와 위험률 변동이 반영되었고, 갱신 15일 전 안내드렸습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

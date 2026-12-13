@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00241_진료비영수증.jpg",
+ "claim_id": "CL00241",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 94.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 송유진  연락처 010-5022-2419",
+   "Confidence": 93.73
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 491,319원  비급여 888,681원",
+   "Confidence": 90.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,380,000원",
+   "Confidence": 96.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과  수납일 2025-01-07",
+   "Confidence": 97.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "송유진",
+   "Confidence": 94.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2025-01-04~2025-01-07",
+   "Confidence": 91.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "491319",
+   "Confidence": 93.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "888681",
+   "Confidence": 92.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1380000",
+   "Confidence": 92.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 97.43
+  }
+ ]
+}

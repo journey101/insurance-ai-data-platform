@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00084_진단서.jpg",
+ "claim_id": "CL00084",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 93.8
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 오준서  주민등록번호 780315-1276085",
+   "Confidence": 93.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌 (S13.4)",
+   "Confidence": 96.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-08-05  진단일 2021-09-14",
+   "Confidence": 91.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 93.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 90.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "오준서",
+   "Confidence": 90.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "780315-1276085",
+   "Confidence": 95.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 97.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 92.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-08-05",
+   "Confidence": 87.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-09-14",
+   "Confidence": 90.82
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 88.29
+  }
+ ]
+}

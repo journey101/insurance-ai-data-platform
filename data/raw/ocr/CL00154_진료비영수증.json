@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00154_진료비영수증.jpg",
+ "claim_id": "CL00154",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 92.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 안채원  연락처 010-2565-9280",
+   "Confidence": 93.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 1,015,157원  비급여 854,843원",
+   "Confidence": 92.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1,870,000원",
+   "Confidence": 95.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과  수납일 2025-03-24",
+   "Confidence": 98.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "안채원",
+   "Confidence": 98.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2025-02-12~2025-03-24",
+   "Confidence": 89.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1015157",
+   "Confidence": 85.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "854843",
+   "Confidence": 94.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1870000",
+   "Confidence": 91.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 97.48
+  }
+ ]
+}

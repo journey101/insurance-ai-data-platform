@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00017_사고경위서.jpg",
+ "claim_id": "CL00017",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 이민준  연락처 010-5186-5742",
+   "Confidence": 91.38
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-02-23  장소 제주 일대",
+   "Confidence": 93.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 92.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 91.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "이민준",
+   "Confidence": 97.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-5186-5742",
+   "Confidence": 87.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-02-23",
+   "Confidence": 89.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 95.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 88.84
+  }
+ ]
+}

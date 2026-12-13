@@ -1,0 +1,1110 @@
+{
+ "bronze": {
+  "files": 805,
+  "duplicates": 1,
+  "by_source": {
+   "기간계": 9,
+   "약관문서": 3,
+   "청구서류OCR": 373,
+   "콜센터STT": 420
+  },
+  "sec": 0.1
+ },
+ "silver": {
+  "core_issues": {
+   "legacy_code_converted": 47,
+   "duplicate_customer": 5,
+   "lapse_accident": 6,
+   "accident_before_start": 4,
+   "report_before_accident": 4,
+   "duplicate_claim": 5,
+   "current_status_rule": {
+    "flagged": 35,
+    "false_positive": 35,
+    "missed": 6
+   },
+   "review_excluded": 19,
+   "claims": 270
+  },
+  "terms_articles": 21,
+  "claim_docs": 372,
+  "orphan_docs": 1,
+  "ocr_review": 30,
+  "pii_masked_docs": 743,
+  "calls": 420,
+  "turns": 2940,
+  "pii_masked_calls": 1260,
+  "chunks": {
+   "fixed": {
+    "chunks": 1864,
+    "mean_len": 91.8
+   },
+   "structure": {
+    "chunks": 1623,
+    "mean_len": 95.8
+   }
+  },
+  "sec": 0.9,
+  "ocr_conf_hist": [
+   1,
+   25,
+   4,
+   0,
+   184,
+   158
+  ]
+ },
+ "gold": {
+  "vector": {
+   "fixed": {
+    "points": 1864,
+    "dim": 256
+   },
+   "structure": {
+    "points": 1623,
+    "dim": 256
+   }
+  },
+  "mart_rows": 305,
+  "mart_cols": 21,
+  "sec": 6.2,
+  "mart_sample": [
+   {
+    "customer_id": "CU0124",
+    "master_customer_id": "CU0124",
+    "region": "경북",
+    "n_policies": 1,
+    "n_active": 1.0,
+    "premium_active": 300000.0,
+    "n_claims": 1,
+    "claim_amt": 260000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 3.0,
+    "n_docs": 2,
+    "ocr_conf": 94.925,
+    "n_docs_review": 0.0,
+    "n_calls": 1,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 1.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0011",
+    "master_customer_id": "CU0011",
+    "region": "전북",
+    "n_policies": 3,
+    "n_active": 3.0,
+    "premium_active": 270000.0,
+    "n_claims": 6,
+    "claim_amt": 9370000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 23.333333333333332,
+    "n_docs": 10,
+    "ocr_conf": 86.53000000000002,
+    "n_docs_review": 3.0,
+    "n_calls": 0,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 0.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0012",
+    "master_customer_id": "CU0012",
+    "region": "경기",
+    "n_policies": 3,
+    "n_active": 3.0,
+    "premium_active": 460000.0,
+    "n_claims": 4,
+    "claim_amt": 5600000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 14.25,
+    "n_docs": 5,
+    "ocr_conf": 94.348,
+    "n_docs_review": 0.0,
+    "n_calls": 1,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 0.0,
+    "n_upsell_intent": 1.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0013",
+    "master_customer_id": "CU0013",
+    "region": "제주",
+    "n_policies": 2,
+    "n_active": 0.0,
+    "premium_active": NaN,
+    "n_claims": 1,
+    "claim_amt": 3430000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 2.0,
+    "n_docs": 2,
+    "ocr_conf": 94.775,
+    "n_docs_review": 0.0,
+    "n_calls": 0,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 0.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0014",
+    "master_customer_id": "CU0014",
+    "region": "경기",
+    "n_policies": 1,
+    "n_active": 1.0,
+    "premium_active": 290000.0,
+    "n_claims": 1,
+    "claim_amt": 2550000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 3.0,
+    "n_docs": 2,
+    "ocr_conf": 94.71000000000001,
+    "n_docs_review": 0.0,
+    "n_calls": 3,
+    "n_complaint": 1.0,
+    "n_cancel_intent": 1.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0121",
+    "master_customer_id": "CU0121",
+    "region": "대구",
+    "n_policies": 2,
+    "n_active": 2.0,
+    "premium_active": 250000.0,
+    "n_claims": 3,
+    "claim_amt": 5920000.0,
+    "n_denied": 1.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 14.0,
+    "n_docs": 4,
+    "ocr_conf": 88.0725,
+    "n_docs_review": 1.0,
+    "n_calls": 0,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 0.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0122",
+    "master_customer_id": "CU0122",
+    "region": "대전",
+    "n_policies": 2,
+    "n_active": 2.0,
+    "premium_active": 210000.0,
+    "n_claims": 3,
+    "claim_amt": 6310000.0,
+    "n_denied": 0.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 19.0,
+    "n_docs": 6,
+    "ocr_conf": 94.59499999999998,
+    "n_docs_review": 0.0,
+    "n_calls": 2,
+    "n_complaint": 0.0,
+    "n_cancel_intent": 0.0,
+    "n_upsell_intent": 1.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   },
+   {
+    "customer_id": "CU0123",
+    "master_customer_id": "CU0123",
+    "region": "경남",
+    "n_policies": 2,
+    "n_active": 2.0,
+    "premium_active": 420000.0,
+    "n_claims": 4,
+    "claim_amt": 9990000.0,
+    "n_denied": 1.0,
+    "n_claims_review_excluded": 0.0,
+    "avg_report_lag": 8.25,
+    "n_docs": 6,
+    "ocr_conf": 96.43166666666667,
+    "n_docs_review": 0.0,
+    "n_calls": 3,
+    "n_complaint": 1.0,
+    "n_cancel_intent": 1.0,
+    "n_upsell_intent": 0.0,
+    "n_renewal_intent": 0.0,
+    "n_customers_sharing_account": 3
+   }
+  ]
+ },
+ "catalog": [
+  {
+   "layer": "silver",
+   "table": "agents",
+   "rows": 20,
+   "columns": [
+    {
+     "name": "agent_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "channel",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "region",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "call_turns",
+   "rows": 2940,
+   "columns": [
+    {
+     "name": "call_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "turn",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "speaker",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "start",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "end",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "stt_conf",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "text",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "calls",
+   "rows": 420,
+   "columns": [
+    {
+     "name": "call_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "call_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "intent",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "ref_claim_id",
+     "dtype": "str",
+     "null_ratio": 0.69
+    },
+    {
+     "name": "ref_policy_id",
+     "dtype": "str",
+     "null_ratio": 0.31
+    },
+    {
+     "name": "duration_sec",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "mean_stt_conf",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "pii_masked",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "chunks_fixed",
+   "rows": 1864,
+   "columns": [
+    {
+     "name": "chunk_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "source",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.983
+    },
+    {
+     "name": "claim_id",
+     "dtype": "str",
+     "null_ratio": 0.484
+    },
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.324
+    },
+    {
+     "name": "gold_key",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "text",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "chunks_structure",
+   "rows": 1623,
+   "columns": [
+    {
+     "name": "chunk_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "source",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.987
+    },
+    {
+     "name": "claim_id",
+     "dtype": "str",
+     "null_ratio": 0.549
+    },
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.224
+    },
+    {
+     "name": "gold_key",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "text",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "claim_docs",
+   "rows": 372,
+   "columns": [
+    {
+     "name": "doc_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "claim_id",
+     "dtype": "str",
+     "null_ratio": 0.003
+    },
+    {
+     "name": "doc_type",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "ocr_mean_conf",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "needs_human_review",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "text",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "fields",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "pii_masked",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "claims",
+   "rows": 270,
+   "columns": [
+    {
+     "name": "claim_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "policy_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "coverage_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "accident_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "report_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "hospital",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "claim_amount",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "status",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "pit_policy_status",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "flag_not_in_force",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "flag_before_start",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "flag_report_before_accident",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "flag_coverage_missing",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "flag_duplicate",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "review_excluded",
+     "dtype": "bool",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "payee_account_hash",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "coverages",
+   "rows": 12,
+   "columns": [
+    {
+     "name": "coverage_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "name",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "customers",
+   "rows": 305,
+   "columns": [
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "region",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "join_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "master_customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "phone_hash",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "account_hash",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "policies",
+   "rows": 551,
+   "columns": [
+    {
+     "name": "policy_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "agent_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "start_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "end_date",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "status",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "premium_monthly",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "policy_coverages",
+   "rows": 1670,
+   "columns": [
+    {
+     "name": "policy_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "coverage_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "sum_insured",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "policy_status_history",
+   "rows": 692,
+   "columns": [
+    {
+     "name": "policy_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "status",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "valid_from",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "valid_to",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "products",
+   "rows": 3,
+   "columns": [
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "name",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "line",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "silver",
+   "table": "terms_articles",
+   "rows": 21,
+   "columns": [
+    {
+     "name": "product_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "article",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "text",
+     "dtype": "str",
+     "null_ratio": 0.0
+    }
+   ]
+  },
+  {
+   "layer": "gold",
+   "table": "mart_customer_contract",
+   "rows": 305,
+   "columns": [
+    {
+     "name": "customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "master_customer_id",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "region",
+     "dtype": "str",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_policies",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_active",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "premium_active",
+     "dtype": "float64",
+     "null_ratio": 0.121
+    },
+    {
+     "name": "products",
+     "dtype": "object",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_claims",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "claim_amt",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_denied",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_claims_review_excluded",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "avg_report_lag",
+     "dtype": "float64",
+     "null_ratio": 0.348
+    },
+    {
+     "name": "n_docs",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "ocr_conf",
+     "dtype": "float64",
+     "null_ratio": 0.37
+    },
+    {
+     "name": "n_docs_review",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_calls",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_complaint",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_cancel_intent",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_upsell_intent",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_renewal_intent",
+     "dtype": "float64",
+     "null_ratio": 0.0
+    },
+    {
+     "name": "n_customers_sharing_account",
+     "dtype": "int64",
+     "null_ratio": 0.0
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "layer": "bronze",
+   "check": "중복 수신 파일 격리",
+   "passed": true,
+   "detail": "1건 격리(sha256 동일)"
+  },
+  {
+   "layer": "bronze",
+   "check": "원천별 수신 건수 > 0",
+   "passed": true,
+   "detail": {
+    "기간계": 9,
+    "약관문서": 3,
+    "청구서류OCR": 373,
+    "콜센터STT": 420
+   }
+  },
+  {
+   "layer": "silver",
+   "check": "청구 상태 레거시 코드 표준화",
+   "passed": true,
+   "detail": "47건 변환, 미매핑 0건"
+  },
+  {
+   "layer": "silver",
+   "check": "동일인 중복 고객번호 통합",
+   "passed": true,
+   "detail": "5명 → 통합 고객번호 부여"
+  },
+  {
+   "layer": "silver",
+   "check": "실효 기간 중 사고(사고일 기준 계약 상태) 탐지",
+   "passed": true,
+   "detail": "6건 탐지 / 주입 6건"
+  },
+  {
+   "layer": "silver",
+   "check": "보장개시 전 사고 탐지",
+   "passed": true,
+   "detail": "4건 탐지 / 주입 4건"
+  },
+  {
+   "layer": "silver",
+   "check": "접수일이 사고일보다 빠른 청구 탐지",
+   "passed": true,
+   "detail": "4건 탐지 / 주입 4건"
+  },
+  {
+   "layer": "silver",
+   "check": "중복 청구 탐지",
+   "passed": true,
+   "detail": "5건 탐지 / 주입 5건"
+  },
+  {
+   "layer": "silver",
+   "check": "원본 개인정보 컬럼 없음(이름·주민번호·연락처·계좌)",
+   "passed": true,
+   "detail": "삭제 또는 가명처리"
+  },
+  {
+   "layer": "silver",
+   "check": "가명값이 키 없는 해시와 다름(키 적용)",
+   "passed": true,
+   "detail": "HMAC-SHA256"
+  },
+  {
+   "layer": "silver",
+   "check": "가명 키(추가정보) 분리 보관",
+   "passed": true,
+   "detail": "로컬 키 파일(secrets/, git 제외, 권한 600)"
+  },
+  {
+   "layer": "silver",
+   "check": "청크 PII 잔존 0건(fixed)",
+   "passed": true,
+   "detail": "0건"
+  },
+  {
+   "layer": "silver",
+   "check": "청크 PII 잔존 0건(structure)",
+   "passed": true,
+   "detail": "0건"
+  },
+  {
+   "layer": "silver",
+   "check": "약관 조항 파싱 수 = 원천 조항 수",
+   "passed": true,
+   "detail": "21개 조항"
+  },
+  {
+   "layer": "silver",
+   "check": "청구번호 없는 서류 격리",
+   "passed": true,
+   "detail": "1건 → 수작업 매칭 큐"
+  },
+  {
+   "layer": "silver",
+   "check": "OCR 저신뢰(<80.0) 문서 분리",
+   "passed": true,
+   "detail": "30건 → 검수 큐, 임베딩 제외"
+  },
+  {
+   "layer": "silver",
+   "check": "서류→청구 참조 무결성",
+   "passed": true,
+   "detail": "불일치 0건"
+  },
+  {
+   "layer": "silver",
+   "check": "녹취→청구 참조 무결성",
+   "passed": true,
+   "detail": "불일치 0건"
+  },
+  {
+   "layer": "gold",
+   "check": "Vector DB 적재 건수 = 청크 수(fixed)",
+   "passed": true,
+   "detail": "1864/1864"
+  },
+  {
+   "layer": "gold",
+   "check": "임베딩 NaN 없음(fixed)",
+   "passed": true,
+   "detail": "dim=256"
+  },
+  {
+   "layer": "gold",
+   "check": "Vector DB 적재 건수 = 청크 수(structure)",
+   "passed": true,
+   "detail": "1623/1623"
+  },
+  {
+   "layer": "gold",
+   "check": "임베딩 NaN 없음(structure)",
+   "passed": true,
+   "detail": "dim=256"
+  },
+  {
+   "layer": "gold",
+   "check": "마트 고객 키 유일",
+   "passed": true,
+   "detail": "305명"
+  },
+  {
+   "layer": "gold",
+   "check": "마트 고객 수 = Silver 고객 수",
+   "passed": true,
+   "detail": "305"
+  }
+ ],
+ "lineage": [
+  {
+   "from": "raw/*",
+   "transform": "ingest+manifest(sha256 dedupe)",
+   "to": "bronze/*"
+  },
+  {
+   "from": "bronze/core/*.csv",
+   "transform": "개인정보 컬럼 삭제·HMAC-SHA256 가명처리",
+   "to": "silver/customers|claims.parquet"
+  },
+  {
+   "from": "bronze/core/code_master.csv",
+   "transform": "레거시 코드 표준화",
+   "to": "silver/claims.parquet"
+  },
+  {
+   "from": "bronze/core/customers.csv",
+   "transform": "주민번호 가명키로 동일인 통합(master_customer_id)",
+   "to": "silver/customers.parquet"
+  },
+  {
+   "from": "bronze/core/policy_status_history.csv",
+   "transform": "사고일 기준(Point-in-Time) 계약 상태 조인·청구 검증 플래그",
+   "to": "silver/claims.parquet"
+  },
+  {
+   "from": "bronze/terms/*.pdf",
+   "transform": "PDF 파싱·조항 단위 분리",
+   "to": "silver/terms_articles.parquet"
+  },
+  {
+   "from": "bronze/ocr/*.json",
+   "transform": "OCR 신뢰도 필터(80.0)·KEY_VALUE 추출·PII 마스킹",
+   "to": "silver/claim_docs.parquet"
+  },
+  {
+   "from": "bronze/stt/*.json",
+   "transform": "화자 턴 정규화·청구/계약번호 추출·PII 마스킹",
+   "to": "silver/calls|call_turns.parquet"
+  },
+  {
+   "from": "silver/terms|claim_docs|call_turns",
+   "transform": "청킹(fixed 120자 / 구조 기반: 조항·서류·3턴 윈도)",
+   "to": "silver/chunks_*.parquet"
+  },
+  {
+   "from": "silver/chunks_*.parquet",
+   "transform": "임베딩(LSA 256d)·메타데이터 payload",
+   "to": "gold/qdrant/chunks_*"
+  },
+  {
+   "from": "silver/customers|policies|claims|claim_docs|calls",
+   "transform": "고객 단위 집계·정형+비정형 속성 결합",
+   "to": "gold/mart_customer_contract"
+  }
+ ]
+}

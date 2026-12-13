@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00095",
+ "call_date": "2026-08-11",
+ "customer_id": "CU0076",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.27,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.824
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.19,
+    "end_time": 12.92,
+    "transcript": "네, 저는 서하은이고 연락처는 010-7246-7325입니다. 운전자 보험도 같이 들고 싶어요.",
+    "confidence": 0.837
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.74,
+    "end_time": 19.24,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.958
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.71,
+    "end_time": 21.92,
+    "transcript": "810111-2이요.",
+    "confidence": 0.877
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 22.68,
+    "end_time": 26.21,
+    "transcript": "계약번호 PL00135 확인되었습니다. ",
+    "confidence": 0.873
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.68,
+    "end_time": 32.9,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.895
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.1,
+    "end_time": 36.34,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.975
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 서하은이고 연락처는 010-7246-7325입니다. 운전자 보험도 같이 들고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 810111-2이요. 계약번호 PL00135 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00295",
+ "call_date": "2026-05-04",
+ "customer_id": "CU0007",
+ "agent_channel": "콜센터",
+ "intent_label": "해지문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.16,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.876
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.9,
+    "end_time": 14.3,
+    "transcript": "네, 저는 박준서이고 연락처는 010-1188-2876입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요?",
+    "confidence": 0.837
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.57,
+    "end_time": 20.32,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.9
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 21.29,
+    "end_time": 23.82,
+    "transcript": "791015-2이요.",
+    "confidence": 0.874
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 24.3,
+    "end_time": 28.1,
+    "transcript": "계약번호 PL00008 확인되었습니다. ",
+    "confidence": 0.924
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 28.91,
+    "end_time": 35.12,
+    "transcript": "해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다.",
+    "confidence": 0.824
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 35.78,
+    "end_time": 38.63,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.951
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 박준서이고 연락처는 010-1188-2876입니다. 다른 회사로 옮기면 해지 환급금이 얼마인가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 791015-2이요. 계약번호 PL00008 확인되었습니다.  해지 시 환급금과 보장 공백을 함께 안내해 드리며, 감액 완납 같은 대안도 있습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

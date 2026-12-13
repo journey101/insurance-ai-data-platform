@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00356",
+ "call_date": "2025-02-27",
+ "customer_id": "CU0158",
+ "agent_channel": "콜센터",
+ "intent_label": "서류문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.34,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.938
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 4.88,
+    "end_time": 12.41,
+    "transcript": "네, 저는 정현우이고 연락처는 010-9446-3290입니다. 보험금 청구하려면 어떤 서류가 필요한가요?",
+    "confidence": 0.874
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.4,
+    "end_time": 18.71,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.948
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.14,
+    "end_time": 21.27,
+    "transcript": "850915-1이요.",
+    "confidence": 0.876
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.97,
+    "end_time": 25.73,
+    "transcript": "계약번호 PL00297 확인되었습니다. ",
+    "confidence": 0.83
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.08,
+    "end_time": 31.54,
+    "transcript": "청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다.",
+    "confidence": 0.87
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.25,
+    "end_time": 34.85,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.872
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 정현우이고 연락처는 010-9446-3290입니다. 보험금 청구하려면 어떤 서류가 필요한가요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 850915-1이요. 계약번호 PL00297 확인되었습니다.  청구 금액 100만원 이하는 진료비 영수증과 세부내역서로 청구 가능합니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

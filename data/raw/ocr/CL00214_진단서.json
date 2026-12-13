@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00214_진단서.jpg",
+ "claim_id": "CL00214",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 94.88
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 정현우  주민등록번호 620410-1191936",
+   "Confidence": 99.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌 (S33.5)",
+   "Confidence": 95.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-10-30  진단일 2024-11-14",
+   "Confidence": 93.71
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 6주간 치료 요함",
+   "Confidence": 97.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 95.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "정현우",
+   "Confidence": 85.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "620410-1191936",
+   "Confidence": 88.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 87.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 85.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-10-30",
+   "Confidence": 95.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-14",
+   "Confidence": 93.98
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 89.28
+  }
+ ]
+}

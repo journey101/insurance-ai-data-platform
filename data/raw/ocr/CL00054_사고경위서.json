@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00054_사고경위서.jpg",
+ "claim_id": "CL00054",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 99.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임현우  연락처 010-4696-7511",
+   "Confidence": 99.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-05-31  장소 전남 일대",
+   "Confidence": 98.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 93.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 95.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임현우",
+   "Confidence": 89.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4696-7511",
+   "Confidence": 89.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-05-31",
+   "Confidence": 85.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "전남 일대",
+   "Confidence": 86.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 86.34
+  }
+ ]
+}

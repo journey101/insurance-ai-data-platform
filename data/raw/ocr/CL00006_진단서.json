@@ -1,0 +1,82 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00006_진단서.jpg",
+ "claim_id": "CL00006",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진 단 서",
+   "Confidence": 96.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 한우진  주민등록번호 830222-1751742",
+   "Confidence": 95.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌 (S13.4)",
+   "Confidence": 96.03
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-09-26  진단일 2023-09-27",
+   "Confidence": 93.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "향후 치료 의견: 약 7주간 치료 요함",
+   "Confidence": 96.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 91.39
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "한우진",
+   "Confidence": 92.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "주민등록번호",
+   "Value": "830222-1751742",
+   "Confidence": 87.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 93.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 95.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-09-26",
+   "Confidence": 92.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-09-27",
+   "Confidence": 88.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 91.71
+  }
+ ]
+}

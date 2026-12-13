@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00389",
+ "call_date": "2025-08-09",
+ "customer_id": "CU0160",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.46,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.936
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.39,
+    "end_time": 12.06,
+    "transcript": "네, 저는 류수아이고 연락처는 010-4728-1841입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.973
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.54,
+    "end_time": 18.34,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.849
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.21,
+    "end_time": 21.43,
+    "transcript": "991101-2이요.",
+    "confidence": 0.851
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.66,
+    "end_time": 25.8,
+    "transcript": "청구번호 CL00095 건으로 확인됩니다. ",
+    "confidence": 0.872
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.38,
+    "end_time": 32.56,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.848
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 32.98,
+    "end_time": 35.41,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.865
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 류수아이고 연락처는 010-4728-1841입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 991101-2이요. 청구번호 CL00095 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

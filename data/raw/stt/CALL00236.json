@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00236",
+ "call_date": "2025-05-14",
+ "customer_id": "CU0249",
+ "agent_channel": "콜센터",
+ "intent_label": "추가가입",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.01,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.861
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.94,
+    "end_time": 13.31,
+    "transcript": "네, 저는 장지우이고 연락처는 010-9582-2046입니다. 운전자 보험도 같이 들고 싶어요.",
+    "confidence": 0.826
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.1,
+    "end_time": 20.29,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.95
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.5,
+    "end_time": 22.6,
+    "transcript": "560626-2이요.",
+    "confidence": 0.932
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.33,
+    "end_time": 26.61,
+    "transcript": "계약번호 PL00457 확인되었습니다. ",
+    "confidence": 0.887
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.51,
+    "end_time": 33.35,
+    "transcript": "담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다.",
+    "confidence": 0.84
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.15,
+    "end_time": 37.43,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.861
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 장지우이고 연락처는 010-9582-2046입니다. 운전자 보험도 같이 들고 싶어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 560626-2이요. 계약번호 PL00457 확인되었습니다.  담당 설계사님께 상담 요청을 남겨 드리고 맞춤 설계안을 안내해 드리겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

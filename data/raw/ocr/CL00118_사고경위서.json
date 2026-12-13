@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00118_사고경위서.jpg",
+ "claim_id": "CL00118",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 98.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 임서윤  연락처 010-9856-6435",
+   "Confidence": 98.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2023-02-13  장소 대구 일대",
+   "Confidence": 96.21
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 화재손해",
+   "Confidence": 94.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "임서윤",
+   "Confidence": 89.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9856-6435",
+   "Confidence": 89.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2023-02-13",
+   "Confidence": 96.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "대구 일대",
+   "Confidence": 95.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "화재손해",
+   "Confidence": 98.08
+  }
+ ]
+}

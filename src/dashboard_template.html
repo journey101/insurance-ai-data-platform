@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보험 AI Ready Data 포트폴리오</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mute:light-dark(#4a5163,#9aa3ba);--zone:light-dark(#eef2ff,#131a33);--line:light-dark(#d5dcf2,#26304f);--co:#1240e0;--co2:light-dark(#1240e0,#7d9bff);--warn:#e5484d;--ok:light-dark(#127a43,#4cc38a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk","Noto Sans KR",sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px);max-width:22ch}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:8px}
+h3{font-size:18px;margin-bottom:6px}
+p{margin:0 0 10px;max-width:70ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.strip{background:#1240e0;color:#fff}
+.strip p{color:#dfe6ff}
+.lede{font-size:18px;margin-top:14px}
+.note{font-size:13px;color:var(--mute)}
+.strip .note{color:#c4d0ff}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.fig{background:var(--bg);padding:14px 16px}
+.fig b{display:block;font:600 clamp(26px,3vw,34px)/1.1 "Space Grotesk",sans-serif;color:var(--co2)}
+.fig span{font-size:13px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px;align-items:start}
+.zone{background:var(--zone);padding:18px;border-radius:6px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.step{background:var(--zone);padding:16px;border-top:4px solid var(--co)}
+.step ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+.bars{display:grid;gap:8px;margin-top:12px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:10px;align-items:center;font-size:14px}
+.track{position:relative;height:26px;background:var(--zone);border-radius:3px}
+.b3{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--co2) 30%,transparent);border-radius:3px}
+.b1{position:absolute;inset:0 auto 0 0;background:var(--co2);border-radius:3px}
+.track em{position:absolute;right:4px;top:3px;font-style:normal;font-size:13px;color:var(--ink);background:var(--bg);padding:0 5px;border-radius:3px}
+.row.best .lab{font-weight:600}
+.lab small{display:block;color:var(--mute);font-size:13px}
+.qa{border-left:3px solid var(--co);padding:6px 0 6px 12px;margin-bottom:12px}
+.qa q{display:block;font-weight:600;quotes:none}
+.qa code{font-size:13px;color:var(--mute)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+.scroll{overflow-x:auto}
+pre{overflow-x:auto;background:var(--zone);padding:12px;font-size:13px;border-radius:4px;margin:8px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+summary small{font-weight:400;color:var(--mute)}
+.pass{color:var(--ok);font-weight:600}.fail{color:var(--warn);font-weight:600}
+.checks{columns:2 320px;font-size:14px;margin:12px 0 0;padding:0;list-style:none}
+.checks li{break-inside:avoid;padding:4px 0;border-bottom:1px solid var(--line)}
+svg text{font:13px Inter,"Noto Sans KR",sans-serif}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14px}
+.nav a{color:#fff}
+.ctx{background:var(--zone);padding:14px;border-radius:6px;font-size:15px}
+@media(max-width:600px){.row{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}}
+</style>
+</head>
+<body>
+<header class="band strip"><div class="wrap">
+<p class="note">김현재 · Data Engineer · <a href="https://www.linkedin.com/in/hyeonjae-kim-284100108" style="color:#fff">LinkedIn</a> · <a href="https://github.com/journey101/insurance-ai-data-platform" style="color:#fff">GitHub 코드</a> · 개인 프로젝트: 손해보험 비정형 데이터 · RAG · Graph DB</p>
+<h1>구조 기반 청킹과 메타데이터 필터로 약관·청구서류 검색 정확도를 30%에서 83%로</h1>
+<p class="lede">약관 PDF, 청구서류 OCR, 상담 녹취 STT를 Bronze→Silver→Gold로 정제해 Vector DB와 Graph DB에 올리고, 같은 질문 63개로 청킹·검색 전략을 비교했습니다. 고객–계약–상담 관계는 그래프로 정의해 심사·보상·영업 질의를 돌렸습니다.</p>
+<p class="note">모든 고객·계약·청구·상담은 가상의 합성 데이터입니다. OCR·STT는 엔진 응답 형식의 샘플이며, 이 프로젝트는 그 이후의 후처리·적재·검색을 다룹니다.</p>
+<nav class="nav"><a href="#career">실무 경력 근거</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#limits">한계</a></nav>
+</div></header>
+
+<section class="band" id="career" style="background:var(--zone)"><div class="wrap">
+<h2>AI Data Engineer 요구사항별 근거: 실무 경력과 이 프로젝트</h2>
+<p>파이프라인·Medallion·고객 마트·DataOps와 상담 메모 텍스트 처리는 실무에서 운영한 경험이고, 실무에 없던 문서 파싱·임베딩·Vector DB·Graph DB는 이 프로젝트로 보완했습니다.</p>
+<p class="note">실무: 천재교과서 AI데이터플랫폼팀(2023.06–현재), 스터닝 서비스팀(2022.05–2023.06). 실무 수치는 해당 업무에서 측정한 값입니다.</p>
+<div class="scroll"><table class="stack" id="career-t"><thead><tr><th>요구사항</th><th>실무 경력</th><th>실무 성과</th><th>이 프로젝트</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="rag"><div class="wrap">
+<div class="figs" id="figs"></div>
+<div class="grid2" style="margin-top:28px">
+<div>
+<h2>청킹 전략이 검색 정확도를 가장 크게 바꿨다</h2>
+<p>고정 길이(120자) 청크는 조항이 잘려 필터 없이 Hit@1 30%에 그쳤고, 조항·서류·대화 3턴 단위 청크는 같은 검색기로 62%를 냈습니다. 청구번호·상품 메타데이터 필터를 더하면 83%(Hit@3 95%)입니다.</p>
+<p class="note">진한 막대 Hit@1, 연한 막대 Hit@3. 질문 63개(약관 42·청구서류 21).</p>
+<div class="bars" id="bars"></div>
+</div>
+<div>
+<h3>답변 예시 (구조 기반 청크 · Hybrid · 필터)</h3>
+<p class="note">상위 3개 근거에서 질문과 가장 가까운 문장을 출처와 함께 인용하는 추출형 답변</p>
+<div id="demos"></div>
+<h3 style="margin-top:18px">1위로 못 찾은 질문</h3>
+<p class="note">대부분 일상 표현과 약관 용어가 다른 경우(누수 ↔ 일상생활배상책임). 쿼리 재작성·동의어 사전이 다음 개선점입니다. 순위 없음은 OCR 저신뢰로 검수 큐에 보내 임베딩에서 뺀 서류입니다.</p>
+<div class="scroll"><table class="stack" id="miss"><thead><tr><th>질문</th><th>정답 순위</th></tr></thead><tbody></tbody></table></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="pipe"><div class="wrap">
+<h2>Medallion 파이프라인: 기간계·약관·OCR·STT 원천에서 AI Ready 청크와 고객·계약 마트까지</h2>
+<p>각 계층은 Parquet로 저장되고, 단계마다 품질 검사와 리니지를 남깁니다.</p>
+<div class="flow" id="flow"></div>
+<h3 style="margin-top:26px">기간계 원천의 데이터 문제와 Silver 처리</h3>
+<p>기간계 운영에서 자주 나오는 문제를 원천에 넣고, Silver에서 처리한 결과를 주입 정답과 대조했습니다. 문제가 있는 청구는 자동 심사 대상에서 빼고 사람이 보도록 표시합니다.</p>
+<div class="scroll"><table class="stack" id="core"><thead><tr><th>문제</th><th>AI에 주는 영향</th><th>처리</th><th>결과</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="graph"><div class="wrap">
+<h2>고객–계약–상담 그래프: 12개 노드, 16개 관계로 심사·보상·영업을 한 모델에</h2>
+<p>기간계 정형 데이터와 OCR·STT에서 뽑은 관계를 하나의 그래프로 정의했습니다. 개인정보 원문은 들어가지 않습니다. 계좌·연락처는 키 기반 해시(HMAC-SHA256) 가명값 노드로만 두고, 공유 관계는 이 노드를 통해 탐지합니다.</p>
+<div class="grid2">
+<div><svg id="schema" role="img" aria-label="그래프 스키마 도식" style="width:100%;height:440px"></svg></div>
+<div>
+<div class="scroll"><table class="stack" id="nodes"><thead><tr><th>노드</th><th>건수</th><th>원천</th><th>쓰임</th></tr></thead><tbody></tbody></table></div>
+</div>
+</div>
+<h3 style="margin-top:26px">보상 AI용 청구 단위 통합 조회 컨텍스트 (GraphRAG)</h3>
+<p class="ctx" id="ctx"></p>
+<h3 style="margin-top:22px">업무별 Cypher 질의</h3>
+<div id="queries"></div>
+</div></section>
+
+<section class="band" id="ops" style="background:var(--zone)"><div class="wrap">
+<h2 id="opsh">DataOps: 품질 검사 전부 통과</h2>
+<p>파이프라인과 그래프 적재가 끝날 때마다 아래 검사를 자동으로 돌려 결과를 리포트로 남깁니다.</p>
+<ul class="checks" id="checks"></ul>
+<h3 style="margin-top:22px">리니지</h3>
+<div class="scroll"><table class="stack" id="lin"><thead><tr><th>입력</th><th>변환</th><th>출력</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="limits"><div class="wrap">
+<h2>한계와 다음 단계</h2>
+<ul>
+<li>데이터는 합성입니다. 정답 질문도 약관 조항에 맞춰 만든 것이라 실제 고객 질문보다 쉽습니다.</li>
+<li>OCR·STT는 AWS Textract·Transcribe 응답 형식의 샘플입니다. 실제 엔진 호출은 같은 형식으로 Bronze에 떨어진다고 가정했습니다.</li>
+<li>임베딩은 외부 모델 없이 재현되도록 문자 n-gram TF-IDF + SVD(256차원)를 썼습니다. 다국어 임베딩 모델로 바꾸면 어휘 불일치 질문이 개선될 것으로 봅니다.</li>
+<li>계좌 공유 탐지 재현율 100%는 패턴을 직접 주입한 합성 데이터에서의 값입니다.</li>
+</ul>
+</div></section>
+
+<script>
+const D = /*DATA*/null;
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = v => Math.round(v * 100) + '%';
+const $ = id => document.getElementById(id);
+const nNodes = Object.values(D.graph.counts.nodes).reduce((a, b) => a + b, 0);
+const nEdges = Object.values(D.graph.counts.edges).reduce((a, b) => a + b, 0);
+const passed = D.checks.filter(c => c.passed).length;
+const best = D.rag.find(r => r.chunking === 'structure' && r.retriever === 'hybrid' && r.metadata_filter);
+const base = D.rag.find(r => r.chunking === 'fixed' && r.retriever === 'dense' && !r.metadata_filter);
+$('figs').innerHTML = [
+  [pct(base['hit@1']) + ' → ' + pct(best['hit@1']), 'RAG 검색 Hit@1'],
+  [pct(best['hit@3']), 'Hit@3 (최적 구성)'],
+  [D.silver.chunks.structure.chunks.toLocaleString(), 'Vector DB 청크'],
+  ['0건', '검색 결과의 개인정보 노출'],
+  [nNodes.toLocaleString() + ' / ' + nEdges.toLocaleString(), '그래프 노드 / 관계'],
+  [passed + ' / ' + D.checks.length, '자동 품질 검사 통과'],
+].map(([b, s]) => `<div class="fig"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+const name = r => `${r.chunking === 'structure' ? '구조 기반' : '고정 120자'} · ${{dense:'Dense',sparse:'BM25',hybrid:'Hybrid'}[r.retriever]}`;
+$('bars').innerHTML = D.rag.map(r => `<div class="row${r === best ? ' best' : ''}"><div class="lab">${esc(name(r))}<small>${r.metadata_filter ? '메타데이터 필터' : '필터 없음'}</small></div>
+<div class="track" title="Hit@1 ${pct(r['hit@1'])}, Hit@3 ${pct(r['hit@3'])}, MRR ${r['mrr@5']}"><div class="b3" style="width:${r['hit@3']*100}%"></div><div class="b1" style="width:${r['hit@1']*100}%"></div><em>${pct(r['hit@1'])} / ${pct(r['hit@3'])}</em></div></div>`).join('');
+$('demos').innerHTML = D.demos.map(d => `<div class="qa"><q>${esc(d.question)}</q>${esc(d.answer)}<br><code>${esc(d.citation)}</code></div>`).join('');
+$('miss').tBodies[0].innerHTML = D.misses.map(m => `<tr><td>${esc(m.question)}</td><td>${m.rank ? esc(m.rank) + '위' : '검색 제외(검수 큐)'}</td></tr>`).join('');
+
+$('career-t').tBodies[0].innerHTML = D.career.map(c => `<tr><td><b>${esc(c.jd)}</b></td><td>${esc(c.work)}</td><td>${esc(c.metric)}</td><td>${esc(c.proj)}</td></tr>`).join('');
+const s = D.silver, b = D.bronze;
+const steps = [
+  ['Bronze · 수집', [`원천 ${b.files}개 파일, 매니페스트(sha256·크기·적재 시각)`, `기간계 CSV ${b.by_source['기간계']} · 약관 PDF ${b.by_source['약관문서']} · OCR ${b.by_source['청구서류OCR']} · STT ${b.by_source['콜센터STT']}`, `중복 수신 ${b.duplicates}건 격리`]],
+  ['Silver · 파싱·정제', [`약관 PDF → 조항 ${s.terms_articles}개`, `OCR 신뢰도 80 미만 ${s.ocr_review}건 검수 큐, 청구번호 없는 서류 ${s.orphan_docs}건 격리`, `녹취 ${s.calls}건 → 화자 턴 ${s.turns.toLocaleString()}개, 청구·계약번호 추출`, `개인정보 마스킹 서류 ${s.pii_masked_docs}건 · 녹취 ${s.pii_masked_calls.toLocaleString()}건(고유식별정보·연락처·계좌·이름)`]],
+  ['Silver · 청킹', [`고정 120자: ${s.chunks.fixed.chunks.toLocaleString()}개`, `구조 기반(조항·서류·3턴): ${s.chunks.structure.chunks.toLocaleString()}개`, '청크마다 상품·청구·고객 메타데이터']],
+  ['Gold · 서빙', [`Qdrant 컬렉션 2개(256차원 임베딩)`, `고객·계약 데이터 마트 ${D.gold.mart_rows}명 × ${D.gold.mart_cols}개 속성(정형 + 서류·상담 파생)`, `Kùzu 그래프 노드 ${nNodes.toLocaleString()} · 관계 ${nEdges.toLocaleString()}`]],
+];
+$('flow').innerHTML = steps.map(([h, li]) => `<div class="step"><h3>${esc(h)}</h3><ul>${li.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+$('nodes').tBodies[0].innerHTML = D.schema.nodes.map(n => `<tr><td>${esc(n.label)}</td><td>${esc(D.graph.counts.nodes[n.label])}</td><td>${esc(n.source)}</td><td>${esc(n.use)}</td></tr>`).join('');
+$('ctx').textContent = D.graph.ctx;
+const tbl = rows => {
+  if (!rows.length) return '<p class="note">결과 없음</p>';
+  const cols = Object.keys(rows[0]);
+  return `<div class="scroll"><table class="stack"><thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${cols.map(c => `<td>${esc(Array.isArray(r[c]) ? r[c].join(', ') : typeof r[c] === 'number' ? r[c].toLocaleString() : r[c])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+};
+const det = D.graph.detect;
+$('queries').innerHTML = Object.entries(D.graph.queries).map(([k, q], i) => `<details${i < 1 ? ' open' : ''}><summary>${esc(k.replace(/_/g, ' · '))} <small>${esc(q.rows)}건 · ${esc(q.ms)}ms</small></summary>
+<p>${esc(q.purpose)}.${k.startsWith('심사_계좌') ? ` 주입한 공유 네트워크 ${det.injected_rings}개 구성원 ${det.ring_customers}명 중 ${det.flagged_customers}명 탐지, 오탐 ${det.false_positive_customers}명.` : ''}</p>
+${tbl(q.result)}<pre><code>${esc(q.cypher)}</code></pre></details>`).join('');
+
+const ci = D.silver.core_issues, cr = ci.current_status_rule;
+$('core').querySelector('tbody').innerHTML = [
+  ['계약 상태를 현재 값으로만 판정', '사고 후 만기된 계약을 보장 제외로 잘못 보고, 실효 후 부활한 계약의 실효 중 사고를 놓침', '계약 상태 이력과 사고일로 Point-in-Time 조인', `현재 상태 기준 오탐 ${cr.false_positive}건·미탐 ${cr.missed}건 → 사고일 기준 실효 중 사고 ${ci.lapse_accident}건 정확히 탐지`],
+  ['동일인 중복 고객번호', '한 사람이 두 사람으로 집계되고, 같은 계좌를 쓰는 동일인이 사기 네트워크로 오탐', '주민번호 가명키(HMAC)로 통합 고객번호 부여 후 주민번호 삭제', `${ci.duplicate_customer}명 통합, 공유 네트워크 오탐 0`],
+  ['중복 청구', '같은 사고가 두 번 학습·지급 대상이 됨', '고객·계약·담보·사고일·병원·금액 기준 중복 판정', `${ci.duplicate_claim}건 탐지`],
+  ['날짜 이상', '사고–접수 경과일 같은 특성이 음수가 되고, 보장 전 사고가 정상 청구로 학습됨', '접수일<사고일, 사고일<보장개시일 검사', `${ci.report_before_accident + ci.accident_before_start}건 탐지`],
+  ['레거시 코드 혼재', '같은 상태가 다른 값으로 집계됨', '코드 마스터로 표준 코드 변환, 미매핑 0건 검사', `${ci.legacy_code_converted}건 변환`],
+].map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+$('checks').innerHTML = D.checks.map(c => `<li><span class="${c.passed ? 'pass' : 'fail'}">${c.passed ? '통과' : '실패'}</span> ${esc(c.layer)} · ${esc(c.check)} <span class="note">${esc(typeof c.detail === 'object' ? JSON.stringify(c.detail) : c.detail)}</span></li>`).join('');
+$('opsh').textContent = `DataOps: 품질 검사 ${D.checks.length}개 중 ${passed}개 통과`;
+$('lin').tBodies[0].innerHTML = D.lineage.map(l => `<tr><td>${esc(l.from)}</td><td>${esc(l.transform)}</td><td>${esc(l.to)}</td></tr>`).join('');
+
+const svg = $('schema');
+const pos = {Customer:[.5,.5],Policy:[.78,.32],Product:[.95,.12],Coverage:[.92,.5],TermsArticle:[.92,.8],Agent:[.62,.08],Claim:[.5,.82],Hospital:[.25,.96],Account:[.12,.62],Phone:[.1,.32],Consultation:[.28,.14],Document:[.72,.96]};
+const draw = () => {
+  const W = svg.clientWidth, H = svg.clientHeight, pad = 46;
+  const xy = n => [pad + pos[n][0] * (W - 2 * pad), 22 + pos[n][1] * (H - 44)];
+  const css = getComputedStyle(svg);
+  let h = '';
+  for (const e of D.schema.edges) {
+    const [x1, y1] = xy(e.from), [x2, y2] = xy(e.to);
+    h += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--line)" stroke-width="2"><title>${esc(e.type + ': ' + e.meaning)}</title></line>`;
+  }
+  for (const n of Object.keys(pos)) {
+    const [x, y] = xy(n), w = n.length * 7.6 + 18;
+    h += `<g><rect x="${x - w/2}" y="${y - 14}" width="${w}" height="28" rx="14" fill="${n === 'Customer' ? '#1240e0' : 'var(--zone)'}" stroke="var(--co2)"/><text x="${x}" y="${y + 4.5}" text-anchor="middle" fill="${n === 'Customer' ? '#fff' : 'var(--ink)'}">${esc(n)}</text></g>`;
+  }
+  svg.innerHTML = h;
+};
+const ro = new ResizeObserver(draw); ro.observe(svg);
+}
+</script>
+</body>
+</html>

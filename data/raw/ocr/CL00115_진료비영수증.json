@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00115_진료비영수증.jpg",
+ "claim_id": "CL00115",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 93.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 장민준  연락처 010-8237-6661",
+   "Confidence": 90.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 2,357,868원  비급여 1,592,132원",
+   "Confidence": 97.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3,950,000원",
+   "Confidence": 96.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과  수납일 2022-11-22",
+   "Confidence": 91.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "장민준",
+   "Confidence": 93.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-11-20~2022-11-22",
+   "Confidence": 87.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "2357868",
+   "Confidence": 86.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1592132",
+   "Confidence": 90.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3950000",
+   "Confidence": 87.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 89.89
+  }
+ ]
+}

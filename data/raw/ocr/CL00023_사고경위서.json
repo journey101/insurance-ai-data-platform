@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00023_사고경위서.jpg",
+ "claim_id": "CL00023",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 98.07
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 오다은  연락처 010-4109-3001",
+   "Confidence": 95.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-05-08  장소 광주 일대",
+   "Confidence": 97.37
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 98.96
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 임시거주비",
+   "Confidence": 96.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "오다은",
+   "Confidence": 87.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-4109-3001",
+   "Confidence": 87.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-05-08",
+   "Confidence": 88.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "광주 일대",
+   "Confidence": 91.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "임시거주비",
+   "Confidence": 89.92
+  }
+ ]
+}

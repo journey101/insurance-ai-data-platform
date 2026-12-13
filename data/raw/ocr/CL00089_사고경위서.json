@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00089_사고경위서.jpg",
+ "claim_id": "CL00089",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 96.7
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 장다은  연락처 010-7242-7086",
+   "Confidence": 94.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2024-11-11  장소 제주 일대",
+   "Confidence": 94.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 신호 대기 중 후방 추돌",
+   "Confidence": 98.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 가족일상생활배상책임",
+   "Confidence": 94.99
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "장다은",
+   "Confidence": 94.88
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7242-7086",
+   "Confidence": 85.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2024-11-11",
+   "Confidence": 88.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 91.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "가족일상생활배상책임",
+   "Confidence": 87.69
+  }
+ ]
+}

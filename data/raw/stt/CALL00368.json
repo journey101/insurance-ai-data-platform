@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00368",
+ "call_date": "2025-11-21",
+ "customer_id": "CU0123",
+ "agent_channel": "콜센터",
+ "intent_label": "불만",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.07,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.891
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.64,
+    "end_time": 12.51,
+    "transcript": "네, 저는 홍서윤이고 연락처는 010-1417-9148입니다. 지급이 너무 늦어지고 있어요.",
+    "confidence": 0.952
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 12.73,
+    "end_time": 18.78,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.858
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 19.29,
+    "end_time": 21.53,
+    "transcript": "830114-2이요.",
+    "confidence": 0.896
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 21.75,
+    "end_time": 26.0,
+    "transcript": "청구번호 CL00249 건으로 확인됩니다. ",
+    "confidence": 0.824
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 26.89,
+    "end_time": 32.85,
+    "transcript": "불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다.",
+    "confidence": 0.877
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.3,
+    "end_time": 36.05,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.852
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 홍서윤이고 연락처는 010-1417-9148입니다. 지급이 너무 늦어지고 있어요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 830114-2이요. 청구번호 CL00249 건으로 확인됩니다.  불편을 드려 죄송합니다. 보상 담당자에게 오늘 중 회신하도록 요청하겠습니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00071_진료비영수증.jpg",
+ "claim_id": "CL00071",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료비 계산서·영수증",
+   "Confidence": 94.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "환자성명 김채원  연락처 010-1877-2659",
+   "Confidence": 95.73
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담금 283,667원  비급여 216,333원",
+   "Confidence": 98.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 500,000원",
+   "Confidence": 96.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원  수납일 2024-09-18",
+   "Confidence": 97.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "환자성명",
+   "Value": "김채원",
+   "Confidence": 96.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-08-09~2024-09-18",
+   "Confidence": 88.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "283667",
+   "Confidence": 86.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "216333",
+   "Confidence": 99.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "500000",
+   "Confidence": 93.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 93.69
+  }
+ ]
+}

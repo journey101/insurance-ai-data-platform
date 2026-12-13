@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00343",
+ "call_date": "2026-05-29",
+ "customer_id": "CU0054",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 4.59,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.942
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.5,
+    "end_time": 13.06,
+    "transcript": "네, 저는 홍지호이고 연락처는 010-4954-7658입니다. 치료비 청구했는데 언제 지급되나요?",
+    "confidence": 0.833
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 13.47,
+    "end_time": 19.41,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.878
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.36,
+    "end_time": 22.6,
+    "transcript": "900117-1이요.",
+    "confidence": 0.896
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.29,
+    "end_time": 27.01,
+    "transcript": "청구번호 CL00005 건으로 확인됩니다. ",
+    "confidence": 0.882
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.3,
+    "end_time": 33.15,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.888
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 33.41,
+    "end_time": 36.15,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.937
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 홍지호이고 연락처는 010-4954-7658입니다. 치료비 청구했는데 언제 지급되나요? 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 900117-1이요. 청구번호 CL00005 건으로 확인됩니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

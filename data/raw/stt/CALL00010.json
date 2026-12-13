@@ -1,0 +1,66 @@
+{
+ "jobName": "CALL00010",
+ "call_date": "2025-11-05",
+ "customer_id": "CU0060",
+ "agent_channel": "콜센터",
+ "intent_label": "보상문의",
+ "results": {
+  "language_code": "ko-KR",
+  "speaker_segments": [
+   {
+    "speaker_label": "spk_0",
+    "start_time": 0.0,
+    "end_time": 5.13,
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요?",
+    "confidence": 0.827
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 5.82,
+    "end_time": 13.91,
+    "transcript": "네, 저는 황지우이고 연락처는 010-1878-3485입니다. 지난주에 접수한 사고 보상 진행 상황이 궁금해서요.",
+    "confidence": 0.842
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 14.39,
+    "end_time": 20.43,
+    "transcript": "본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요.",
+    "confidence": 0.905
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 20.98,
+    "end_time": 23.05,
+    "transcript": "590716-1이요.",
+    "confidence": 0.968
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 23.85,
+    "end_time": 27.44,
+    "transcript": "청구번호 CL00189 건으로 확인됩니다. ",
+    "confidence": 0.867
+   },
+   {
+    "speaker_label": "spk_0",
+    "start_time": 27.79,
+    "end_time": 33.83,
+    "transcript": "확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다.",
+    "confidence": 0.853
+   },
+   {
+    "speaker_label": "spk_1",
+    "start_time": 34.04,
+    "end_time": 36.52,
+    "transcript": "네 알겠습니다. 감사합니다.",
+    "confidence": 0.924
+   }
+  ],
+  "transcripts": [
+   {
+    "transcript": "안녕하세요, 고객센터 상담원입니다. 무엇을 도와드릴까요? 네, 저는 황지우이고 연락처는 010-1878-3485입니다. 지난주에 접수한 사고 보상 진행 상황이 궁금해서요. 본인 확인을 위해 주민등록번호 앞자리와 뒷자리 첫 번호를 말씀해 주세요. 590716-1이요. 청구번호 CL00189 건으로 확인됩니다.  확인해 보니 현재 손해사정 단계이며 서류 검토 후 7일 이내 지급 예정입니다. 네 알겠습니다. 감사합니다."
+   }
+  ]
+ }
+}

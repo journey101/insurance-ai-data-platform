@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00046_사고경위서.jpg",
+ "claim_id": "CL00046",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 90.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 김건우  연락처 010-7626-7843",
+   "Confidence": 94.23
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-06-25  장소 서울 일대",
+   "Confidence": 92.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 배관 누수로 아랫집 천장 손상",
+   "Confidence": 99.07
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 94.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "김건우",
+   "Confidence": 94.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-7626-7843",
+   "Confidence": 92.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-06-25",
+   "Confidence": 87.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "서울 일대",
+   "Confidence": 96.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 96.06
+  }
+ ]
+}

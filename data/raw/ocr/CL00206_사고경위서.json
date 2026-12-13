@@ -1,0 +1,65 @@
+{
+ "DocumentMetadata": {
+  "Pages": 1
+ },
+ "source_file": "CL00206_사고경위서.jpg",
+ "claim_id": "CL00206",
+ "doc_type": "사고경위서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "사고경위서",
+   "Confidence": 91.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "신고인 한채원  연락처 010-9221-5465",
+   "Confidence": 99.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "사고일시 2022-04-03  장소 제주 일대",
+   "Confidence": 95.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "경위: 주방 화재로 그을음 피해",
+   "Confidence": 95.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "피해 담보: 자기차량손해",
+   "Confidence": 99.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "신고인",
+   "Value": "한채원",
+   "Confidence": 91.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "연락처",
+   "Value": "010-9221-5465",
+   "Confidence": 93.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고일시",
+   "Value": "2022-04-03",
+   "Confidence": 96.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "사고장소",
+   "Value": "제주 일대",
+   "Confidence": 89.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "피해내용",
+   "Value": "자기차량손해",
+   "Confidence": 88.77
+  }
+ ]
+}
