@@ -207,11 +207,13 @@
 ```bash
 git clone https://github.com/journey101/insurance-ai-data-platform.git
 cd insurance-ai-data-platform
-python -m http.server 8000      # macOS는 python3
+python -m http.server 8000 --bind 127.0.0.1      # macOS는 python3
 ```
 
-- 사례 검색: http://localhost:8000/search.html
-- 대시보드: http://localhost:8000/
+서버가 뜨면 브라우저 주소창에 아래 주소를 직접 입력합니다. 터미널에 `http://[::]:8000/`처럼 표시되는 주소는 서버가 받는 주소라서 브라우저에서 열리지 않습니다.
+
+- 사례 검색: http://127.0.0.1:8000/search.html
+- 대시보드: http://127.0.0.1:8000/
 - 종료: 터미널에서 `Ctrl + C`
 - 웹 서버 없이 `search.html`, `index.html` 파일을 브라우저로 직접 열어도 동작합니다.
 
@@ -269,7 +271,7 @@ KR_FONT_PATH=/path/to/NanumGothic.ttf ./run_all.sh
 ```bash
 cp reports/dashboard.html index.html
 cp reports/search.html search.html
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1    # http://127.0.0.1:8000/search.html
 ```
 
 ### 코드 구성
