@@ -31,6 +31,10 @@ select,.btn{font:15px Inter,"Noto Sans KR",sans-serif;padding:10px 12px;border:1
 .chip{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--zone);color:var(--ink);cursor:pointer}
 .hit{border-top:1px solid var(--line);padding:12px 0}
 .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--mute);margin-bottom:4px}
+.rules{margin:4px 0 10px;padding-left:18px}
+.rules li{margin:2px 0}
+.grp{margin-top:14px;font-size:14px;font-weight:600}
+.more{font-size:13px;color:var(--mute);padding:6px 0 0}
 .tag{font-size:12px;font-weight:600;padding:1px 7px;border-radius:3px;background:var(--zone);color:var(--co2)}
 mark{background:color-mix(in srgb,var(--co2) 22%,transparent);color:inherit;border-radius:2px}
 .card{border:1px solid var(--line);border-radius:6px;padding:16px;margin-top:10px}
@@ -66,12 +70,17 @@ ul{margin:4px 0;padding-left:18px;font-size:14px}
 <main class="band"><div class="wrap">
 <section id="p-doc" role="tabpanel" aria-labelledby="t-doc">
 <h2>약관·청구서류·상담 녹취 검색</h2>
-<p class="note">구조 기반 청크 1,623개(약관 조항·서류 1건·상담 3턴) 대상 BM25(문자 bigram) 검색. 질문에 청구번호(CL00000) 포함 시 청구번호 메타데이터 필터 자동 적용. 웹 버전은 임베딩 검색 미포함.</p>
+<p class="note">구조 기반 청크 1,623개(약관 조항·서류 1건·상담 3턴) 대상 BM25(문자 bigram) 검색. 서버 없이 브라우저에서 바로 시연하도록 BM25만 넣은 경량 버전이며, 목표 지표는 파이프라인의 Hybrid(Dense(LSA)+BM25, RRF) 검색 기준입니다.</p>
+<ul class="note rules">
+<li><b>메타데이터 필터</b>: 질문에 청구번호(CL00000)가 있으면 해당 청구로 제한. 약관은 상담·심사 중인 계약의 상품으로 제한(예시 질문은 계약 상품이 함께 선택됨)</li>
+<li><b>질의 정규화</b>: 의문형 어미(되나요·있나요·한가요 등)를 검색어에서 제외해 인사말·맺음말과의 우연한 일치를 줄임</li>
+<li><b>관련도 컷오프·출처별 묶음</b>: 1위 점수의 30% 미만은 숨기고, 출처별 상위 3건만 표시(나머지는 건수로 표시)</li>
+</ul>
 <p class="kpis" id="kpi-doc"></p>
 <form id="f-doc">
 <input type="search" id="q" placeholder="예: 음주운전 사고도 자차 보상이 되나요?" aria-label="질문">
 <select id="src" aria-label="출처"><option value="">전체 출처</option><option value="terms">약관</option><option value="ocr">청구서류(OCR)</option><option value="stt">상담 녹취(STT)</option></select>
-<select id="prd" aria-label="상품"><option value="">전체 상품</option></select>
+<select id="prd" aria-label="상담 중 계약 상품"><option value="">계약 상품 미지정</option></select>
 <button class="btn">검색</button>
 </form>
 <div class="chips" id="qchips"></div>
@@ -111,13 +120,17 @@ $('t-claim').onclick = () => tab('claim');
 
 // BM25 (문자 bigram, 공백 제거) — 파이프라인 평가와 같은 토큰화
 const toks = t => { t = t.replace(/\s+/g, ''); const o = []; for (let i = 0; i < t.length - 1; i++) o.push(t.slice(i, i + 2)); return o; };
+// 질의 정규화: 문장부호와 의문형 어미 제거 (문서 쪽 토큰화는 그대로)
+const ENDINGS = /(되나요|있나요|없나요|한가요|인가요|하나요|나요|까요|가요|어요|아요|해요|세요|는지|은지|요)$/;
+const normQ = q => q.replace(/[?？!.,]/g, ' ').split(/\s+/).map(w => w.replace(ENDINGS, '')).join(' ');
+const REL_CUT = 0.3, PER_SRC = 3;
 const docs = D.chunks.map(c => { const tf = new Map(); const tk = toks(c[4]); for (const w of tk) tf.set(w, (tf.get(w) || 0) + 1); return {tf, len: tk.length}; });
 const N = docs.length, avgdl = docs.reduce((a, d) => a + d.len, 0) / N;
 const df = new Map(); for (const d of docs) for (const w of d.tf.keys()) df.set(w, (df.get(w) || 0) + 1);
 const idf = w => { const n = df.get(w) || 0; return Math.log((N - n + 0.5) / (n + 0.5) + 1); };
 const K1 = 1.5, B = 0.75;
 function search(q, src, prd) {
-  const qt = [...new Set(toks(q))];
+  const qt = [...new Set(toks(normQ(q)))];
   const m = q.toUpperCase().match(/CL\d{5}/);
   const claimF = m ? m[0] : null;
   const scored = [];
@@ -130,10 +143,12 @@ function search(q, src, prd) {
     if (s > 0) scored.push([s, i]);
   });
   scored.sort((a, b) => b[0] - a[0]);
-  return {claimF, hits: scored.slice(0, 8)};
+  const top = scored.length ? scored[0][0] : 0;
+  const kept = scored.filter(x => x[0] >= top * REL_CUT);
+  return {claimF, hits: kept, cut: scored.length - kept.length};
 }
 function highlight(text, q) {
-  const qt = new Set(toks(q)); let out = '';
+  const qt = new Set(toks(normQ(q))); let out = '';
   const chars = [...text];
   for (let i = 0; i < chars.length; i++) {
     let j = i; while (j + 1 < chars.length && qt.has(chars[j] + chars[j + 1])) j++;
@@ -142,17 +157,23 @@ function highlight(text, q) {
   return out;
 }
 for (const [k, v] of Object.entries(D.products)) $('prd').insertAdjacentHTML('beforeend', `<option value="${esc(k)}">${esc(v)}</option>`);
-$('qchips').innerHTML = D.examples.questions.map(q => `<button class="chip" type="button">${esc(q)}</button>`).join('');
-$('qchips').onclick = e => { if (e.target.matches('.chip')) { $('q').value = e.target.textContent; runDoc(); } };
+$('qchips').innerHTML = D.examples.questions.map((x, i) => `<button class="chip" type="button" data-i="${i}">${esc(x.q)}${x.product ? ` <small>· ${esc(D.products[x.product])} 계약</small>` : ''}</button>`).join('');
+const pick = i => { const x = D.examples.questions[i]; $('q').value = x.q; $('prd').value = x.product; runDoc(); };
+$('qchips').onclick = e => { const b = e.target.closest('.chip'); if (b) pick(+b.dataset.i); };
 function runDoc() {
   const q = $('q').value.trim(); if (!q) return;
-  const {claimF, hits} = search(q, $('src').value, $('prd').value);
-  $('docinfo').textContent = `${hits.length ? '상위 ' + hits.length + '건' : '결과 없음'}${claimF ? ` · 메타데이터 필터: 청구번호 ${claimF}` : ''}`;
-  $('hits').innerHTML = hits.map(([s, i], r) => {
-    const c = D.chunks[i];
+  const prd = $('prd').value;
+  const {claimF, hits, cut} = search(q, $('src').value, prd);
+  const groups = [];
+  for (const h of hits) { const src = D.chunks[h[1]][1]; let g = groups.find(g => g.src === src); if (!g) groups.push(g = {src, items: []}); g.items.push(h); }
+  const filt = [claimF ? `청구번호 ${claimF}` : '', prd ? `계약 상품 ${D.products[prd]}(약관)` : ''].filter(Boolean).join(', ');
+  $('docinfo').textContent = hits.length ? `관련 결과 ${hits.length}건${cut ? ` · 관련도 낮은 ${cut}건 숨김` : ''}${filt ? ` · 메타데이터 필터: ${filt}` : ''}` : '결과 없음';
+  let rank = 0;
+  $('hits').innerHTML = groups.map(g => `<div class="grp">${SRC[g.src]} ${g.items.length}건</div>` + g.items.slice(0, $('src').value ? 10 : PER_SRC).map(([s, i]) => {
+    const c = D.chunks[i]; rank++;
     const claim = c[3] ? ` · <a href="#" data-claim="${esc(c[3])}">청구 ${esc(c[3])} 조회</a>` : '';
-    return `<div class="hit"><div class="meta"><span class="tag">${SRC[c[1]]}</span><span>${r + 1}위 · 점수 ${s.toFixed(2)}</span>${c[2] ? `<span>${esc(D.products[c[2]])}</span>` : ''}<span>${esc(c[0])}${claim}</span></div><div>${highlight(c[4], q)}</div></div>`;
-  }).join('');
+    return `<div class="hit"><div class="meta"><span class="tag">${SRC[c[1]]}</span><span>점수 ${s.toFixed(2)}</span>${c[2] ? `<span>${esc(D.products[c[2]])}</span>` : ''}<span>${esc(c[0])}${claim}</span></div><div>${highlight(c[4], q)}</div></div>`;
+  }).join('') + (g.items.length > ($('src').value ? 10 : PER_SRC) ? `<div class="more">같은 출처 ${g.items.length - ($('src').value ? 10 : PER_SRC)}건 더${$('src').value ? '' : ' (출처를 선택하면 더 보기)'}</div>` : '')).join('');
 }
 $('f-doc').onsubmit = e => { e.preventDefault(); runDoc(); };
 $('hits').onclick = e => { const a = e.target.closest('[data-claim]'); if (a) { e.preventDefault(); $('cid').value = a.dataset.claim; tab('claim'); showClaim(); } };
@@ -200,14 +221,14 @@ $('kpi-doc').innerHTML = chip('Hit@1', pc(K.project2.baseline['hit@1']), pc(K.pr
   + chip('Hit@3', pc(K.project2.baseline['hit@3']), pc(K.project2.pipeline['hit@3']))
   + chip('타 상품 약관 혼입', pc(K.project2.baseline.wrong_product_top3), pc(K.project2.pipeline.wrong_product_top3))
   + `<span class="kpi">개인정보 노출 <b>${K.project2.pipeline.pii_in_context}건</b></span>`
-  + '<span class="note" style="align-self:center">평가 기준: 파이프라인의 Hybrid 검색 (이 페이지는 BM25만 사용)</span>';
+  + '<span class="note" style="align-self:center">평가 기준: 파이프라인 Hybrid 검색, 질문 63개. 타 상품 약관 혼입 0%는 상담 중 계약의 상품 코드로 약관 범위를 제한한 결과</span>';
 const r0 = K.project1.review_baseline, r1 = K.project1.review_pipeline;
 $('kpi-claim').innerHTML = chip('수동심사 대상 재현율', pc(r0.recall), pc(r1.recall))
   + chip('수동심사 대상 정밀도', pc(r0.precision), pc(r1.precision))
   + chip('보험사기 의심 탐지 정밀도', pc(K.project3.ring_baseline.precision), pc(K.project3.ring_pipeline.precision));
 
 // 첫 화면 예시
-$('q').value = D.examples.questions[0]; runDoc();
+pick(0);
 $('cid').value = D.examples.claims[1].id; showClaim();
 </script>
 </body>

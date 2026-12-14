@@ -63,9 +63,13 @@ for k in S["claims"].itertuples():
 base_fp = next(i for i, v in claims.items() if v["baseline_excluded"] and not v["excluded"])
 ring_claim = next(i for i, v in claims.items() if v["customer"] in cases["rings"][0])
 examples = {
-    "questions": ["음주운전 사고도 자차 보상이 되나요?", "실손 청구할 때 진단서가 꼭 필요한가요?",
-                  "화재로 집에 못 살게 되면 숙박비를 받을 수 있나요?", "청구 CL00005의 진단 병명과 질병분류코드는?",
-                  "보험금 지급이 늦어진다는 불만 상담 사례", "아랫집에 누수 피해를 줬을 때 보상되나요?"],
+    # product: 상담·심사 중인 계약의 상품 코드(질문 밖의 업무 컨텍스트, README의 메타데이터 필터 가정과 동일)
+    "questions": [{"q": "음주운전 사고도 자차 보상이 되나요?", "product": "P-AUTO"},
+                  {"q": "실손 청구할 때 진단서가 꼭 필요한가요?", "product": "P-HLTH"},
+                  {"q": "화재로 집에 못 살게 되면 숙박비를 받을 수 있나요?", "product": "P-HOME"},
+                  {"q": "청구 CL00005의 진단 병명과 질병분류코드는?", "product": ""},
+                  {"q": "보험금 지급이 늦어진다는 불만 상담 사례", "product": ""},
+                  {"q": "아랫집에 누수 피해를 줬을 때 보상되나요?", "product": "P-HOME"}],
     "claims": [
         {"id": "CL00004", "label": "정상 청구"},
         {"id": cases["lapse_accident"][0], "label": "실효 기간 중 사고"},
