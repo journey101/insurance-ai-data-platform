@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0011_CL00057_진단서",
+ "claim_id": "CL00057",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 56.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 65.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2074-11-28",
+   "Confidence": 57.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2074-11-28",
+   "Confidence": 62.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 76.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 60.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 80.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2074-11-28",
+   "Confidence": 79.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2074-11-28",
+   "Confidence": 74.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 61.23
+  }
+ ]
+}

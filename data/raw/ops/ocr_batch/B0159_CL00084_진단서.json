@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0159_CL00084_진단서",
+ "claim_id": "CL00084",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 63.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.O",
+   "Confidence": 62.01
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2071-08-05",
+   "Confidence": 57.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2071-09-14",
+   "Confidence": 64.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 77.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 65.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.O",
+   "Confidence": 61.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2071-08-05",
+   "Confidence": 66.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2071-09-14",
+   "Confidence": 73.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 73.31
+  }
+ ]
+}

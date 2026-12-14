@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0025_CL00200_진단서",
+ "claim_id": "CL00200",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염",
+   "Confidence": 91.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 J06.9",
+   "Confidence": 93.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-09-25",
+   "Confidence": 95.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-09-25",
+   "Confidence": 96.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 95.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 97.33
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 89.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-09-25",
+   "Confidence": 98.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-09-25",
+   "Confidence": 96.9
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 97.65
+  }
+ ]
+}

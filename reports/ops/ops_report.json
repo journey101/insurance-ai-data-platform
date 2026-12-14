@@ -1,0 +1,218 @@
+{
+ "terms_pit": {
+  "chunks": 52,
+  "versions": [
+   "P-AUTO 20210101",
+   "P-AUTO 20240401",
+   "P-HLTH 20210101",
+   "P-HLTH 20240401",
+   "P-HOME 20210101",
+   "P-HOME 20240401"
+  ],
+  "doc_types": {
+   "보통약관": 42,
+   "특별약관": 6,
+   "별표": 4
+  },
+  "revised_articles": 6,
+  "eval_questions": 49,
+  "baseline": {
+   "hit1": 0.449,
+   "hit3": 0.837,
+   "hit1_revised": 0.5,
+   "wrong_version_top3": 1.0,
+   "unsubscribed_rider_top3": 0.347,
+   "n": 49,
+   "by_case": {
+    "가입 특약": 0.667,
+    "개정 조항": 0.5,
+    "미개정 조항": 0.2,
+    "별표": 0.75
+   }
+  },
+  "pit": {
+   "hit1": 0.857,
+   "hit3": 0.959,
+   "hit1_revised": 1.0,
+   "wrong_version_top3": 0.0,
+   "unsubscribed_rider_top3": 0.0,
+   "n": 49,
+   "by_case": {
+    "가입 특약": 0.833,
+    "개정 조항": 1.0,
+    "미개정 조항": 0.667,
+    "별표": 0.75
+   }
+  },
+  "examples": [
+   {
+    "question": "자차 사고 나면 자기부담금은 얼마를 내나요?",
+    "contract_date": "2025-07-11",
+    "baseline_top1": "보통약관|제20조(자기차량손해) (시행 20210101)",
+    "pit_top1": "보통약관|제20조(자기차량손해) (시행 20240401)",
+    "baseline_text": "회사는 피보험자동차에 직접적으로 생긴 손해를 보험가입금액 한도 내에서 보상합니다. 다만 보험증권에 기재된 자기부담금을 공제한 금액을 지급합니다.",
+    "pit_text": "회사는 피보험자동차에 직접적으로 생긴 손해를 보험가입금액 한도 내에서 보상합니다. 다만 손해액의 20%를자기부담금으로 하되 최저 20만원, 최고 50만원을 공제한 금액을 지급합니다."
+   },
+   {
+    "question": "긴급출동은 1년에 몇 번까지 무료인가요?",
+    "contract_date": "2022-03-05",
+    "baseline_top1": "보통약관|제42조(긴급출동서비스) (시행 20240401)",
+    "pit_top1": "보통약관|제42조(긴급출동서비스) (시행 20210101)",
+    "baseline_text": "회사는 피보험자동차가 운행 중 고장으로 운행이 불가능한 경우 긴급견인, 배터리 충전, 비상급유, 타이어 교체서비스를 연 5회 한도로 제공합니다. 긴급견인은 40km까지 무료로 합니다.",
+    "pit_text": "회사는 피보험자동차가 운행 중 고장으로 운행이 불가능한 경우 긴급견인, 배터리 충전, 비상급유, 타이어 교체서비스를 연 6회 한도로 제공합니다."
+   },
+   {
+    "question": "다쳐서 입원하면 자기부담금은 몇 퍼센트인가요?",
+    "contract_date": "2024-12-02",
+    "baseline_top1": "보통약관|제3조(상해입원의료비) (시행 20210101)",
+    "pit_top1": "보통약관|제3조(상해입원의료비) (시행 20240401)",
+    "baseline_text": "회사는 피보험자가 상해로 병원에 입원하여 치료를 받은 경우 입원실료, 입원제비용, 수술비를 합한 금액에서 자기부담금 20%를 공제한 금액을 보상합니다.",
+    "pit_text": "회사는 피보험자가 상해로 병원에 입원하여 치료를 받은 경우 입원실료, 입원제비용, 수술비를 합한 금액에서 급여 의료비는 20%, 비급여 의료비는 30%를 자기부담금으로 공제한 금액을 보상합니다."
+   },
+   {
+    "question": "통원 치료비는 한 번에 얼마까지 나오나요?",
+    "contract_date": "2025-07-11",
+    "baseline_top1": "보통약관|제4조(질병통원의료비) (시행 20210101)",
+    "pit_top1": "보통약관|제4조(질병통원의료비) (시행 20240401)",
+    "baseline_text": "회사는 피보험자가 질병으로 병원에 통원하여 치료를 받은 경우 방문 1회당 공제금액을 차감한 금액을 통원 1회당 20만원 한도로 보상합니다.",
+    "pit_text": "회사는 피보험자가 질병으로 병원에 통원하여 치료를 받은 경우 방문 1회당 공제금액을 차감한 금액을 보상합니다. 급여는 통원 1회당 20만원, 비급여는 통원 1회당 20만원과 연간 100회를 한도로 합니다."
+   }
+  ],
+  "checks": {
+   "시행 기간 겹침 없음": true,
+   "모든 청크에 시행일·문서 구분 메타데이터": true,
+   "특별약관 청크에 특약명": true
+  }
+ },
+ "ocr_field_validation": {
+  "docs": 400,
+  "fields": 2000,
+  "injected_errors": 57,
+  "confident_errors": 32,
+  "rules": [
+   "핵심 필드(KCD·날짜) 신뢰도 90 미만 검수, 기타 80. 금액은 합계 규칙 통과 + 신뢰도 80 이상이면 자동",
+   "합계 = 급여 본인부담 + 비급여",
+   "KCD 형식(^[A-Z]\\d{2}(\\.\\d)?$)·코드 마스터 존재",
+   "발병일 ≤ 진단일, 미래 날짜 없음"
+  ],
+  "baseline": {
+   "review_fields": 115,
+   "review_field_rate": 0.058,
+   "errors_caught": 25,
+   "error_recall": 0.439,
+   "silent_errors": 32,
+   "silent_confident_errors": 32,
+   "silent_total_amount_diff_krw": 3265000,
+   "docs_without_review": 0.943,
+   "review_precision": 0.217
+  },
+  "field_validation": {
+   "review_fields": 225,
+   "review_field_rate": 0.113,
+   "errors_caught": 57,
+   "error_recall": 1.0,
+   "silent_errors": 0,
+   "silent_confident_errors": 0,
+   "silent_total_amount_diff_krw": 0,
+   "docs_without_review": 0.777,
+   "review_precision": 0.253
+  },
+  "review_reasons": {
+   "신뢰도 N < N": 101,
+   "발병일 > 진단일 또는 미래 날짜": 34,
+   "합계 일치, 금액 신뢰도 N < N": 12,
+   "합계 ≠ 급여 + 비급여": 66,
+   "KCD 형식·코드 마스터 불일치": 12
+  },
+  "review_queue_sample": [
+   {
+    "doc_id": "B0001_CL00227_진단서",
+    "field": "발병일",
+    "reason": "신뢰도 81 < 90"
+   },
+   {
+    "doc_id": "B0003_CL00207_진단서",
+    "field": "발병일",
+    "reason": "신뢰도 82 < 90"
+   },
+   {
+    "doc_id": "B0011_CL00057_진단서",
+    "field": "병명",
+    "reason": "신뢰도 61 < 80"
+   },
+   {
+    "doc_id": "B0011_CL00057_진단서",
+    "field": "질병분류코드",
+    "reason": "신뢰도 80 < 90"
+   },
+   {
+    "doc_id": "B0011_CL00057_진단서",
+    "field": "발병일",
+    "reason": "발병일 > 진단일 또는 미래 날짜"
+   },
+   {
+    "doc_id": "B0011_CL00057_진단서",
+    "field": "진단일",
+    "reason": "발병일 > 진단일 또는 미래 날짜"
+   },
+   {
+    "doc_id": "B0011_CL00057_진단서",
+    "field": "의료기관",
+    "reason": "신뢰도 61 < 80"
+   },
+   {
+    "doc_id": "B0016_CL00135_진료비영수증",
+    "field": "진료기간",
+    "reason": "신뢰도 64 < 80"
+   },
+   {
+    "doc_id": "B0016_CL00135_진료비영수증",
+    "field": "급여 본인부담",
+    "reason": "합계 일치, 금액 신뢰도 65 < 80"
+   },
+   {
+    "doc_id": "B0016_CL00135_진료비영수증",
+    "field": "비급여",
+    "reason": "합계 일치, 금액 신뢰도 79 < 80"
+   }
+  ]
+ },
+ "incremental_index": {
+  "day1_chunks": 400,
+  "day2_chunks": 394,
+  "diff": {
+   "added": 0,
+   "changed": 43,
+   "removed": 6,
+   "reembedded": 43
+  },
+  "reembed_full": 394,
+  "reembed_incremental": 43,
+  "reembed_saving": 0.891,
+  "sec_incremental": 0.05,
+  "sec_full": 0.41,
+  "index_source_consistent": true,
+  "same_topk_as_full_rebuild": true,
+  "probe_queries": 23,
+  "model_version_guard": true,
+  "embedder_registry": {
+   "production": "lsa256-d7fcca84bb",
+   "versions": [
+    {
+     "version": "lsa256-d7fcca84bb",
+     "method": "char_wb 2-4 TF-IDF + SVD 256d",
+     "fit_corpus_sha256": "ce63a5e770e82c78b59dc3a9e75e97cbc6420f6036695221c494726ae398f4ee",
+     "fit_chunks": 400,
+     "status": "production"
+    },
+    {
+     "version": "lsa256-a9a9315692",
+     "method": "char_wb 2-4 TF-IDF + SVD 128d",
+     "fit_chunks": 394,
+     "status": "candidate(전체 재색인 후 품질 게이트 통과 시 전환)"
+    }
+   ]
+  }
+ },
+ "sec": 2.5
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0195_CL00240_진단서",
+ "claim_id": "CL00240",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 95.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.0",
+   "Confidence": 96.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-10-23",
+   "Confidence": 90.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-10-25",
+   "Confidence": 93.9
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 92.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 98.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 96.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-10-23",
+   "Confidence": 99.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-10-25",
+   "Confidence": 96.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 98.86
+  }
+ ]
+}

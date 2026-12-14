@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0089_CL00127_진단서",
+ "claim_id": "CL00127",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌",
+   "Confidence": 92.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S13.4",
+   "Confidence": 98.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-09-19",
+   "Confidence": 97.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-10-04",
+   "Confidence": 90.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 94.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 98.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 96.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-09-19",
+   "Confidence": 98.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-10-04",
+   "Confidence": 99.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 96.02
+  }
+ ]
+}

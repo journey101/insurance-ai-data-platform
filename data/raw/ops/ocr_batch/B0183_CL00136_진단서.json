@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0183_CL00136_진단서",
+ "claim_id": "CL00136",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염",
+   "Confidence": 92.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 JO6.9",
+   "Confidence": 90.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2025-01-19",
+   "Confidence": 99.47
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2025-02-03",
+   "Confidence": 91.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 94.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 98.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "JO6.9",
+   "Confidence": 98.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2025-01-19",
+   "Confidence": 95.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2025-02-03",
+   "Confidence": 94.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 97.55
+  }
+ ]
+}

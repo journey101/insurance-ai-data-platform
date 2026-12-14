@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0126_CL00022_진료비영수증",
+ "claim_id": "CL00022",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2024-07-01~2024-07-01",
+   "Confidence": 92.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 932390",
+   "Confidence": 90.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 1427610",
+   "Confidence": 97.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2360000",
+   "Confidence": 98.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 93.87
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-07-01~2024-07-01",
+   "Confidence": 95.99
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "932390",
+   "Confidence": 96.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1427610",
+   "Confidence": 97.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2360000",
+   "Confidence": 99.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 95.95
+  }
+ ]
+}

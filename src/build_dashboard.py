@@ -5,7 +5,9 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 R = lambda n: json.load(open(os.path.join(ROOT, "reports", n), encoding="utf-8"))
 p, r, g, gs, k = R("pipeline_report.json"), R("rag_eval.json"), R("graph_report.json"), R("graph_schema.json"), R("kpi.json")
 pct = lambda x: f"{x * 100:.1f}%"
-k1, k2, k3, ko = k["project1"], k["project2"], k["project3"], k["dataops"]
+k1, k2, k3, k4, ko = k["project1"], k["project2"], k["project3"], k["project4"], k["dataops"]
+ops, gate = R("ops/ops_report.json"), R("ops/quality_gate.json")
+t4, o4, i4 = k4["terms"], k4["ocr"], k4["index"]
 
 data = {
     "bronze": p["bronze"], "silver": {k: v for k, v in p["silver"].items()}, "gold": {"vector": p["gold"]["vector"], "mart_rows": p["gold"]["mart_rows"], "mart_cols": p["gold"]["mart_cols"]},
@@ -17,6 +19,7 @@ data = {
     "graph": {"counts": g["counts"], "detect": g["fraud_detection_eval"], "ctx": g["graphrag_context"], "claim": g["sample_claim"],
               "queries": {k: {"purpose": v["purpose"], "cypher": v["cypher"], "rows": v["rows"], "ms": v["ms"], "result": v["result"][:6]} for k, v in g["queries"].items()}},
     "schema": gs,
+    "p4": {"terms": ops["terms_pit"], "ocr": ops["ocr_field_validation"], "index": {k: v for k, v in ops["incremental_index"].items()}, "gate": gate},
     "kpi": [
         {"p": "1. 기간계 정합성", "m": "수동심사 대상 재현율", "t": "100%", "b": pct(k1['review_baseline']['recall']), "a": pct(k1['review_pipeline']['recall']), "n": f"정답 수동심사 대상({k1['gold_review']}건) 중 탐지 비율. TP ÷ (TP + FN). 놓친 건은 오지급 위험"},
         {"p": "", "m": "수동심사 대상 정밀도", "t": "100%", "b": pct(k1['review_baseline']['precision']), "a": pct(k1['review_pipeline']['precision']), "n": "수동심사로 분류한 청구 중 실제 대상 비율. TP ÷ (TP + FP). 낮으면 불필요 심사 증가"},
@@ -29,12 +32,17 @@ data = {
         {"p": "3. Graph DB", "m": "보험사기 의심 네트워크 탐지 정밀도", "t": "100%", "b": pct(k3['ring_baseline']['precision']), "a": pct(k3['ring_pipeline']['precision']), "n": f"탐지 고객 중 정답 네트워크 구성원 비율. 기준선은 동일인 {k3['ring_baseline']['false_positive']}명 오탐"},
         {"p": "", "m": "탐지 재현율", "t": "100%", "b": pct(k3['ring_baseline']['recall']), "a": pct(k3['ring_pipeline']['recall']), "n": f"정답 네트워크 구성원({k3['ring_pipeline']['true_positive']}명) 중 탐지 비율"},
         {"p": "", "m": "업무 질의 응답시간 p95", "t": "100ms 이내", "b": "-", "a": "20ms 이내", "n": "심사·보상·영업 질의 7개를 각 20회 실행한 응답시간의 95번째 백분위수"},
+        {"p": "4. AI 데이터 운영", "m": "계약 시점 약관 근거 Hit@1", "t": "80%", "b": pct(t4['baseline']['hit1']), "a": pct(t4['pit']['hit1']), "n": f"상위 1건이 정답 조항이면서 계약일에 시행 중인 버전인 질문 비율. 평가 질문 {t4['n_questions']}개(개정 조항은 개정 전·후 계약으로 각각 질문)"},
+        {"p": "", "m": "다른 시행 버전 혼입률 / 미가입 특약 혼입률", "t": "0% / 0%", "b": f"{pct(t4['baseline']['wrong_version_top3'])} / {pct(t4['baseline']['unsubscribed_rider_top3'])}", "a": f"{pct(t4['pit']['wrong_version_top3'])} / {pct(t4['pit']['unsubscribed_rider_top3'])}", "n": "상위 3건에 계약일 기준 시행 버전이 아닌 약관, 또는 계약에 없는 특별약관이 포함된 질문 비율"},
+        {"p": "", "m": "OCR 오인식 자동 처리 통과", "t": "0건", "b": f"{o4['baseline']['silent_errors']}건", "a": f"{o4['field_validation']['silent_errors']}건", "n": f"주입한 필드 오인식 {o4['injected_errors']}건 중 검수 없이 자동 처리로 넘어간 건수. 서류 {o4['docs']}건·필드 {o4['fields']:,}개"},
+        {"p": "", "m": "변경분 재임베딩 건수", "t": "변경분만", "b": f"{i4['reembed_full']}건(전체)", "a": f"{i4['reembed_incremental']}건", "n": f"내용 해시 비교로 변경 {i4['diff']['changed']}·삭제 {i4['diff']['removed']}건만 반영. 전체 재색인과 검색 결과 동일({i4['probe_queries']}개 질의)"},
+        {"p": "", "m": "품질 미달 설정 배포 차단", "t": "전부 차단", "b": "-", "a": f"후보 {k4['gate']['candidates']}개 중 {k4['gate']['blocked']}개 차단", "n": "기준(Hit@1 80% 이상, 버전·특약 혼입 0%, 오인식 자동 통과 0건, 운영 대비 Hit@1 하락 2%p 이내) 미달 설정은 배포 차단"},
         {"p": "DataOps", "m": "품질 검사 통과율", "t": "100%", "b": "-", "a": f"100% ({ko['checks_passed']}/{ko['checks']})", "n": "통과 검사 수 ÷ 전체 검사 수. 파이프라인 24개 + 그래프 적재 29개"},
     ],
     "tasks": [
-        {"task": "실손 24시간 즉시 지급: 35개 검증 규칙 통과 시 자동 지급, 고객에게 불리한 판정은 심사자 재검토", "src": "아시아투데이 2026.10", "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261007010001842", "de": "검증 규칙 입력값(사고 시점 계약 상태, 동일인, 중복 청구) 정합성 확보", "jd": "기간계 적재 파이프라인, 심사·보상 마트", "proj": "1"},
-        {"task": "약관 PDF의 조·항·목 구조를 보존한 AI 데이터 자산화", "src": "데이터넷 2026.11", "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300544", "de": "조항 구조·상품 메타데이터 보존, 타 상품·타 조항 검색 혼입 방지", "jd": "파싱·청킹·임베딩, Vector DB·RAG 품질", "proj": "2"},
-        {"task": "OCR·생성형 AI 기반 AI 의료심사", "src": "한국금융신문 2026.11", "url": "https://www.fntimes.com/html/view.php?ud=202611031651303229efc5ce4ae_18", "de": "저신뢰 판독 서류·개인정보의 AI 입력 차단", "jd": "OCR·STT 후처리", "proj": "2"},
+        {"task": "실손 24시간 즉시 지급: 35개 검증 규칙 통과 시 자동 지급, 고객에게 불리한 판정은 심사자 재검토", "src": "아시아투데이 2026.10", "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261007010001842", "de": "검증 규칙 입력값(사고 시점 계약 상태, 동일인, 중복 청구) 정합성 확보", "jd": "기간계 적재 파이프라인, 심사·보상 마트", "proj": "1, 4"},
+        {"task": "약관 PDF의 조·항·목 구조를 보존한 AI 데이터 자산화", "src": "데이터넷 2026.11", "url": "https://www.datanet.co.kr/news/articleView.html?idxno=300544", "de": "조항 구조·상품·시행 버전·특약 메타데이터 보존, 다른 상품·다른 시행 버전 약관 검색 혼입 방지", "jd": "파싱·청킹·임베딩, Vector DB·RAG 품질", "proj": "2, 4"},
+        {"task": "OCR·생성형 AI 기반 AI 의료심사", "src": "한국금융신문 2026.11", "url": "https://www.fntimes.com/html/view.php?ud=202611031651303229efc5ce4ae_18", "de": "저신뢰·오인식 필드(금액·질병분류코드·날짜)와 개인정보의 AI 입력 차단", "jd": "OCR·STT 후처리", "proj": "2, 4"},
         {"task": "보험사기방지시스템(IFDS) 조직형 사기 관계도 분석", "src": "아주경제 2026.03", "url": "https://www.ajunews.com/view/20260318092806127", "de": "가명처리된 고객·계좌·연락처·청구 관계 구성, 동일인 오탐 제거", "jd": "Graph DB 구축", "proj": "3"},
         {"task": "고객 이벤트 기반 영업 지원 AI 어드바이저", "src": "아시아투데이 2026.10", "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261026010008919", "de": "통합 고객번호 기준 계약·청구·상담 마트", "jd": "영업 AI 고객·계약 마트", "proj": "3"},
     ],
@@ -42,9 +50,9 @@ data = {
         {"p": "기간계 적재", "next": "CDC 증분 적재(AWS DMS, Debezium), Databricks Lakeflow Declarative Pipelines AUTO CDC(SCD Type 2), Delta Lake·Apache Iceberg time travel"},
         {"p": "동일인 식별", "next": "확률적 레코드 연결 Fellegi–Sunter 모델, Splink, AWS Entity Resolution"},
         {"p": "데이터 품질", "next": "선언형 품질 규칙 Deequ(VLDB 2018), AWS Glue Data Quality, Databricks expectations"},
-        {"p": "문서·음성 처리", "next": "필드별 OCR 신뢰도 임계값(지급 금액·질병분류코드 우선 검수), Amazon Textract Layout, LayoutLMv3, Whisper + pyannote.audio 화자 분리"},
+        {"p": "문서·음성 처리", "next": "검수 교정값을 OCR 재학습 데이터로 축적, Amazon Textract Layout·Queries, LayoutLMv3, Whisper + pyannote.audio 화자 분리"},
         {"p": "임베딩·검색", "next": "다국어 임베딩 BGE-M3, ColBERT·cross-encoder 재순위, 보험 용어 동의어 사전, Amazon Bedrock Knowledge Bases·Databricks Mosaic AI Vector Search"},
-        {"p": "RAG 평가", "next": "RAGAS 근거 충실도·답변 관련성 평가, 면책 조항(보상하지 않는 손해) 검색 포함률, 계약일 기준 약관 버전 필터, 실제 상담 질문 평가셋"},
+        {"p": "RAG 평가", "next": "RAGAS 근거 충실도·답변 관련성 평가, 면책 조항(보상하지 않는 손해) 검색 포함률, 실제 상담 질문 평가셋, 품질 게이트를 Airflow·CI 배포 단계에 연결"},
         {"p": "그래프 분석", "next": "계약자–피보험자–수익자·주소 관계 추가로 정상 가족 계약 구분, Louvain 커뮤니티 탐지, GNN 기반 사기 탐지(PC-GNN), GraphRAG, Amazon Neptune Analytics"},
         {"p": "카탈로그·리니지", "next": "OpenLineage, Databricks Unity Catalog, AWS Glue Data Catalog·Amazon DataZone"},
     ],

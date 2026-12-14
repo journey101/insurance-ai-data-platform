@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0271_CL00210_진단서",
+ "claim_id": "CL00210",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 94.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 90.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-03-01",
+   "Confidence": 98.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-04-10",
+   "Confidence": 98.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 90.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 98.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 98.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-03-01",
+   "Confidence": 92.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-04-10",
+   "Confidence": 98.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 96.85
+  }
+ ]
+}

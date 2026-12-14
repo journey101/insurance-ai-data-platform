@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0345_CL00270_진단서",
+ "claim_id": "CL00270",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 95.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 93.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-08-16",
+   "Confidence": 93.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-10-04",
+   "Confidence": 96.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 91.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 95.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 97.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-08-16",
+   "Confidence": 97.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-10-04",
+   "Confidence": 99.47
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 96.88
+  }
+ ]
+}

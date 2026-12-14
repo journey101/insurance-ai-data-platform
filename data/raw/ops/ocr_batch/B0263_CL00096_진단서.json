@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0263_CL00096_진단서",
+ "claim_id": "CL00096",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 92.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 97.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-12-25",
+   "Confidence": 97.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-01-09",
+   "Confidence": 90.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 92.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 98.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 97.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-12-25",
+   "Confidence": 98.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-01-09",
+   "Confidence": 96.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 96.35
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0169_CL00105_진단서",
+ "claim_id": "CL00105",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염",
+   "Confidence": 98.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 J06.9",
+   "Confidence": 91.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-03-24",
+   "Confidence": 93.55
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-03-27",
+   "Confidence": 98.03
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 96.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 97.57
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 97.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-03-24",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-03-27",
+   "Confidence": 97.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 96.07
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0385_CL00025_진단서",
+ "claim_id": "CL00025",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 91.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.O",
+   "Confidence": 98.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-01-31",
+   "Confidence": 90.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-02-02",
+   "Confidence": 94.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 93.11
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 96.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.O",
+   "Confidence": 98.07
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-01-31",
+   "Confidence": 96.63
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-02-02",
+   "Confidence": 95.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 97.0
+  }
+ ]
+}

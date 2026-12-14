@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0315_CL00012_진단서",
+ "claim_id": "CL00012",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염",
+   "Confidence": 59.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 K35.8",
+   "Confidence": 77.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-02-18",
+   "Confidence": 56.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-02-20",
+   "Confidence": 75.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 76.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 79.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 78.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-02-18",
+   "Confidence": 63.25
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-02-20",
+   "Confidence": 71.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 72.03
+  }
+ ]
+}

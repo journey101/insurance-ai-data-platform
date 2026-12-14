@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0299_CL00134_진단서",
+ "claim_id": "CL00134",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 92.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 94.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-12-19",
+   "Confidence": 92.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-01-03",
+   "Confidence": 91.18
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 97.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 99.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 97.16
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-12-19",
+   "Confidence": 97.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-01-03",
+   "Confidence": 95.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 95.83
+  }
+ ]
+}

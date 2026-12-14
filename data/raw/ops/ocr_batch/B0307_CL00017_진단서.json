@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0307_CL00017_진단서",
+ "claim_id": "CL00017",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌",
+   "Confidence": 92.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S33.5",
+   "Confidence": 98.12
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-02-23",
+   "Confidence": 95.29
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-02-25",
+   "Confidence": 98.23
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 94.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 97.43
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 99.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-02-23",
+   "Confidence": 96.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-02-25",
+   "Confidence": 99.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 95.45
+  }
+ ]
+}

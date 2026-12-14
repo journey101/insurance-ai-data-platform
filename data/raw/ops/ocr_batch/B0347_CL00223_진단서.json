@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0347_CL00223_진단서",
+ "claim_id": "CL00223",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염",
+   "Confidence": 91.28
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 JO6.9",
+   "Confidence": 99.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-04-20",
+   "Confidence": 91.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-05-30",
+   "Confidence": 98.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 91.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 99.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "JO6.9",
+   "Confidence": 98.99
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-04-20",
+   "Confidence": 96.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-30",
+   "Confidence": 96.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 97.14
+  }
+ ]
+}

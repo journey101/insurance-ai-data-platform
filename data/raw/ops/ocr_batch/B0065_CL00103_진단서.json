@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0065_CL00103_진단서",
+ "claim_id": "CL00103",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌",
+   "Confidence": 98.25
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S33.5",
+   "Confidence": 99.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-01-24",
+   "Confidence": 92.63
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-01-24",
+   "Confidence": 94.53
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 92.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 96.29
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 98.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-01-24",
+   "Confidence": 99.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-01-24",
+   "Confidence": 98.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 86.89
+  }
+ ]
+}

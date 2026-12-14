@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0107_CL00056_진단서",
+ "claim_id": "CL00056",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 77.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.O",
+   "Confidence": 77.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-02-09",
+   "Confidence": 60.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2074-02-10",
+   "Confidence": 75.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 73.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 69.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.O",
+   "Confidence": 60.32
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-02-09",
+   "Confidence": 76.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2074-02-10",
+   "Confidence": 62.85
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 77.91
+  }
+ ]
+}

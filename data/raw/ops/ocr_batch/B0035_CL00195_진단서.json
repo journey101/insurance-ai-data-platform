@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0035_CL00195_진단서",
+ "claim_id": "CL00195",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 95.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.5",
+   "Confidence": 94.43
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-11-21",
+   "Confidence": 99.08
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-11-23",
+   "Confidence": 94.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 91.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 99.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.5",
+   "Confidence": 99.37
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-11-21",
+   "Confidence": 98.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-11-23",
+   "Confidence": 95.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 96.04
+  }
+ ]
+}

@@ -73,9 +73,9 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <header class="band strip"><div class="wrap">
 <p class="note">김현재 · Data Engineer · <a href="https://www.linkedin.com/in/hyeonjae-kim-284100108" style="color:#fff">LinkedIn</a> · <a href="https://github.com/journey101/insurance-ai-data-platform" style="color:#fff">GitHub 코드</a> · <a href="search.html" style="color:#fff">사례 검색</a> · 개인 프로젝트: 손해보험 비정형 데이터 · RAG · Graph DB</p>
 <h1>손해보험 AI 데이터 플랫폼</h1>
-<p class="lede">기간계 데이터 정합성 확보(사고 시점 계약 상태, 동일인 통합, 중복 청구), 약관·청구서류(OCR)·상담 녹취(STT) RAG 파이프라인, 고객–계약–상담 Graph DB 구축. Medallion(Bronze→Silver→Gold), Vector DB(Qdrant), Graph DB(Kùzu).</p>
+<p class="lede">기간계 데이터 정합성 확보(사고 시점 계약 상태, 동일인 통합, 중복 청구), 약관·청구서류(OCR)·상담 녹취(STT) RAG 파이프라인, 고객–계약–상담 Graph DB 구축, 약관 개정·OCR 오인식·증분 색인·품질 게이트 등 운영 단계 데이터 문제 해결. Medallion(Bronze→Silver→Gold), Vector DB(Qdrant), Graph DB(Kùzu).</p>
 <p class="note">데이터는 전부 합성 데이터입니다. OCR·STT는 엔진 응답 형식 샘플이며, 범위는 후처리·적재·검색입니다.</p>
-<nav class="nav"><a href="#bg">프로젝트 배경</a><a href="#kpi">목표 지표</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#ops">DataOps</a><a href="#tech">기술 선택</a><a href="#limits">고도화 계획</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
+<nav class="nav"><a href="#bg">프로젝트 배경</a><a href="#kpi">목표 지표</a><a href="#career">실무 경력</a><a href="#rag">RAG 평가</a><a href="#pipe">파이프라인</a><a href="#graph">Graph DB</a><a href="#p4">AI 데이터 운영</a><a href="#ops">DataOps</a><a href="#tech">기술 선택</a><a href="#limits">고도화 계획</a><a href="search.html" style="font-weight:700">사례 검색 →</a></nav>
 </div></header>
 
 <section class="band" id="bg"><div class="wrap">
@@ -138,6 +138,19 @@ svg text{font:13px Inter,"Noto Sans KR",sans-serif}
 <div id="queries"></div>
 </div></section>
 
+<section class="band" id="p4"><div class="wrap">
+<h2>AI 데이터 운영: 서비스 이후 생기는 데이터 문제</h2>
+<p>RAG·OCR 파이프라인을 한 번 구축한 뒤에도 약관 개정, OCR 오인식, 서류 교정·철회, 설정 변경으로 AI 입력 데이터가 계속 바뀝니다. 운영 중 생기는 네 가지 문제를 데이터 파이프라인에서 해결하고, 같은 정답셋으로 기준선과 비교했습니다.</p>
+<div class="scroll"><table class="stack" id="p4-t"><thead><tr><th>문제</th><th>AI 업무에 주는 영향</th><th>해결</th><th>기준선 → 결과</th></tr></thead><tbody></tbody></table></div>
+<div class="grid2" style="margin-top:24px">
+<div><h3>계약 시점 약관 검색 예시</h3><p class="note">같은 질문이라도 계약일에 시행 중인 약관이 근거가 되어야 합니다.</p><div id="p4-ex"></div></div>
+<div><h3>품질 게이트 판정</h3><p class="note">설정 변경 전 같은 평가셋으로 다시 측정, 기준 미달이면 배포 차단. 기준: config/quality_gate.json</p>
+<div class="scroll"><table class="stack" id="gate-t"><thead><tr><th>설정</th><th>판정</th><th>사유</th></tr></thead><tbody></tbody></table></div></div>
+</div>
+<h3 style="margin-top:22px">OCR 필드 검증 규칙</h3>
+<ul id="p4-rules" style="font-size:14px"></ul>
+</div></section>
+
 <section class="band" id="ops" style="background:var(--zone)"><div class="wrap">
 <h2 id="opsh">DataOps: 품질 검사 전부 통과</h2>
 <p>파이프라인·그래프 적재 후 자동 실행, 결과 리포트 저장.</p>
@@ -191,6 +204,27 @@ $('demos').innerHTML = D.demos.map(d => `<div class="qa"><q>${esc(d.question)}</
 $('career-t').tBodies[0].innerHTML = D.career.map(c => `<tr><td><b>${esc(c.jd)}</b></td><td>${esc(c.work)}</td><td>${esc(c.metric)}</td><td>${esc(c.proj)}</td></tr>`).join('');
 $('kpi-t').tBodies[0].innerHTML = D.kpi.map(k => `<tr><td><b>${esc(k.p)}</b></td><td>${esc(k.m)}</td><td>${esc(k.t)}</td><td>${esc(k.b)}</td><td><b>${esc(k.a)}</b></td><td class="note">${esc(k.n)}</td></tr>`).join('');
 $('task-t').tBodies[0].innerHTML = D.tasks.map(t => `<tr><td>${esc(t.task)} <a href="${esc(t.url)}">${esc(t.src)}</a></td><td>${esc(t.de)}</td><td>${esc(t.proj)}</td></tr>`).join('');
+{
+const P = D.p4, ta = P.terms, ob = P.ocr, ix = P.index;
+const pct1 = v => (v * 100).toFixed(1) + '%';
+$('p4-t').tBodies[0].innerHTML = [
+  ['약관 개정·특별약관', '개정 전 계약에 개정 후 약관(또는 반대)이 근거로 쓰이면 보상 금액·횟수 안내가 틀림. 가입하지 않은 특약이 근거로 섞임',
+   `약관 PDF를 시행일·문서 구분(보통약관·특별약관·별표)·특약명 메타데이터로 적재, 시행 기간(SCD2 방식) 부여 후 계약일 기준 시행 버전 + 가입 특약으로 검색 범위 제한`,
+   `근거 Hit@1 ${pct1(ta.baseline.hit1)} → ${pct1(ta.pit.hit1)} (개정 조항 ${pct1(ta.baseline.hit1_revised)} → ${pct1(ta.pit.hit1_revised)}), 다른 시행 버전 혼입 ${pct1(ta.baseline.wrong_version_top3)} → ${pct1(ta.pit.wrong_version_top3)}, 미가입 특약 혼입 ${pct1(ta.baseline.unsubscribed_rider_top3)} → ${pct1(ta.pit.unsubscribed_rider_top3)}`],
+  ['신뢰도는 높지만 틀린 OCR 값', '문서 평균 신뢰도가 높으면 금액·질병분류코드 오인식이 그대로 자동 지급·심사 입력으로 들어감',
+   '필드별 임계값과 업무 규칙(합계 = 급여 + 비급여, KCD 형식·코드 마스터, 발병일 ≤ 진단일)으로 검증, 규칙 위반 필드만 검수 큐로 분리',
+   `오인식 자동 통과 ${ob.baseline.silent_errors}건 → ${ob.field_validation.silent_errors}건, 탐지율 ${pct1(ob.baseline.error_recall)} → ${pct1(ob.field_validation.error_recall)}, 자동 통과 합계 금액 오차 ${ob.baseline.silent_total_amount_diff_krw.toLocaleString()}원 → ${ob.field_validation.silent_total_amount_diff_krw.toLocaleString()}원. 검수 필드 ${pct1(ob.baseline.review_field_rate)} → ${pct1(ob.field_validation.review_field_rate)}`],
+  ['서류 교정·청구 철회', '전체 재색인은 비용이 크고, 재색인하지 않으면 철회된 서류·교정 전 값이 계속 검색됨',
+   '청크 내용 해시(sha256)로 추가·변경·삭제분만 반영, 임베딩 모델 버전을 payload에 기록해 다른 버전 벡터 혼입 차단, 색인–원천 정합성 검사',
+   `재임베딩 ${ix.reembed_full}건 → ${ix.reembed_incremental}건(${pct1(ix.reembed_saving)} 절감), 전체 재색인과 상위 5건 결과 동일(${ix.probe_queries}개 질의), 모델 버전 불일치 차단 ${ix.model_version_guard ? '확인' : '실패'}`],
+  ['설정 변경 후 품질 저하', '검색 방식·필터·검증 규칙을 바꾼 뒤 품질 저하를 운영에서 늦게 발견',
+   '같은 평가셋으로 다시 측정해 기준(Hit@1, 혼입률, 오인식 자동 통과, 운영 대비 하락 폭) 미달 설정 배포 차단. 운영 설정이 미달이면 run_all.sh 실패',
+   `후보 ${P.gate.results.length - 1}개 중 ${P.gate.results.filter(r => r.role === '후보' && !r.passed).length}개 차단`],
+].map(r => `<tr>${r.map((c, i) => `<td>${i === 0 ? '<b>' + esc(c) + '</b>' : esc(c)}</td>`).join('')}</tr>`).join('');
+$('p4-ex').innerHTML = ta.examples.slice(0, 3).map(e => `<div class="qa"><q>${esc(e.question)}</q>계약일 ${esc(e.contract_date)}<br><code>상품 필터만: ${esc(e.baseline_top1)}</code><br><span class="note">${esc(e.baseline_text)}</span><br><code>시행일 필터: ${esc(e.pit_top1)}</code><br><span class="note">${esc(e.pit_text)}</span></div>`).join('');
+$('gate-t').tBodies[0].innerHTML = P.gate.results.map(r => `<tr><td>${esc(r.name)}</td><td><b style="color:${r.passed ? 'var(--ok)' : 'var(--warn)'}">${r.role === '운영' ? (r.passed ? '통과' : '실패') : esc(r.decision)}</b></td><td class="note">${esc(r.reasons.join('; ') || '기준 충족')}</td></tr>`).join('');
+$('p4-rules').innerHTML = ob.rules.map(x => `<li>${esc(x)}</li>`).join('');
+}
 $('lim-t').tBodies[0].innerHTML = D.limits.map(l => `<tr><td><b>${esc(l.p)}</b></td><td>${esc(l.next)}</td></tr>`).join('');
 const s = D.silver, b = D.bronze;
 const steps = [

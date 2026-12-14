@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0101_CL00203_진단서",
+ "claim_id": "CL00203",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 99.42
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.0",
+   "Confidence": 93.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-03-11",
+   "Confidence": 95.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-03-14",
+   "Confidence": 91.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 91.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 96.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 96.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-03-11",
+   "Confidence": 99.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-03-14",
+   "Confidence": 96.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 99.38
+  }
+ ]
+}

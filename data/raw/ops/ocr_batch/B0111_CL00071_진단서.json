@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0111_CL00071_진단서",
+ "claim_id": "CL00071",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌",
+   "Confidence": 97.79
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S33.5",
+   "Confidence": 91.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-08-09",
+   "Confidence": 91.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-09-18",
+   "Confidence": 96.5
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 98.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 97.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 95.06
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-08-09",
+   "Confidence": 99.48
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-09-18",
+   "Confidence": 96.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 93.36
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0360_CL00138_진료비영수증",
+ "claim_id": "CL00138",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2024-07-16~2024-08-25",
+   "Confidence": 99.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 99460",
+   "Confidence": 90.49
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 100540",
+   "Confidence": 97.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 200000",
+   "Confidence": 93.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 95.5
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-07-16~2024-08-25",
+   "Confidence": 97.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "99460",
+   "Confidence": 98.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "100540",
+   "Confidence": 95.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "200000",
+   "Confidence": 95.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 98.33
+  }
+ ]
+}

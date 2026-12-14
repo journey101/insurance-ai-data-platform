@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0330_CL00247_진료비영수증",
+ "claim_id": "CL00247",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2024-07-20~2024-08-04",
+   "Confidence": 91.95
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 476970",
+   "Confidence": 92.11
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 643030",
+   "Confidence": 94.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 1120000",
+   "Confidence": 93.08
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 97.51
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-07-20~2024-08-04",
+   "Confidence": 96.72
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "476970",
+   "Confidence": 96.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "643030",
+   "Confidence": 95.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "1120000",
+   "Confidence": 97.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 80.86
+  }
+ ]
+}

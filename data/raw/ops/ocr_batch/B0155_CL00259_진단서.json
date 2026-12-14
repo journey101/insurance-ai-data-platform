@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0155_CL00259_진단서",
+ "claim_id": "CL00259",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌",
+   "Confidence": 94.61
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S33.5",
+   "Confidence": 95.73
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-07-17",
+   "Confidence": 94.32
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-07-23",
+   "Confidence": 99.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 91.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 97.13
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 99.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-07-17",
+   "Confidence": 96.27
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-07-23",
+   "Confidence": 97.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 95.8
+  }
+ ]
+}

@@ -4,6 +4,7 @@
 - 프로젝트 1 기간계: 자동심사에서 수동심사가 필요한 청구를 골라내는 정밀도·재현율, 동일인 중복률
 - 프로젝트 2 RAG: Hit@1·Hit@3·MRR@5, 타 상품 약관 혼입률, 검색 결과 개인정보 노출, 저신뢰 OCR 혼입
 - 프로젝트 3 Graph·마트: 공유 네트워크 탐지 정밀도·재현율(동일인 통합 전후), 질의 응답시간 p95
+- 프로젝트 4 운영: 계약 시점 약관 근거 정확도, OCR 오인식 자동 통과, 증분 색인 재임베딩, 품질 게이트
 - DataOps: 품질 검사 통과율, 카탈로그·리니지 적용 범위
 결과: reports/kpi.json
 """
@@ -106,6 +107,21 @@ def project3():
     }
 
 
+def project4():
+    ops = json.load(open(os.path.join(REP, "ops", "ops_report.json"), encoding="utf-8"))
+    gate = json.load(open(os.path.join(REP, "ops", "quality_gate.json"), encoding="utf-8"))
+    a, b, c = ops["terms_pit"], ops["ocr_field_validation"], ops["incremental_index"]
+    return {
+        "target": "계약일 기준 약관 근거 정확도, 오인식 자동 통과 0건, 변경분만 재임베딩, 품질 미달 설정 배포 차단",
+        "terms": {"n_questions": a["eval_questions"], "baseline": a["baseline"], "pit": a["pit"]},
+        "ocr": {"docs": b["docs"], "fields": b["fields"], "injected_errors": b["injected_errors"], "baseline": b["baseline"], "field_validation": b["field_validation"]},
+        "index": {k: c[k] for k in ("day2_chunks", "diff", "reembed_full", "reembed_incremental", "reembed_saving",
+                                     "index_source_consistent", "same_topk_as_full_rebuild", "probe_queries", "model_version_guard")},
+        "gate": {"production_passed": gate["production_passed"], "candidates": len(gate["results"]) - 1,
+                 "blocked": sum(not r["passed"] for r in gate["results"] if r["role"] == "후보")},
+    }
+
+
 def dataops():
     checks = pipe["checks"] + graph["checks"]
     cat = pipe["catalog"]
@@ -118,6 +134,6 @@ def dataops():
 
 
 if __name__ == "__main__":
-    out = {"project1": project1(), "project2": project2(), "project3": project3(), "dataops": dataops()}
+    out = {"project1": project1(), "project2": project2(), "project3": project3(), "project4": project4(), "dataops": dataops()}
     json.dump(out, open(os.path.join(REP, "kpi.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False, indent=1))

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0163_CL00149_진단서",
+ "claim_id": "CL00149",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 93.44
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.5",
+   "Confidence": 92.23
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-04-03",
+   "Confidence": 97.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-04-03",
+   "Confidence": 97.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 95.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 97.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.5",
+   "Confidence": 97.42
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-04-03",
+   "Confidence": 99.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-04-03",
+   "Confidence": 95.96
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 97.63
+  }
+ ]
+}

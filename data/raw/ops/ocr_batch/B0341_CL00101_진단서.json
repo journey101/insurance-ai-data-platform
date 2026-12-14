@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0341_CL00101_진단서",
+ "claim_id": "CL00101",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염",
+   "Confidence": 92.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 K35.8",
+   "Confidence": 97.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-28",
+   "Confidence": 98.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-05-29",
+   "Confidence": 95.29
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 95.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 98.23
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 98.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-28",
+   "Confidence": 98.65
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-29",
+   "Confidence": 95.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 98.54
+  }
+ ]
+}

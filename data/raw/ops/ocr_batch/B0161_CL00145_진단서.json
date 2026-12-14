@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0161_CL00145_진단서",
+ "claim_id": "CL00145",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염",
+   "Confidence": 98.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 K35.8",
+   "Confidence": 90.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-04-25",
+   "Confidence": 93.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-05-10",
+   "Confidence": 95.46
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 93.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 95.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 95.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-04-25",
+   "Confidence": 98.34
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-05-10",
+   "Confidence": 97.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 95.11
+  }
+ ]
+}

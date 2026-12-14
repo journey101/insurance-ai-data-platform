@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0225_CL00219_진단서",
+ "claim_id": "CL00219",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암",
+   "Confidence": 95.11
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 C16.9",
+   "Confidence": 96.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-10-24",
+   "Confidence": 92.0
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-10-27",
+   "Confidence": 94.66
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 91.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 83.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 97.89
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-10-24",
+   "Confidence": 99.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-10-27",
+   "Confidence": 99.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 97.22
+  }
+ ]
+}

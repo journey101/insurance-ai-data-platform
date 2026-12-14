@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0297_CL00016_진단서",
+ "claim_id": "CL00016",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암",
+   "Confidence": 92.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 C16.9",
+   "Confidence": 96.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-05-06",
+   "Confidence": 94.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-05-07",
+   "Confidence": 91.57
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 92.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 96.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 83.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-05-06",
+   "Confidence": 95.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-05-07",
+   "Confidence": 98.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 98.6
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "_설명": "RAG·OCR 데이터 품질 게이트 기준. 운영 설정이 기준을 못 넘으면 run_all.sh가 실패하고, 후보 설정은 배포 차단으로 기록한다.",
+ "thresholds": {
+  "terms_hit1_min": 0.8,
+  "terms_wrong_version_top3_max": 0.0,
+  "terms_unsubscribed_rider_top3_max": 0.0,
+  "ocr_silent_errors_max": 0,
+  "index_source_consistent": true,
+  "regression_tolerance": 0.02
+ },
+ "production": {
+  "name": "운영: Hybrid 검색 + 시행일·가입 특약 필터 + OCR 필드 단위 검증",
+  "method": "hybrid",
+  "filter": "pit",
+  "ocr": "field"
+ },
+ "candidates": [
+  {
+   "name": "후보 1: Dense 단독 검색(BM25 색인 제거로 운영 단순화)",
+   "method": "dense",
+   "filter": "pit",
+   "ocr": "field"
+  },
+  {
+   "name": "후보 2: 시행일·특약 필터 제외(상품 필터만)",
+   "method": "hybrid",
+   "filter": "product",
+   "ocr": "field"
+  },
+  {
+   "name": "후보 3: OCR 문서 평균 신뢰도 기준으로 회귀",
+   "method": "hybrid",
+   "filter": "pit",
+   "ocr": "document"
+  }
+ ]
+}

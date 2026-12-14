@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0255_CL00152_진단서",
+ "claim_id": "CL00152",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 충수염",
+   "Confidence": 97.02
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 K35.8",
+   "Confidence": 97.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-12-14",
+   "Confidence": 91.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-12-16",
+   "Confidence": 94.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 91.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 충수염",
+   "Confidence": 95.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "K35.8",
+   "Confidence": 95.38
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-12-14",
+   "Confidence": 99.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-12-16",
+   "Confidence": 95.74
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 96.65
+  }
+ ]
+}

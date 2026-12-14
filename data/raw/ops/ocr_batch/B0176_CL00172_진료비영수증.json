@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0176_CL00172_진료비영수증",
+ "claim_id": "CL00172",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2023-12-14~2023-12-16",
+   "Confidence": 73.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 1675500",
+   "Confidence": 77.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 1294500",
+   "Confidence": 71.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2570000",
+   "Confidence": 69.4
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 55.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-12-14~2023-12-16",
+   "Confidence": 64.05
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1675500",
+   "Confidence": 71.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1294500",
+   "Confidence": 73.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2570000",
+   "Confidence": 62.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 66.2
+  }
+ ]
+}

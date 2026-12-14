@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0293_CL00139_진단서",
+ "claim_id": "CL00139",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 97.2
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.5",
+   "Confidence": 95.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-04-17",
+   "Confidence": 92.54
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-04-19",
+   "Confidence": 99.56
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 98.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 95.21
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.5",
+   "Confidence": 81.66
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-04-17",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-04-19",
+   "Confidence": 97.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 95.36
+  }
+ ]
+}

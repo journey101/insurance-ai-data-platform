@@ -1,0 +1,411 @@
+{
+ "critical_fields": [
+  "급여 본인부담",
+  "발병일",
+  "비급여",
+  "진단일",
+  "질병분류코드",
+  "합계"
+ ],
+ "errors": [
+  {
+   "doc_id": "B0011_CL00057_진단서",
+   "field": "발병일",
+   "true": "2024-11-28",
+   "ocr": "2074-11-28",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0011_CL00057_진단서",
+   "field": "진단일",
+   "true": "2024-11-28",
+   "ocr": "2074-11-28",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0038_CL00196_진료비영수증",
+   "field": "합계",
+   "true": "2140000",
+   "ocr": "2142000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0042_CL00253_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "1202770",
+   "ocr": "1208770",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0050_CL00234_진료비영수증",
+   "field": "비급여",
+   "true": "1394530",
+   "ocr": "1395530",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0055_CL00011_진단서",
+   "field": "진단일",
+   "true": "2022-09-18",
+   "ocr": "2072-09-18",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0058_CL00085_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "652180",
+   "ocr": "658180",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0058_CL00085_진료비영수증",
+   "field": "비급여",
+   "true": "987820",
+   "ocr": "947820",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0092_CL00027_진료비영수증",
+   "field": "합계",
+   "true": "1650000",
+   "ocr": "1652000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0094_CL00074_진료비영수증",
+   "field": "합계",
+   "true": "1020000",
+   "ocr": "1050000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0095_CL00133_진단서",
+   "field": "질병분류코드",
+   "true": "C16.9",
+   "ocr": "C16.O",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0096_CL00133_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "522500",
+   "ocr": "528500",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0096_CL00133_진료비영수증",
+   "field": "합계",
+   "true": "1570000",
+   "ocr": "1576000",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0104_CL00062_진료비영수증",
+   "field": "합계",
+   "true": "50000",
+   "ocr": "80000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0106_CL00198_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "362500",
+   "ocr": "382500",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0107_CL00056_진단서",
+   "field": "질병분류코드",
+   "true": "S82.0",
+   "ocr": "S82.O",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0107_CL00056_진단서",
+   "field": "진단일",
+   "true": "2024-02-10",
+   "ocr": "2074-02-10",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0109_CL00189_진단서",
+   "field": "질병분류코드",
+   "true": "M54.5",
+   "ocr": "M54.O",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0129_CL00110_진단서",
+   "field": "진단일",
+   "true": "2022-01-15",
+   "ocr": "2072-01-15",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0147_CL00028_진단서",
+   "field": "진단일",
+   "true": "2022-06-30",
+   "ocr": "2072-06-30",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0149_CL00063_진단서",
+   "field": "질병분류코드",
+   "true": "K35.8",
+   "ocr": "K35.B",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0159_CL00084_진단서",
+   "field": "질병분류코드",
+   "true": "S82.0",
+   "ocr": "S82.O",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0159_CL00084_진단서",
+   "field": "발병일",
+   "true": "2021-08-05",
+   "ocr": "2071-08-05",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0159_CL00084_진단서",
+   "field": "진단일",
+   "true": "2021-09-14",
+   "ocr": "2071-09-14",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0176_CL00172_진료비영수증",
+   "field": "합계",
+   "true": "2970000",
+   "ocr": "2570000",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0183_CL00136_진단서",
+   "field": "질병분류코드",
+   "true": "J06.9",
+   "ocr": "JO6.9",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0196_CL00240_진료비영수증",
+   "field": "비급여",
+   "true": "2357760",
+   "ocr": "2359760",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0196_CL00240_진료비영수증",
+   "field": "합계",
+   "true": "3500000",
+   "ocr": "3800000",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0234_CL00211_진료비영수증",
+   "field": "비급여",
+   "true": "513800",
+   "ocr": "613800",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0237_CL00209_진단서",
+   "field": "진단일",
+   "true": "2022-03-14",
+   "ocr": "2072-03-14",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0240_CL00187_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "891520",
+   "ocr": "894520",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0240_CL00187_진료비영수증",
+   "field": "합계",
+   "true": "1550000",
+   "ocr": "4550000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0247_CL00157_진단서",
+   "field": "진단일",
+   "true": "2024-06-29",
+   "ocr": "2074-06-29",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0251_CL00256_진단서",
+   "field": "발병일",
+   "true": "2024-10-22",
+   "ocr": "2074-10-22",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0251_CL00256_진단서",
+   "field": "진단일",
+   "true": "2024-10-27",
+   "ocr": "2074-10-27",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0252_CL00256_진료비영수증",
+   "field": "합계",
+   "true": "2080000",
+   "ocr": "2280000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0261_CL00125_진단서",
+   "field": "질병분류코드",
+   "true": "M54.5",
+   "ocr": "M54.O",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0261_CL00125_진단서",
+   "field": "발병일",
+   "true": "2023-06-29",
+   "ocr": "2073-06-29",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0262_CL00125_진료비영수증",
+   "field": "비급여",
+   "true": "740380",
+   "ocr": "742380",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0275_CL00165_진단서",
+   "field": "질병분류코드",
+   "true": "S33.5",
+   "ocr": "533.5",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0276_CL00165_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "80450",
+   "ocr": "90450",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0279_CL00116_진단서",
+   "field": "질병분류코드",
+   "true": "H25.9",
+   "ocr": "H25.O",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0280_CL00116_진료비영수증",
+   "field": "합계",
+   "true": "2460000",
+   "ocr": "2461000",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0290_CL00010_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "1016810",
+   "ocr": "1019810",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0291_CL00186_진단서",
+   "field": "발병일",
+   "true": "2023-07-09",
+   "ocr": "2073-07-09",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0302_CL00035_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "819390",
+   "ocr": "119390",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0306_CL00180_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "1726360",
+   "ocr": "1736360",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0306_CL00180_진료비영수증",
+   "field": "합계",
+   "true": "3400000",
+   "ocr": "5400000",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0318_CL00232_진료비영수증",
+   "field": "비급여",
+   "true": "1530630",
+   "ocr": "1560630",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0333_CL00089_진단서",
+   "field": "질병분류코드",
+   "true": "H25.9",
+   "ocr": "H25.O",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0333_CL00089_진단서",
+   "field": "진단일",
+   "true": "2024-11-26",
+   "ocr": "2074-11-26",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0347_CL00223_진단서",
+   "field": "질병분류코드",
+   "true": "J06.9",
+   "ocr": "JO6.9",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0351_CL00260_진단서",
+   "field": "발병일",
+   "true": "2024-05-08",
+   "ocr": "2074-05-08",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0368_CL00229_진료비영수증",
+   "field": "비급여",
+   "true": "1102160",
+   "ocr": "1122160",
+   "low_quality_scan": true
+  },
+  {
+   "doc_id": "B0382_CL00155_진료비영수증",
+   "field": "급여 본인부담",
+   "true": "1088470",
+   "ocr": "7088470",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0385_CL00025_진단서",
+   "field": "질병분류코드",
+   "true": "M54.5",
+   "ocr": "M54.O",
+   "low_quality_scan": false
+  },
+  {
+   "doc_id": "B0393_CL00047_진단서",
+   "field": "진단일",
+   "true": "2023-07-12",
+   "ocr": "2073-07-12",
+   "low_quality_scan": true
+  }
+ ]
+}

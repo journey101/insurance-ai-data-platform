@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0073_CL00037_진단서",
+ "claim_id": "CL00037",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 93.99
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.5",
+   "Confidence": 93.29
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-20",
+   "Confidence": 96.62
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-11-22",
+   "Confidence": 90.8
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 행복치과",
+   "Confidence": 92.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 96.31
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.5",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-20",
+   "Confidence": 97.61
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-22",
+   "Confidence": 95.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "행복치과",
+   "Confidence": 94.29
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0331_CL00001_진단서",
+ "claim_id": "CL00001",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 노년백내장",
+   "Confidence": 97.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 H25.9",
+   "Confidence": 92.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-11-28",
+   "Confidence": 98.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-11-28",
+   "Confidence": 91.14
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 96.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "노년백내장",
+   "Confidence": 98.64
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "H25.9",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-11-28",
+   "Confidence": 97.0
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-11-28",
+   "Confidence": 81.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 95.03
+  }
+ ]
+}

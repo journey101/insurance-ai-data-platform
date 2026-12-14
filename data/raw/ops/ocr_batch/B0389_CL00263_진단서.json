@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0389_CL00263_진단서",
+ "claim_id": "CL00263",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요추 염좌",
+   "Confidence": 98.97
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S33.5",
+   "Confidence": 95.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-13",
+   "Confidence": 91.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-05-08",
+   "Confidence": 90.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 94.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요추 염좌",
+   "Confidence": 99.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S33.5",
+   "Confidence": 98.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-13",
+   "Confidence": 97.49
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-08",
+   "Confidence": 95.97
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 95.84
+  }
+ ]
+}

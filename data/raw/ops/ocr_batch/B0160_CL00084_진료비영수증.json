@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0160_CL00084_진료비영수증",
+ "claim_id": "CL00084",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2021-08-05~2021-09-14",
+   "Confidence": 94.41
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 1201230",
+   "Confidence": 90.89
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 818770",
+   "Confidence": 96.16
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2020000",
+   "Confidence": 93.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 91.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-08-05~2021-09-14",
+   "Confidence": 96.53
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1201230",
+   "Confidence": 96.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "818770",
+   "Confidence": 99.1
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2020000",
+   "Confidence": 98.8
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 97.93
+  }
+ ]
+}

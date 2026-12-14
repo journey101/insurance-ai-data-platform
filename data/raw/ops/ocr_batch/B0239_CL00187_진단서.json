@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0239_CL00187_진단서",
+ "claim_id": "CL00187",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 96.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.0",
+   "Confidence": 95.74
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2022-04-03",
+   "Confidence": 94.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2022-04-06",
+   "Confidence": 92.94
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 서울연합의원",
+   "Confidence": 90.77
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 95.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 96.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2022-04-03",
+   "Confidence": 97.15
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2022-04-06",
+   "Confidence": 98.95
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "서울연합의원",
+   "Confidence": 95.16
+  }
+ ]
+}

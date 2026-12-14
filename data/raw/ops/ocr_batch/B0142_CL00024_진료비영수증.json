@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0142_CL00024_진료비영수증",
+ "claim_id": "CL00024",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2022-10-22~2022-10-24",
+   "Confidence": 94.27
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 287390",
+   "Confidence": 91.24
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 432610",
+   "Confidence": 91.83
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 720000",
+   "Confidence": 93.39
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 92.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2022-10-22~2022-10-24",
+   "Confidence": 98.94
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "287390",
+   "Confidence": 97.91
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "432610",
+   "Confidence": 97.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "720000",
+   "Confidence": 98.86
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 96.23
+  }
+ ]
+}

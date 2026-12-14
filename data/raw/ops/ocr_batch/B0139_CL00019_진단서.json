@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0139_CL00019_진단서",
+ "claim_id": "CL00019",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 급성 상기도 감염",
+   "Confidence": 96.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 J06.9",
+   "Confidence": 92.8
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-04-06",
+   "Confidence": 98.84
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-04-21",
+   "Confidence": 95.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 중앙대학병원",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "급성 상기도 감염",
+   "Confidence": 96.17
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "J06.9",
+   "Confidence": 95.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-04-06",
+   "Confidence": 99.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-04-21",
+   "Confidence": 96.18
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "중앙대학병원",
+   "Confidence": 99.34
+  }
+ ]
+}

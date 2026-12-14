@@ -69,17 +69,99 @@
    "recall": 1.0
   },
   "query_p95_ms": {
-   "심사_계좌연락처공유_네트워크": 11.1,
-   "심사_공유네트워크_의료기관집중": 19.4,
-   "보상_청구단위_통합조회": 17.8,
-   "보상_담보미가입_청구": 5.7,
-   "보상_서류미비_청구": 5.4,
-   "영업_추가가입의도_미보유상품": 13.4,
-   "영업_이탈위험_고객": 8.6
+   "심사_계좌연락처공유_네트워크": 10.4,
+   "심사_공유네트워크_의료기관집중": 20.9,
+   "보상_청구단위_통합조회": 20.8,
+   "보상_담보미가입_청구": 5.5,
+   "보상_서류미비_청구": 5.2,
+   "영업_추가가입의도_미보유상품": 10.3,
+   "영업_이탈위험_고객": 7.2
   },
-  "query_p95_max_ms": 19.4,
+  "query_p95_max_ms": 20.9,
   "mart_rows": 305,
   "mart_cols": 21
+ },
+ "project4": {
+  "target": "계약일 기준 약관 근거 정확도, 오인식 자동 통과 0건, 변경분만 재임베딩, 품질 미달 설정 배포 차단",
+  "terms": {
+   "n_questions": 49,
+   "baseline": {
+    "hit1": 0.449,
+    "hit3": 0.837,
+    "hit1_revised": 0.5,
+    "wrong_version_top3": 1.0,
+    "unsubscribed_rider_top3": 0.347,
+    "n": 49,
+    "by_case": {
+     "가입 특약": 0.667,
+     "개정 조항": 0.5,
+     "미개정 조항": 0.2,
+     "별표": 0.75
+    }
+   },
+   "pit": {
+    "hit1": 0.857,
+    "hit3": 0.959,
+    "hit1_revised": 1.0,
+    "wrong_version_top3": 0.0,
+    "unsubscribed_rider_top3": 0.0,
+    "n": 49,
+    "by_case": {
+     "가입 특약": 0.833,
+     "개정 조항": 1.0,
+     "미개정 조항": 0.667,
+     "별표": 0.75
+    }
+   }
+  },
+  "ocr": {
+   "docs": 400,
+   "fields": 2000,
+   "injected_errors": 57,
+   "baseline": {
+    "review_fields": 115,
+    "review_field_rate": 0.058,
+    "errors_caught": 25,
+    "error_recall": 0.439,
+    "silent_errors": 32,
+    "silent_confident_errors": 32,
+    "silent_total_amount_diff_krw": 3265000,
+    "docs_without_review": 0.943,
+    "review_precision": 0.217
+   },
+   "field_validation": {
+    "review_fields": 225,
+    "review_field_rate": 0.113,
+    "errors_caught": 57,
+    "error_recall": 1.0,
+    "silent_errors": 0,
+    "silent_confident_errors": 0,
+    "silent_total_amount_diff_krw": 0,
+    "docs_without_review": 0.777,
+    "review_precision": 0.253
+   }
+  },
+  "index": {
+   "day2_chunks": 394,
+   "diff": {
+    "added": 0,
+    "changed": 43,
+    "removed": 6,
+    "reembedded": 43
+   },
+   "reembed_full": 394,
+   "reembed_incremental": 43,
+   "reembed_saving": 0.891,
+   "index_source_consistent": true,
+   "same_topk_as_full_rebuild": true,
+   "probe_queries": 23,
+   "model_version_guard": true
+  },
+  "gate": {
+   "production_passed": true,
+   "candidates": 3,
+   "blocked": 2
+  }
  },
  "dataops": {
   "target": "품질 검사 100% 자동 실행·통과, Silver·Gold 테이블 카탈로그·리니지 100% 등록",

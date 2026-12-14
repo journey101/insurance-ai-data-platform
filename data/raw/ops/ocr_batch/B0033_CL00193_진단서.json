@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0033_CL00193_진단서",
+ "claim_id": "CL00193",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암",
+   "Confidence": 96.77
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 C16.9",
+   "Confidence": 97.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-11-17",
+   "Confidence": 95.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2021-11-20",
+   "Confidence": 94.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 한빛정형외과",
+   "Confidence": 99.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 95.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 95.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-11-17",
+   "Confidence": 96.59
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-11-20",
+   "Confidence": 93.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "한빛정형외과",
+   "Confidence": 99.63
+  }
+ ]
+}

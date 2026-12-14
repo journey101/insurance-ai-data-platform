@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0210_CL00067_진료비영수증",
+ "claim_id": "CL00067",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2023-07-19~2023-08-03",
+   "Confidence": 96.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 1348790",
+   "Confidence": 95.31
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 2091210",
+   "Confidence": 98.51
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 3440000",
+   "Confidence": 95.69
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 98.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2023-07-19~2023-08-03",
+   "Confidence": 98.79
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1348790",
+   "Confidence": 92.62
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "2091210",
+   "Confidence": 95.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "3440000",
+   "Confidence": 93.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 97.08
+  }
+ ]
+}

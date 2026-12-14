@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0063_CL00143_진단서",
+ "claim_id": "CL00143",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌",
+   "Confidence": 90.91
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S13.4",
+   "Confidence": 90.6
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2021-04-07",
+   "Confidence": 90.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2021-04-10",
+   "Confidence": 92.64
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 92.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 98.2
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 97.69
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2021-04-07",
+   "Confidence": 99.36
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2021-04-10",
+   "Confidence": 98.46
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 99.09
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0109_CL00189_진단서",
+ "claim_id": "CL00189",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 요통",
+   "Confidence": 98.98
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 M54.O",
+   "Confidence": 96.68
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-08-25",
+   "Confidence": 97.1
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2023-08-26",
+   "Confidence": 94.48
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 97.04
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "요통",
+   "Confidence": 95.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "M54.O",
+   "Confidence": 96.4
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-08-25",
+   "Confidence": 84.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2023-08-26",
+   "Confidence": 93.08
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 96.8
+  }
+ ]
+}

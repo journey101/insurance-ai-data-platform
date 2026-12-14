@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0233_CL00211_진단서",
+ "claim_id": "CL00211",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암",
+   "Confidence": 93.92
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 C16.9",
+   "Confidence": 95.04
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-05-21",
+   "Confidence": 90.85
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-05-21",
+   "Confidence": 91.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 푸른한방병원",
+   "Confidence": 98.3
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 96.81
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 84.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-05-21",
+   "Confidence": 86.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-21",
+   "Confidence": 97.84
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "푸른한방병원",
+   "Confidence": 95.34
+  }
+ ]
+}

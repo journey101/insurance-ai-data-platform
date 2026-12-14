@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0339_CL00254_진단서",
+ "claim_id": "CL00254",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 위암",
+   "Confidence": 91.22
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 C16.9",
+   "Confidence": 95.76
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-04-28",
+   "Confidence": 90.78
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-05-04",
+   "Confidence": 95.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 99.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "위암",
+   "Confidence": 99.71
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "C16.9",
+   "Confidence": 99.75
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-04-28",
+   "Confidence": 98.28
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-05-04",
+   "Confidence": 88.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 97.86
+  }
+ ]
+}

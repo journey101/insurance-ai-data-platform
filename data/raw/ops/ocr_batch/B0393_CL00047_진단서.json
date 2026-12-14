@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0393_CL00047_진단서",
+ "claim_id": "CL00047",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 경추 염좌",
+   "Confidence": 65.33
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S13.4",
+   "Confidence": 66.82
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2023-07-09",
+   "Confidence": 74.26
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2073-07-12",
+   "Confidence": 62.67
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 늘봄재활의학과",
+   "Confidence": 64.09
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "경추 염좌",
+   "Confidence": 81.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S13.4",
+   "Confidence": 83.41
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2023-07-09",
+   "Confidence": 83.19
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2073-07-12",
+   "Confidence": 77.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "늘봄재활의학과",
+   "Confidence": 74.79
+  }
+ ]
+}

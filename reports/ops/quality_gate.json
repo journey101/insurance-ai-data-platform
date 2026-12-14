@@ -1,0 +1,75 @@
+{
+ "thresholds": {
+  "terms_hit1_min": 0.8,
+  "terms_wrong_version_top3_max": 0.0,
+  "terms_unsubscribed_rider_top3_max": 0.0,
+  "ocr_silent_errors_max": 0,
+  "index_source_consistent": true,
+  "regression_tolerance": 0.02
+ },
+ "results": [
+  {
+   "name": "운영: Hybrid 검색 + 시행일·가입 특약 필터 + OCR 필드 단위 검증",
+   "role": "운영",
+   "metrics": {
+    "terms_hit1": 0.857,
+    "terms_wrong_version_top3": 0.0,
+    "terms_unsubscribed_rider_top3": 0.0,
+    "ocr_silent_errors": 0,
+    "index_source_consistent": true
+   },
+   "passed": true,
+   "reasons": []
+  },
+  {
+   "name": "후보 1: Dense 단독 검색(BM25 색인 제거로 운영 단순화)",
+   "role": "후보",
+   "metrics": {
+    "terms_hit1": 0.857,
+    "terms_wrong_version_top3": 0.0,
+    "terms_unsubscribed_rider_top3": 0.0,
+    "ocr_silent_errors": 0,
+    "index_source_consistent": true
+   },
+   "passed": true,
+   "reasons": [],
+   "decision": "배포 가능"
+  },
+  {
+   "name": "후보 2: 시행일·특약 필터 제외(상품 필터만)",
+   "role": "후보",
+   "metrics": {
+    "terms_hit1": 0.449,
+    "terms_wrong_version_top3": 1.0,
+    "terms_unsubscribed_rider_top3": 0.347,
+    "ocr_silent_errors": 0,
+    "index_source_consistent": true
+   },
+   "passed": false,
+   "reasons": [
+    "약관 Hit@1 44.9% < 80%",
+    "다른 시행 버전 혼입 100.0%",
+    "미가입 특약 혼입 34.7%",
+    "운영 대비 Hit@1 하락 40.8%p"
+   ],
+   "decision": "배포 차단"
+  },
+  {
+   "name": "후보 3: OCR 문서 평균 신뢰도 기준으로 회귀",
+   "role": "후보",
+   "metrics": {
+    "terms_hit1": 0.857,
+    "terms_wrong_version_top3": 0.0,
+    "terms_unsubscribed_rider_top3": 0.0,
+    "ocr_silent_errors": 32,
+    "index_source_consistent": true
+   },
+   "passed": false,
+   "reasons": [
+    "OCR 오인식 자동 통과 32건"
+   ],
+   "decision": "배포 차단"
+  }
+ ],
+ "production_passed": true
+}

@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0369_CL00233_진단서",
+ "claim_id": "CL00233",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 93.65
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.0",
+   "Confidence": 97.05
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-03-18",
+   "Confidence": 91.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-03-20",
+   "Confidence": 97.36
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 95.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 99.52
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 97.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-03-18",
+   "Confidence": 98.01
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-03-20",
+   "Confidence": 97.93
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 95.67
+  }
+ ]
+}

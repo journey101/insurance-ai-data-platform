@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0086_CL00230_진료비영수증",
+ "claim_id": "CL00230",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2021-12-25~2021-12-25",
+   "Confidence": 95.58
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 1118180",
+   "Confidence": 98.35
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 1151820",
+   "Confidence": 96.81
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 2270000",
+   "Confidence": 91.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 새봄내과",
+   "Confidence": 98.02
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2021-12-25~2021-12-25",
+   "Confidence": 98.68
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "1118180",
+   "Confidence": 80.12
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "1151820",
+   "Confidence": 98.26
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "2270000",
+   "Confidence": 97.58
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "새봄내과",
+   "Confidence": 84.02
+  }
+ ]
+}

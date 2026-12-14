@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0257_CL00014_진단서",
+ "claim_id": "CL00014",
+ "doc_type": "진단서",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "병명 슬개골 골절",
+   "Confidence": 94.93
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "질병분류코드 S82.0",
+   "Confidence": 90.59
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "발병일 2024-08-06",
+   "Confidence": 92.81
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "진단일 2024-08-06",
+   "Confidence": 97.19
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 99.67
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "병명",
+   "Value": "슬개골 골절",
+   "Confidence": 95.54
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "질병분류코드",
+   "Value": "S82.0",
+   "Confidence": 96.03
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "발병일",
+   "Value": "2024-08-06",
+   "Confidence": 96.14
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진단일",
+   "Value": "2024-08-06",
+   "Confidence": 98.45
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 95.51
+  }
+ ]
+}

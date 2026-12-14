@@ -1,0 +1,62 @@
+{
+ "doc_id": "B0112_CL00071_진료비영수증",
+ "claim_id": "CL00071",
+ "doc_type": "진료비영수증",
+ "Blocks": [
+  {
+   "BlockType": "LINE",
+   "Text": "진료기간 2024-08-09~2024-09-18",
+   "Confidence": 93.52
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "급여 본인부담 193800",
+   "Confidence": 96.09
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "비급여 306200",
+   "Confidence": 94.75
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "합계 500000",
+   "Confidence": 99.34
+  },
+  {
+   "BlockType": "LINE",
+   "Text": "의료기관 바른척추병원",
+   "Confidence": 91.73
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "진료기간",
+   "Value": "2024-08-09~2024-09-18",
+   "Confidence": 99.56
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "급여 본인부담",
+   "Value": "193800",
+   "Confidence": 98.24
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "비급여",
+   "Value": "306200",
+   "Confidence": 98.78
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "합계",
+   "Value": "500000",
+   "Confidence": 99.6
+  },
+  {
+   "BlockType": "KEY_VALUE",
+   "Key": "의료기관",
+   "Value": "바른척추병원",
+   "Confidence": 97.82
+  }
+ ]
+}
