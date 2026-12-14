@@ -202,20 +202,35 @@
 
 ### 1. 대시보드·사례 검색 화면 보기
 
-페이지는 데이터가 내장된 단일 HTML 파일이라 패키지 설치 없이 동작합니다.
+Python만 있으면 됩니다(패키지 설치 불필요). 실행하면 로컬 서버가 뜨고 사례 검색 화면이 브라우저에서 자동으로 열립니다.
+
+**Windows**
 
 ```bash
 git clone https://github.com/journey101/insurance-ai-data-platform.git
 cd insurance-ai-data-platform
-python -m http.server 8000 --bind 127.0.0.1      # macOS는 python3
+python serve.py
 ```
 
-서버가 뜨면 브라우저 주소창에 아래 주소를 직접 입력합니다. 터미널에 `http://[::]:8000/`처럼 표시되는 주소는 서버가 받는 주소라서 브라우저에서 열리지 않습니다.
+**macOS·Linux**
 
-- 사례 검색: http://127.0.0.1:8000/search.html
-- 대시보드: http://127.0.0.1:8000/
-- 종료: 터미널에서 `Ctrl + C`
-- 웹 서버 없이 `search.html`, `index.html` 파일을 브라우저로 직접 열어도 동작합니다.
+```bash
+git clone https://github.com/journey101/insurance-ai-data-platform.git
+cd insurance-ai-data-platform
+python3 serve.py
+```
+
+터미널에 출력되는 주소로 접속합니다. 8000 포트가 사용 중이면 다음 빈 포트(8001, 8002…)로 자동으로 바뀝니다.
+
+```
+손해보험 AI 데이터 플랫폼 로컬 서버
+  사례 검색 : http://127.0.0.1:8000/search.html
+  대시보드  : http://127.0.0.1:8000/
+  종료      : Ctrl + C
+```
+
+- 브라우저 자동 열기를 끄려면 `python serve.py --no-browser`, 포트를 지정하려면 `--port 8080`
+- 서버 없이 `search.html`, `index.html` 파일을 브라우저로 직접 열어도 동작합니다.
 
 ### 2. 파이프라인 재현
 
@@ -271,7 +286,7 @@ KR_FONT_PATH=/path/to/NanumGothic.ttf ./run_all.sh
 ```bash
 cp reports/dashboard.html index.html
 cp reports/search.html search.html
-python3 -m http.server 8000 --bind 127.0.0.1    # http://127.0.0.1:8000/search.html
+python3 serve.py
 ```
 
 ### 코드 구성
@@ -285,5 +300,6 @@ python3 -m http.server 8000 --bind 127.0.0.1    # http://127.0.0.1:8000/search.h
 | `src/kpi.py` | 프로젝트 목표 지표 측정(기준선 vs 개선) → `reports/kpi.json` |
 | `reports/` | 실행 결과 리포트와 대시보드 |
 | `search.html`, `src/build_search.py` | 사례 검색 페이지(브라우저 BM25 검색, 청구 단위 통합 조회) |
+| `serve.py` | 대시보드·사례 검색 화면 로컬 서버(표준 라이브러리, 브라우저 자동 열기) |
 
 Stack: Python, DuckDB, Parquet, Qdrant, Kùzu, scikit-learn, rank-bm25, pypdf
